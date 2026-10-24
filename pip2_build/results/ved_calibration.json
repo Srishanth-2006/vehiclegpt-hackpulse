@@ -1,0 +1,213 @@
+{
+ "split": {
+  "seed": 2026,
+  "rule": "eligible = >=40 electric-only trips and >=300 km; EVs: larger->calibration; PHEVs random 2/3 vs 1/3",
+  "calibration": [
+   11,
+   371,
+   455,
+   457,
+   537,
+   550,
+   569
+  ],
+  "held_out": [
+   10,
+   388,
+   492,
+   561
+  ],
+  "excluded": [
+   398,
+   417,
+   431,
+   443,
+   449,
+   453,
+   536,
+   542,
+   554,
+   560
+  ]
+ },
+ "windows_per_vehicle": {
+  "11": {
+   "type": "PHEV",
+   "windows": 15
+  },
+  "371": {
+   "type": "PHEV",
+   "windows": 49
+  },
+  "455": {
+   "type": "EV",
+   "windows": 44
+  },
+  "457": {
+   "type": "PHEV",
+   "windows": 22
+  },
+  "537": {
+   "type": "PHEV",
+   "windows": 28
+  },
+  "550": {
+   "type": "PHEV",
+   "windows": 39
+  },
+  "569": {
+   "type": "PHEV",
+   "windows": 32
+  }
+ },
+ "model": {
+  "intercept": 0.27759022580485815,
+  "r2": 0.3139130443396062,
+  "n": 229,
+  "coef": {
+   "fall_t": {
+    "beta": 0.744691460872593,
+    "se": 0.16446606915363668,
+    "t": 4.527933723380573
+   },
+   "d_hvac": {
+    "beta": 12.456427473979133,
+    "se": 1.6446777044717569,
+    "t": 7.573780224606335
+   },
+   "d_low": {
+    "beta": 19.69824992285503,
+    "se": 10.884392642700304,
+    "t": 1.8097702434564231
+   },
+   "d_high": {
+    "beta": 9.861269733704118,
+    "se": 7.433345285215939,
+    "t": 1.3266260822455052
+   }
+  }
+ },
+ "kept": [
+  "fall_t",
+  "d_hvac"
+ ],
+ "thresholds": {
+  "fall_t": 6,
+  "d_hvac": 0.2
+ },
+ "thresholds_before_amendment": {
+  "fall_t": 4,
+  "d_hvac": 0.1
+ },
+ "amendment_A1": {
+  "thresholds": {
+   "fall_t": 6,
+   "d_hvac": 0.2
+  },
+  "precision": {
+   "fall_t": 0.7586206896551724,
+   "d_hvac": 0.8085106382978723
+  },
+  "ok_precision": true,
+  "false_alarm": 0.21428571428571427,
+  "coverage": 0.6122448979591837,
+  "feasible": true
+ },
+ "sweep": {
+  "fall_t": [
+   {
+    "threshold": 1,
+    "fired": 103,
+    "precision": 0.6019417475728155
+   },
+   {
+    "threshold": 2,
+    "fired": 78,
+    "precision": 0.6282051282051282
+   },
+   {
+    "threshold": 3,
+    "fired": 62,
+    "precision": 0.6774193548387096
+   },
+   {
+    "threshold": 4,
+    "fired": 47,
+    "precision": 0.7021276595744681
+   },
+   {
+    "threshold": 5,
+    "fired": 35,
+    "precision": 0.7714285714285715
+   },
+   {
+    "threshold": 6,
+    "fired": 29,
+    "precision": 0.7586206896551724
+   },
+   {
+    "threshold": 8,
+    "fired": 12,
+    "precision": 0.8333333333333334
+   }
+  ],
+  "d_hvac": [
+   {
+    "threshold": 0.1,
+    "fired": 61,
+    "precision": 0.7540983606557377
+   },
+   {
+    "threshold": 0.2,
+    "fired": 47,
+    "precision": 0.8085106382978723
+   },
+   {
+    "threshold": 0.3,
+    "fired": 36,
+    "precision": 0.8055555555555556
+   },
+   {
+    "threshold": 0.5,
+    "fired": 26,
+    "precision": 0.8846153846153846
+   },
+   {
+    "threshold": 0.75,
+    "fired": 11,
+    "precision": 0.9090909090909091
+   },
+   {
+    "threshold": 1.0,
+    "fired": 6,
+    "precision": 0.8333333333333334
+   },
+   {
+    "threshold": 1.5,
+    "fired": 4,
+    "precision": 1.0
+   }
+  ]
+ },
+ "calibration_diagnostics": {
+  "windows": 229,
+  "worse_windows": 49,
+  "coverage": 0.6122448979591837,
+  "stable_windows": 42,
+  "false_alarm": 0.21428571428571427
+ },
+ "generator_sensitivity": {
+  "ev_455_trips": 234,
+  "eff_slope_wh_per_c": -2.6784239519497843,
+  "eff_pct_per_c_at_20c": -2.3004088716742603,
+  "hvac_slope_kw_per_c": -0.03735045943627649,
+  "hvac_at_20c_kw": 0.396135993393948,
+  "eff_at_20c": 116.4325170594739
+ },
+ "definitions": {
+  "low_speed_kmh": 20.0,
+  "high_speed_kmh": 90.0,
+  "min_trips": 3,
+  "min_km": 15.0
+ }
+}

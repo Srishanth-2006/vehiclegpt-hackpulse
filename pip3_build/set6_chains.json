@@ -1,0 +1,270 @@
+{
+ "_note": "AI-WRITTEN stress test (the pasted text says the questions are synthetic, not collected from people). Accepted answers written before any run. Rows 7-9 of each persona form a follow-up chain, tested separately as dialogues.",
+ "chains": [
+  {
+   "id": "P1-chain",
+   "turns": [
+    {
+     "q": "how was my battery today",
+     "gold": [
+      "signal_lookup",
+      "battery_temp",
+      "soh",
+      "range_drop",
+      "overview",
+      "trip_summary"
+     ]
+    },
+    {
+     "q": "and yesterday?",
+     "same_as_prev": true
+    },
+    {
+     "q": "ok then why did it change",
+     "gold": [
+      "range_drop",
+      "before_warning",
+      "overview",
+      "trip_summary",
+      "battery_temp",
+      "dtc_list",
+      "soh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P2-chain",
+   "turns": [
+    {
+     "q": "when did the system last report a fault",
+     "gold": [
+      "dtc_list",
+      "before_warning",
+      "overview",
+      "adas_events"
+     ]
+    },
+    {
+     "q": "was there another fault before that",
+     "same_as_prev": true
+    },
+    {
+     "q": "why do you think it happened",
+     "gold": [
+      "range_drop",
+      "before_warning",
+      "overview",
+      "trip_summary",
+      "battery_temp",
+      "dtc_list",
+      "soh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P3-chain",
+   "turns": [
+    {
+     "q": "how much battery charge is left now",
+     "gold": [
+      "signal_lookup"
+     ]
+    },
+    {
+     "q": "what about yesterday",
+     "same_as_prev": true
+    },
+    {
+     "q": "why was it lower yesterday",
+     "gold": [
+      "range_drop",
+      "before_warning",
+      "overview",
+      "trip_summary",
+      "battery_temp",
+      "dtc_list",
+      "soh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P4-chain",
+   "turns": [
+    {
+     "q": "what was the battery health reading today",
+     "gold": [
+      "soh"
+     ]
+    },
+    {
+     "q": "and last week",
+     "same_as_prev": true
+    },
+    {
+     "q": "is that change significant or just normal variation",
+     "gold": [
+      "soh",
+      "overview",
+      "no_data"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P5-chain",
+   "turns": [
+    {
+     "q": "how hot was the battery today",
+     "gold": [
+      "battery_temp",
+      "signal_lookup"
+     ]
+    },
+    {
+     "q": "what about yesterday",
+     "same_as_prev": true
+    },
+    {
+     "q": "why was it hotter then",
+     "gold": [
+      "battery_temp",
+      "before_warning",
+      "overview",
+      "range_drop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P6-chain",
+   "turns": [
+    {
+     "q": "what happened right before the fault appeared",
+     "gold": [
+      "before_warning",
+      "dtc_list",
+      "overview"
+     ]
+    },
+    {
+     "q": "was this same code seen before",
+     "same_as_prev": true
+    },
+    {
+     "q": "could the earlier event be related to this one",
+     "gold": [
+      "before_warning",
+      "dtc_list",
+      "overview"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P7-chain",
+   "turns": [
+    {
+     "q": "what was the battery level at the end of yesterday's shift",
+     "gold": [
+      "signal_lookup"
+     ]
+    },
+    {
+     "q": "what was it at the start",
+     "same_as_prev": true
+    },
+    {
+     "q": "so how much charge did it use",
+     "gold": [
+      "range_drop",
+      "trip_summary",
+      "signal_lookup",
+      "overview",
+      "no_data"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P8-chain",
+   "turns": [
+    {
+     "q": "did battery health change over the past 2 weeks",
+     "gold": [
+      "soh"
+     ]
+    },
+    {
+     "q": "what was the reading before that",
+     "same_as_prev": true
+    },
+    {
+     "q": "can we link the change to high temperatures",
+     "gold": [
+      "soh",
+      "battery_temp",
+      "range_drop",
+      "overview"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P9-chain",
+   "turns": [
+    {
+     "q": "how was the battery this morning",
+     "gold": [
+      "signal_lookup",
+      "battery_temp",
+      "soh",
+      "range_drop",
+      "overview",
+      "trip_summary"
+     ]
+    },
+    {
+     "q": "was it better yesterday",
+     "same_as_prev": true
+    },
+    {
+     "q": "then what changed between them",
+     "gold": [
+      "range_drop",
+      "trip_summary",
+      "overview",
+      "battery_temp"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P10-chain",
+   "turns": [
+    {
+     "q": "when was the last recorded software update",
+     "gold": [
+      "overview",
+      "no_data",
+      "dtc_list"
+     ]
+    },
+    {
+     "q": "did any warnings occur after that update",
+     "same_as_prev": true
+    },
+    {
+     "q": "could the update have caused those warnings",
+     "gold": [
+      "before_warning",
+      "overview",
+      "dtc_list"
+     ]
+    }
+   ]
+  }
+ ]
+}

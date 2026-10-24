@@ -1,0 +1,32 @@
+{
+  "data_start": "2026-09-14",
+  "data_end": "2026-10-11",
+  "now": "2026-10-12 08:00:00",
+  "eff_first14": 155.7834290401969,
+  "eff_last14": 181.04574182189535,
+  "eff_change_pct": 16.216302938857517,
+  "city_eff_last14": 188.58212632097582,
+  "hwy_eff_last14": 174.6735542017858,
+  "largest_drop_day": "2026-10-06",
+  "largest_drop_value": 10.49451093935295,
+  "max_batt_temp": 47.5,
+  "max_batt_temp_ts": "2026-09-26 15:28:30",
+  "tire_psi_first": 35.99848290598291,
+  "tire_psi_last": 29.55267639902677,
+  "ambient_first14": 15.691623931623932,
+  "ambient_last14": 8.078059360730593,
+  "hvac_first14": 0.5597350427350428,
+  "hvac_last14": 0.9956986301369862,
+  "soh_first": 96.0,
+  "soh_last": 95.7,
+  "v12_min": 11.02,
+  "adas_yesterday": 4,
+  "adas_last7": 9,
+  "dtcs": [
+    "P0A80",
+    "P0AFA"
+  ],
+  "rows": 9060,
+  "events": 32,
+  "logs": 49
+}

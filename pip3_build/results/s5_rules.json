@@ -1,0 +1,837 @@
+[
+ {
+  "id": "N-01",
+  "cat": "no_data",
+  "text": "When should I take the car in for its next service?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "no-data-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 176.2006999924779
+ },
+ {
+  "id": "N-02",
+  "cat": "no_data",
+  "text": "Has the engine been idling a lot on my commutes?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "no-data-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 186.15049999789335
+ },
+ {
+  "id": "N-03",
+  "cat": "no_data",
+  "text": "Are the parking sensors working properly?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "no_data",
+    "no-data-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 69.97729997965507
+ },
+ {
+  "id": "N-04",
+  "cat": "no_data",
+  "text": "How many charging stops will my trip to Mysore need?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 84.48219997808337
+ },
+ {
+  "id": "N-05",
+  "cat": "no_data",
+  "text": "Is the warranty on the battery still valid?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "unclear",
+    "ask+cue"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "signal_lookup",
+   "battery_temp",
+   "soh"
+  ],
+  "slm_ms": 0.0,
+  "ms": 105.48019999987446
+ },
+ {
+  "id": "N-06",
+  "cat": "no_data",
+  "text": "Is the tread on my tyres getting low?",
+  "gold": [
+   "no_data",
+   "tire"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "no_data",
+    "no-data-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 28.353899979265407
+ },
+ {
+  "id": "N-07",
+  "cat": "no_data",
+  "text": "When did I last service the car?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "no-data-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 143.89229999505915
+ },
+ {
+  "id": "N-08",
+  "cat": "no_data",
+  "text": "How long does fast charging take on this car?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "no_data",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "no_data",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 58.359800023026764
+ },
+ {
+  "id": "R-09",
+  "cat": "route",
+  "text": "Plan me a route to Bangalore with charging breaks",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "R-10",
+  "cat": "route",
+  "text": "Where is the closest coffee place?",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "R-11",
+  "cat": "route",
+  "text": "Find a petrol station near me",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "no_data",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "R-12",
+  "cat": "route",
+  "text": "Take me home avoiding the toll road",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "R-13",
+  "cat": "route",
+  "text": "Call my brother and tell him I'm on the way",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ],
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 132.77299999026582
+ },
+ {
+  "id": "R-14",
+  "cat": "route",
+  "text": "Put on some old Hindi songs",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "V-15",
+  "cat": "numeric",
+  "text": "What was my average speed on the last trip?",
+  "gold": [
+   "signal_lookup",
+   "trip_summary"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 90.22319997893646
+ },
+ {
+  "id": "V-16",
+  "cat": "numeric",
+  "text": "What's the highest speed I reached this week?",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 89.60880001541227
+ },
+ {
+  "id": "V-17",
+  "cat": "numeric",
+  "text": "What's the lowest battery temperature recorded yesterday?",
+  "gold": [
+   "battery_temp",
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 49.7388000076171
+ },
+ {
+  "id": "V-18",
+  "cat": "numeric",
+  "text": "How many kilometers did I cover last weekend?",
+  "gold": [
+   "trip_summary",
+   "signal_lookup"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 68.25020001269877
+ },
+ {
+  "id": "V-19",
+  "cat": "numeric",
+  "text": "What's the current 12 V battery voltage?",
+  "gold": [
+   "low_voltage",
+   "signal_lookup"
+  ],
+  "pip2": "low_voltage",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "low_voltage",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 108.35740002221428
+ },
+ {
+  "id": "V-20",
+  "cat": "numeric",
+  "text": "How much distance did I drive today compared with yesterday?",
+  "gold": [
+   "trip_summary",
+   "signal_lookup"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 45.24800000945106
+ },
+ {
+  "id": "B-21",
+  "cat": "battery",
+  "text": "How much battery do I have left?",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "signal_lookup",
+    "views+cue"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 106.61289998097345
+ },
+ {
+  "id": "B-22",
+  "cat": "battery",
+  "text": "Is my battery getting weaker over time?",
+  "gold": [
+   "soh"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask+cue"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "signal_lookup",
+   "battery_temp",
+   "soh"
+  ],
+  "slm_ms": 0.0,
+  "ms": 97.78760001063347
+ },
+ {
+  "id": "B-23",
+  "cat": "battery",
+  "text": "Why is the battery draining so fast in this cold?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 99.10759999183938
+ },
+ {
+  "id": "B-24",
+  "cat": "battery",
+  "text": "The battery feels very hot after charging, is it normal?",
+  "gold": [
+   "battery_temp"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 72.37790001090616
+ },
+ {
+  "id": "B-25",
+  "cat": "battery",
+  "text": "What's the battery health percentage?",
+  "gold": [
+   "soh"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "soh",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 61.85720002395101
+ },
+ {
+  "id": "B-26",
+  "cat": "battery",
+  "text": "Battery level please",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "signal_lookup",
+    "mentor+cue"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2864.9619999923743,
+  "ms": 2941.202300018631
+ },
+ {
+  "id": "B-27",
+  "cat": "battery",
+  "text": "Is the small 12V battery fine?",
+  "gold": [
+   "low_voltage"
+  ],
+  "pip2": "low_voltage",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "low_voltage",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 76.69089999399148
+ },
+ {
+  "id": "G-28",
+  "cat": "general",
+  "text": "Any dashboard warnings I should know about?",
+  "gold": [
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 88.02130000549369
+ },
+ {
+  "id": "G-29",
+  "cat": "general",
+  "text": "Did lane keeping turn itself off recently?",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 60.23279999499209
+ },
+ {
+  "id": "G-30",
+  "cat": "general",
+  "text": "My front tyre looks low, what's the PSI?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 66.62220001453534
+ },
+ {
+  "id": "G-31",
+  "cat": "general",
+  "text": "Which day was my energy use the worst this month?",
+  "gold": [
+   "drop_date",
+   "trip_summary"
+  ],
+  "pip2": "drop_date",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "drop_date",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 98.77159999450669
+ },
+ {
+  "id": "G-32",
+  "cat": "general",
+  "text": "Is the car using more energy lately compared to last month?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "range_drop",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2828.355100005865,
+  "ms": 2896.364199987147
+ },
+ {
+  "id": "G-33",
+  "cat": "general",
+  "text": "Compare my city and highway consumption",
+  "gold": [
+   "compare_city_hwy"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "compare_city_hwy",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 80.26399998925626
+ },
+ {
+  "id": "G-34",
+  "cat": "general",
+  "text": "Show me the fault codes from the last 2 weeks",
+  "gold": [
+   "dtc_list"
+  ],
+  "pip2": "dtc_list",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "dtc_list",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2918.9144000119995,
+  "ms": 2992.9401999979746
+ },
+ {
+  "id": "G-35",
+  "cat": "general",
+  "text": "What does code P0A80 stand for?",
+  "gold": [
+   "dtc_meaning"
+  ],
+  "pip2": "dtc_meaning",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "dtc_list",
+   "low_voltage",
+   "before_warning",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 2847.577699983958,
+  "ms": 2929.7388999839313
+ },
+ {
+  "id": "G-36",
+  "cat": "general",
+  "text": "Why did the coolant flow drop before the overheating alert?",
+  "gold": [
+   "before_warning",
+   "battery_temp"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "before_warning",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 110.5416999780573
+ },
+ {
+  "id": "G-37",
+  "cat": "general",
+  "text": "Give me a short status of the whole car",
+  "gold": [
+   "overview"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2763.536699989345,
+  "ms": 2902.8570000082254
+ },
+ {
+  "id": "G-38",
+  "cat": "general",
+  "text": "How hot did the pack get on the freeway yesterday?",
+  "gold": [
+   "battery_temp"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2821.0238000028767,
+  "ms": 2885.135700023966
+ },
+ {
+  "id": "O-39",
+  "cat": "other",
+  "text": "What's the weather like tomorrow in Chennai?",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "O-40",
+  "cat": "other",
+  "text": "Tell me something interesting about space",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 78.50719999987632
+ }
+]

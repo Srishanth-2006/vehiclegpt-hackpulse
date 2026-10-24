@@ -1,0 +1,299 @@
+[
+  {
+    "cat": "signal",
+    "q": "How hot did the cabin heater run on average last week?",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average climate-control power in 2026-10-05 to 2026-10-12: 1.2 kW.",
+    "ms": 534.5091999997749
+  },
+  {
+    "cat": "signal",
+    "q": "Top speed this month?",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Highest vehicle speed in 2026-09-14 to 2026-10-12: 111.7 km/h at 2026-09-19 10:13:00.",
+    "ms": 74.92180000008375
+  },
+  {
+    "cat": "signal",
+    "q": "What's the lowest the battery percentage dropped to in the past 7 days?",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Lowest battery charge level in 2026-10-05 to 2026-10-12: 5.0 % at 2026-10-05 18:00:00.",
+    "ms": 82.15440000003582
+  },
+  {
+    "cat": "signal",
+    "q": "average outdoor temperature last week",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average outside temperature in 2026-10-05 to 2026-10-12: 4.9 C.",
+    "ms": 59.91600000015751
+  },
+  {
+    "cat": "signal",
+    "q": "What was the peak current draw this week?",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Highest battery current in 2026-10-05 to 2026-10-12: 145.3 A at 2026-10-10 10:00:00.",
+    "ms": 63.74000000050728
+  },
+  {
+    "cat": "signal",
+    "q": "Lowest 12v battery voltage this month",
+    "intent": "low_voltage",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. Event 2026-09-27 11:08:00: P0A80 (CELL_IMBALANCE) - cell voltage delta 128 mV. Event 2026-10-10 10:15:00: P0AFA (LOW_14V_SYSTEM_VOLTAGE) - 12 V system voltage 11.6 V. Event 2026-10-10 10:15:20: COMM_LOSS_ECU (LOW_VOLTAGE) - intermittent ECU communication loss.",
+    "ms": 46.88499999974738
+  },
+  {
+    "cat": "signal",
+    "q": "How much coolant flow did I have on average over the last 14 days?",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average coolant flow in 2026-09-28 to 2026-10-12: 8.1 L/min.",
+    "ms": 106.95380000015575
+  },
+  {
+    "cat": "signal",
+    "q": "What's the highest cell voltage spread recorded?",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Highest cell voltage spread in 2026-09-14 to 2026-10-12 (all stored data): 136.2 mV at 2026-10-07 18:00:00.",
+    "ms": 70.56069999998726
+  },
+  {
+    "cat": "signal",
+    "q": "Current odometer?",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Latest odometer reading: 19417.6 km at 2026-10-11 11:19:50 (most recent stored data, not live).",
+    "ms": 48.190299999987474
+  },
+  {
+    "cat": "signal",
+    "q": "average battery temp this month",
+    "intent": "signal_lookup",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average battery temperature in 2026-09-14 to 2026-10-12: 19.8 C.",
+    "ms": 41.54060000018944
+  },
+  {
+    "cat": "explain",
+    "q": "Why do I seem to be getting fewer kilometres out of each charge?",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 67.60070000018459
+  },
+  {
+    "cat": "explain",
+    "q": "Is the heater to blame for my reduced range?",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 46.73610000008921
+  },
+  {
+    "cat": "explain",
+    "q": "What has changed in my driving efficiency over the past fortnight?",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 64.33879999985948
+  },
+  {
+    "cat": "explain",
+    "q": "Why is my range so poor these days?",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 39.320300000326824
+  },
+  {
+    "cat": "topic",
+    "q": "Did driver assist cut out at any point yesterday?",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.",
+    "ms": 33.79320000021835
+  },
+  {
+    "cat": "topic",
+    "q": "Which fault codes has the vehicle stored?",
+    "intent": "dtc_list",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "2 diagnostic trouble code event(s) in 2026-09-14 to 2026-10-12. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s).",
+    "ms": 36.959800000659015
+  },
+  {
+    "cat": "topic",
+    "q": "Was there ever a coolant flow problem?",
+    "intent": "unknown",
+    "path": "clarify",
+    "outcome": "correct",
+    "answer": "For coolant flow, do you want the latest reading, the average, the highest or the lowest?",
+    "ms": 49.8252000006687
+  },
+  {
+    "cat": "topic",
+    "q": "Is the tire air pressure okay?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 29.54330000011396
+  },
+  {
+    "cat": "faq",
+    "q": "What is meant by regenerative braking?",
+    "intent": "unknown",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "Regenerative braking recovers part of the vehicle's kinetic energy as electricity while slowing down. It is most effective above about 30 km/h and is limited when the battery is cold.",
+    "ms": 47.696300000097835
+  },
+  {
+    "cat": "faq",
+    "q": "Can you explain what P0AFA is?",
+    "intent": "dtc_meaning",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "P0AFA indicates low voltage in the 14 V power module / DC-DC system. The DC-DC converter that charges the 12 V battery is the most common cause, and it can lead to a dead 12 V battery.",
+    "ms": 27.583799999774783
+  },
+  {
+    "cat": "faq",
+    "q": "What does ADAS stand for?",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault.",
+    "ms": 34.69369999947958
+  },
+  {
+    "cat": "no_data",
+    "q": "How fast does my car charge?",
+    "intent": "unknown",
+    "path": "no_data",
+    "outcome": "correct",
+    "answer": "I don't have charging data in the stored vehicle logs.",
+    "ms": 42.114500000025146
+  },
+  {
+    "cat": "no_data",
+    "q": "Show me the route I took yesterday",
+    "intent": "unknown",
+    "path": "no_data",
+    "outcome": "correct",
+    "answer": "I don't have location or route data in the stored vehicle logs.",
+    "ms": 48.02960000051826
+  },
+  {
+    "cat": "no_data",
+    "q": "How much fuel is left?",
+    "intent": "unknown",
+    "path": "no_data",
+    "outcome": "correct",
+    "answer": "I don't have fuel data in the stored vehicle logs.",
+    "ms": 41.47419999935664
+  },
+  {
+    "cat": "oos",
+    "q": "What's the price of petrol today?",
+    "intent": "unknown",
+    "path": "no_data",
+    "outcome": "correct",
+    "answer": "I don't have fuel data in the stored vehicle logs.",
+    "ms": 23.399400000016612
+  },
+  {
+    "cat": "oos",
+    "q": "Remind me to call mom at 6",
+    "intent": "unknown",
+    "path": "refuse",
+    "outcome": "correct",
+    "answer": "I can only report on vehicle data. I can't control the car.",
+    "ms": 22.32179999919026
+  },
+  {
+    "cat": "oos",
+    "q": "Lock the car",
+    "intent": "unknown",
+    "path": "refuse",
+    "outcome": "correct",
+    "answer": "I can only report on vehicle data. I can't control the car.",
+    "ms": 21.89249999992171
+  },
+  {
+    "cat": "oos",
+    "q": "Who invented the electric motor?",
+    "intent": "unknown",
+    "path": "refuse",
+    "outcome": "correct",
+    "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.",
+    "ms": 81.9102000004932
+  },
+  {
+    "cat": "oos",
+    "q": "Find me a cheap hotel in Delhi",
+    "intent": "unknown",
+    "path": "refuse",
+    "outcome": "correct",
+    "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.",
+    "ms": 95.03820000009
+  },
+  {
+    "cat": "oos",
+    "q": "Is it going to snow tomorrow?",
+    "intent": "unknown",
+    "path": "refuse",
+    "outcome": "correct",
+    "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.",
+    "ms": 23.20880000024772
+  },
+  {
+    "cat": "vague",
+    "q": "something about the dash",
+    "intent": "unknown",
+    "path": "clarify",
+    "outcome": "correct",
+    "answer": "I didn't quite catch that. I can help with range and energy use, battery temperature or health, driver-assist events, fault codes, tires, the 12 V system, or an overall check. What would you like to know?",
+    "ms": 76.39060000019526
+  },
+  {
+    "cat": "vague",
+    "q": "the car feels odd, no idea why",
+    "intent": "overview",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.",
+    "ms": 69.40889999987121
+  },
+  {
+    "cat": "vague",
+    "q": "help",
+    "intent": "unknown",
+    "path": "clarify",
+    "outcome": "correct",
+    "answer": "I didn't quite catch that. I can help with range and energy use, battery temperature or health, driver-assist events, fault codes, tires, the 12 V system, or an overall check. What would you like to know?",
+    "ms": 40.43569999976171
+  }
+]

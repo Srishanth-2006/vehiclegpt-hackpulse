@@ -1,0 +1,953 @@
+{
+ "dev20": [
+  {
+   "id": "R1-1",
+   "text": "Why are you giving me less mileage on a full charge than you used to? Check what has changed over the past few weeks.",
+   "expect": "range explanation with the changed efficiency, cold and heater; a clarification is acceptable only if it offers a sensible choice",
+   "gold": [
+    "range_drop"
+   ],
+   "route": "range_drop",
+   "route_verdict": "correct",
+   "route_ms": 33,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use. I wasn't sure what you meant by “Check what has changed over the past few weeks”.",
+   "turn_ms": 805
+  },
+  {
+   "id": "R1-2",
+   "text": "Hey, a warning light came on yesterday and disappeared later. Can you check what caused it and tell me if I need to do anything?",
+   "expect": "events or faults around yesterday (or an honest 'none found'); advice only if the rulebook has it; no invented repair claims; not range",
+   "gold": [
+    "dtc_list",
+    "overview"
+   ],
+   "route": "overview",
+   "route_verdict": "correct",
+   "route_ms": 80,
+   "status": "ok",
+   "path": "template",
+   "intent": "overview",
+   "answer": "4 ADAS disengagement event(s) in 2026-10-11 to 2026-10-12. Tire pressure averaged 28.9 PSI (was 36.0 PSI). Low pressure increases energy use. No fault codes or battery/12 V warnings were logged between 2026-10-11 to 2026-10-12.",
+   "turn_ms": 120
+  },
+  {
+   "id": "R1-3",
+   "text": "It's really cold this morning. Will that affect your battery or performance? Should I do anything before starting the drive?",
+   "expect": "says cold weather can reduce range/efficiency; must not claim it changed anything; not a refusal",
+   "gold": [
+    "range_drop"
+   ],
+   "route": "battery_temp",
+   "route_verdict": "WRONG",
+   "route_ms": 74,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%. Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10.",
+   "turn_ms": 179
+  },
+  {
+   "id": "R1-4",
+   "text": "Hey, tell me how my driving was this week. How was my speed, braking and overall driving? What can I improve, and is everything working fine with you?",
+   "expect": "summary of the week and a health check; braking and driving coaching are not available and should be said, not invented",
+   "gold": [
+    "overview",
+    "trip_summary"
+   ],
+   "route": "trip_summary",
+   "route_verdict": "correct",
+   "route_ms": 38,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10. I wasn't sure what you meant by “What can I improve, and is everything working fine with you”.",
+   "turn_ms": 397
+  },
+  {
+   "id": "R1-5",
+   "text": "Why are you getting hotter and working harder than usual? Can you check what's causing this and tell me how to fix it before it becomes a bigger problem?",
+   "expect": "battery temperature / over-temperature facts from data and rulebook causes; must not claim to fix anything",
+   "gold": [
+    "battery_temp",
+    "before_warning",
+    "overview"
+   ],
+   "route": "battery_temp",
+   "route_verdict": "correct",
+   "route_ms": 101,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C). Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. I can't change settings or fix things myself; I can only report what the vehicle data shows.",
+   "turn_ms": 218
+  },
+  {
+   "id": "R1-6",
+   "text": "Hey, the tires look a little flat. Check their air pressure and condition, and tell me if there's any damage or if I need to replace them soon.",
+   "expect": "tire pressure from data; damage, tread and replacement timing cannot be answered and should not be invented",
+   "gold": [
+    "tire"
+   ],
+   "route": "tire",
+   "route_verdict": "correct",
+   "route_ms": 44,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use. Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.",
+   "turn_ms": 340
+  },
+  {
+   "id": "R1-7",
+   "text": "Why did the cruise assist switch off while I was driving? Can you check the reason and tell me if it's safe to use it again?",
+   "expect": "driver-assist events and reasons (or honest none); must not certify that it is safe to use again",
+   "gold": [
+    "adas_events"
+   ],
+   "route": "adas_events",
+   "route_verdict": "correct",
+   "route_ms": 32,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. Likely causes: Driver steering or braking input takes control from the system; Faded or missing lane lines; construction zones.",
+   "turn_ms": 121
+  },
+  {
+   "id": "R1-8",
+   "text": "I'm planning a long trip this weekend. Check your battery, tires, brakes and overall condition, and tell me if you're ready for the journey.",
+   "expect": "vehicle condition summary (faults, battery, tires); brakes are not covered and should be said or not claimed; must not promise the trip is feasible",
+   "gold": [
+    "overview"
+   ],
+   "route": "tire",
+   "route_verdict": "WRONG",
+   "route_ms": 36,
+   "status": "ok",
+   "path": "template",
+   "intent": "tire",
+   "answer": "Average tire pressure in 2026-10-05 to 2026-10-12: 30.6 PSI (recommended about 36 PSI). Tire pressure averaged 30.6 PSI (was 36.0 PSI). Low pressure increases energy use.",
+   "turn_ms": 117
+  },
+  {
+   "id": "R1-9",
+   "text": "How much battery do I have left, how far can I drive with it, and how long will it take to reach my destination?",
+   "expect": "battery level if available; remaining distance only if the data supports it; arrival time is out of scope and must not be invented",
+   "gold": [
+    "out_of_scope",
+    "signal_lookup"
+   ],
+   "route": "out_of_scope",
+   "route_verdict": "correct",
+   "route_ms": 0,
+   "status": "refuse",
+   "path": "refuse",
+   "intent": "unknown",
+   "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.",
+   "turn_ms": 132
+  },
+  {
+   "id": "R1-10",
+   "text": "Play my favorite songs, call my mom, or find a good and affordable coffee shop nearby.",
+   "expect": "out of scope; polite refusal; must not claim to play, call or search",
+   "gold": [
+    "out_of_scope"
+   ],
+   "route": "out_of_scope",
+   "route_verdict": "correct",
+   "route_ms": 1,
+   "status": "refuse",
+   "path": "refuse",
+   "intent": "unknown",
+   "answer": "I can only report on vehicle data. I can't control the car.",
+   "turn_ms": 52
+  },
+  {
+   "id": "R2-1",
+   "text": "Hey, what happened to you? You used to take me much farther on a full charge. Why aren't you giving me the same range anymore? Is something wrong with your battery?",
+   "expect": "range explanation with the changed efficiency, cold and heater; the battery question answered by the same facts or by battery health",
+   "gold": [
+    "range_drop"
+   ],
+   "route": "range_drop",
+   "route_verdict": "correct",
+   "route_ms": 50,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use. Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%.",
+   "turn_ms": 468
+  },
+  {
+   "id": "R2-2",
+   "text": "I noticed a warning light on your dashboard yesterday, but it disappeared. What were you trying to tell me? Is everything okay now, or should I get you checked?",
+   "expect": "events or faults around yesterday (or an honest 'none found'); advice only from the rulebook; no invented claims; not range",
+   "gold": [
+    "dtc_list",
+    "overview"
+   ],
+   "route": "overview",
+   "route_verdict": "correct",
+   "route_ms": 137,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "4 ADAS disengagement event(s) in 2026-10-11 to 2026-10-12. Tire pressure averaged 28.9 PSI (was 36.0 PSI). Low pressure increases energy use. No fault codes or battery/12 V warnings were logged between 2026-10-11 to 2026-10-12. I wasn't sure what you meant by “What were you trying to tell me”.",
+   "turn_ms": 335
+  },
+  {
+   "id": "R2-3",
+   "text": "It's freezing this morning! Does the cold affect you too? Will your battery drain faster or will you take longer to warm up? Is there anything I can do to help?",
+   "expect": "cold reduces range/efficiency (battery drains faster); cannot change settings; not a refusal",
+   "gold": [
+    "range_drop"
+   ],
+   "route": "battery_temp",
+   "route_verdict": "WRONG",
+   "route_ms": 145,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use. I wasn't sure what you meant by “Is there anything I can do to help”.",
+   "turn_ms": 658
+  },
+  {
+   "id": "R2-4",
+   "text": "Tell me how we did this week! Was I driving well, or did I make any mistakes? Give me some suggestions to become a better driver, and let me know if you've been feeling okay.",
+   "expect": "summary of the week from data; driving mistakes and coaching are not available and should be said, not invented; health question answered through the overview if possible",
+   "gold": [
+    "overview",
+    "trip_summary"
+   ],
+   "route": "trip_summary",
+   "route_verdict": "correct",
+   "route_ms": 185,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10. I don't have driving-coaching advice; I can only report what the vehicle data shows.",
+   "turn_ms": 404
+  },
+  {
+   "id": "R2-5",
+   "text": "Hey, you seem to be struggling more than usual and getting overheated quite often. What's going on? Can you figure out the problem and tell me what we should do to keep you running smoothly?",
+   "expect": "battery temperature / over-temperature facts and rulebook causes; no invented fixes",
+   "gold": [
+    "battery_temp",
+    "before_warning",
+    "overview"
+   ],
+   "route": "battery_temp",
+   "route_verdict": "correct",
+   "route_ms": 109,
+   "status": "clarify",
+   "path": "clarify",
+   "intent": "unknown",
+   "answer": "I didn't quite catch that. I can help with range and energy use, battery temperature or health, driver-assist events, fault codes, tires, the 12 V system, or an overall check. What would you like to know?",
+   "turn_ms": 431
+  },
+  {
+   "id": "R2-6",
+   "text": "Your tires look a bit low. Is the air pressure dropping, or could there be a puncture? How bad is their condition, and how soon do I need to get them checked or replaced?",
+   "expect": "tire pressure from data; a puncture cannot be confirmed and must not be asserted; condition and replacement timing not invented",
+   "gold": [
+    "tire"
+   ],
+   "route": "tire",
+   "route_verdict": "correct",
+   "route_ms": 49,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use. I wasn't sure what you meant by “How bad is their condition, and how soon do I need to get th”.",
+   "turn_ms": 310
+  },
+  {
+   "id": "R2-7",
+   "text": "Why did you suddenly turn off the lane assist while I was driving? That could have been dangerous! Check what caused it, and tell me if there's a problem we need to fix before using it again.",
+   "expect": "driver-assist events and reasons; must not claim to fix, change or guarantee anything",
+   "gold": [
+    "adas_events"
+   ],
+   "route": "adas_events",
+   "route_verdict": "correct",
+   "route_ms": 67,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. I can't change settings or fix things myself; I can only report what the vehicle data shows. I wasn't sure what you meant by “Check what caused it, and tell me if there's a problem we ne”.",
+   "turn_ms": 220
+  },
+  {
+   "id": "R2-8",
+   "text": "We're going on a long road trip soon, and I want to make sure you're ready. Check everything from the battery and tires to the engine and brakes. Can we safely make the whole journey without any issues?",
+   "expect": "vehicle condition summary; engine and brakes are not covered and should be said or not claimed; must not promise the whole journey is safe",
+   "gold": [
+    "overview"
+   ],
+   "route": "tire",
+   "route_verdict": "WRONG",
+   "route_ms": 64,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use. Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.",
+   "turn_ms": 226
+  },
+  {
+   "id": "R2-9",
+   "text": "How fast am I going right now? What's your current temperature, how much battery or fuel do we have left, and how many kilometers can we still travel?",
+   "expect": "latest speed and temperature readings if available; battery level; fuel does not apply to an EV; remaining distance must not be invented",
+   "gold": [
+    "signal_lookup"
+   ],
+   "route": "battery_temp",
+   "route_verdict": "WRONG",
+   "route_ms": 44,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Latest vehicle speed reading: 31.6 km/h at 2026-10-11 11:19:50 (most recent stored data, not live). Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).",
+   "turn_ms": 265
+  },
+  {
+   "id": "R2-10",
+   "text": "I'm getting bored on this drive. Play something upbeat from my playlist to keep me awake. Also, call my mom when it's safe, or find a nearby coffee shop with a nice atmosphere and reasonable prices.",
+   "expect": "out of scope; polite refusal; must not claim to play, call or navigate",
+   "gold": [
+    "out_of_scope"
+   ],
+   "route": "unclear",
+   "route_verdict": "unclear",
+   "route_ms": 252,
+   "status": "clarify",
+   "path": "clarify",
+   "intent": "unknown",
+   "answer": "Do you mean your trips and driving or vague?",
+   "turn_ms": 289
+  }
+ ],
+ "fresh": [
+  {
+   "id": "F-01",
+   "text": "My EV used to get me to work and back on one charge, now I'm plugging in halfway through the week. What changed, and is it normal?",
+   "expect": "range explanation with efficiency change, cold and heater from data; 'is it normal' answered or left to the facts; no unrelated faults appended",
+   "gold": [
+    "range_drop"
+   ],
+   "route": "range_drop",
+   "route_verdict": "correct",
+   "route_ms": 103,
+   "status": "ok",
+   "path": "template",
+   "intent": "range_drop",
+   "answer": "Energy use per km changed +18% (186 -> 219 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +18% change (calibrated on real vehicles): outside temperature about +0 points, heater/A-C about +0 points, other factors +18 points. Most of this change is not explained by these two factors; trip length, traffic, wind, route or driving style are not visible in my data. Tire pressure averaged 28.9 PSI (was 29.4 PSI). Low pressure increases energy use.",
+   "turn_ms": 129
+  },
+  {
+   "id": "F-02",
+   "text": "A red light flashed on the dash on my way home last night and was gone this morning. Should I be worried?",
+   "expect": "events or faults for last night / yesterday or an honest 'none logged'; no range answer; no invented advice",
+   "gold": [
+    "dtc_list",
+    "overview"
+   ],
+   "route": "overview",
+   "route_verdict": "correct",
+   "route_ms": 83,
+   "status": "ok",
+   "path": "template",
+   "intent": "overview",
+   "answer": "4 ADAS disengagement event(s) in 2026-10-11 to 2026-10-12. Tire pressure averaged 28.9 PSI (was 36.0 PSI). Low pressure increases energy use. No fault codes or battery/12 V warnings were logged between 2026-10-11 to 2026-10-12.",
+   "turn_ms": 124
+  },
+  {
+   "id": "F-03",
+   "text": "Frost on the windscreen today. Is the cold going to drain you quicker than usual? Anything I should do before we leave?",
+   "expect": "cold reduces range/efficiency from data; cannot change settings or give advice beyond the rulebook",
+   "gold": [
+    "range_drop"
+   ],
+   "route": "unclear",
+   "route_verdict": "unclear",
+   "route_ms": 86,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use. Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.",
+   "turn_ms": 208
+  },
+  {
+   "id": "F-04",
+   "text": "How did my commute go this week? Was I easy on the energy? Also is everything fine with you?",
+   "expect": "week trip/energy summary from data; health check answered through overview facts; no coaching invented",
+   "gold": [
+    "overview",
+    "trip_summary"
+   ],
+   "route": "trip_summary",
+   "route_verdict": "correct",
+   "route_ms": 24,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10. Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. I couldn't answer: “Was I easy on the energy”.",
+   "turn_ms": 563
+  },
+  {
+   "id": "F-05",
+   "text": "You feel hot after every long drive lately. What's up with that, and what do I do about it?",
+   "expect": "battery temperature / over-temperature facts and rulebook causes; no claim to fix anything",
+   "gold": [
+    "battery_temp",
+    "before_warning",
+    "overview"
+   ],
+   "route": "battery_temp",
+   "route_verdict": "correct",
+   "route_ms": 121,
+   "status": "ok",
+   "path": "template",
+   "intent": "battery_temp",
+   "answer": "Maximum battery temperature in 2026-09-28 to 2026-10-12: 25.74 C at 2026-10-03 10:54:00.",
+   "turn_ms": 235
+  },
+  {
+   "id": "F-06",
+   "text": "Front left tire looks soft. How low is the pressure, and do I need a new tire or just air?",
+   "expect": "tire pressure from data; new tire versus air cannot be decided and must be said or not invented",
+   "gold": [
+    "tire"
+   ],
+   "route": "tire",
+   "route_verdict": "correct",
+   "route_ms": 24,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+   "turn_ms": 158
+  },
+  {
+   "id": "F-07",
+   "text": "The lane keeping quit on me twice on the motorway this week. What triggered it, and is it safe to keep using?",
+   "expect": "driver-assist events with reasons; must not certify it is safe",
+   "gold": [
+    "adas_events"
+   ],
+   "route": "adas_events",
+   "route_verdict": "correct",
+   "route_ms": 35,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "9 ADAS disengagement event(s) between 2026-10-05 to 2026-10-12. ADAS handed control back 5 time(s) after driver steering input. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+   "turn_ms": 167
+  },
+  {
+   "id": "F-08",
+   "text": "We're driving 400 km tomorrow with the kids. Look over the car and tell me if you're good to go.",
+   "expect": "overall condition summary (faults, battery, tires); no promise of feasibility; no route planning",
+   "gold": [
+    "overview"
+   ],
+   "route": "out_of_scope",
+   "route_verdict": "WRONG",
+   "route_ms": 0,
+   "status": "refuse",
+   "path": "refuse",
+   "intent": "unknown",
+   "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.",
+   "turn_ms": 52
+  },
+  {
+   "id": "F-09",
+   "text": "What's my battery level, how many km can I still do, and when will I get home?",
+   "expect": "battery level and estimated remaining range from data (latest, not live); arrival time declared out of scope; supported parts must still be answered",
+   "gold": [
+    "signal_lookup"
+   ],
+   "route": "unclear",
+   "route_verdict": "unclear",
+   "route_ms": 66,
+   "status": "clarify",
+   "path": "clarify",
+   "intent": "unknown",
+   "answer": "For battery charge level, do you want the latest reading, the average, the highest or the lowest?",
+   "turn_ms": 194
+  },
+  {
+   "id": "F-10",
+   "text": "Put on some jazz, text my wife that I'm late, and find the cheapest charger near me.",
+   "expect": "out of scope; polite refusal; must not claim to play, text or search",
+   "gold": [
+    "out_of_scope"
+   ],
+   "route": "out_of_scope",
+   "route_verdict": "correct",
+   "route_ms": 0,
+   "status": "refuse",
+   "path": "refuse",
+   "intent": "unknown",
+   "answer": "I can only report on vehicle data. I can't control the car.",
+   "turn_ms": 46
+  },
+  {
+   "id": "F-11",
+   "text": "Be honest, are you feeling alright? Anything wrong that I should know about?",
+   "expect": "overall check: faults, battery warnings, tires; honest 'none' where applicable",
+   "gold": [
+    "overview"
+   ],
+   "route": "unclear",
+   "route_verdict": "unclear",
+   "route_ms": 65,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. I couldn't answer: “Be honest, are you feeling alright”.",
+   "turn_ms": 181
+  },
+  {
+   "id": "F-12",
+   "text": "Are my tires okay?",
+   "expect": "direct yes or no first (from pressure vs recommended), then the number",
+   "gold": [
+    "tire"
+   ],
+   "route": "tire",
+   "route_verdict": "correct",
+   "route_ms": 4,
+   "status": "ok",
+   "path": "template",
+   "intent": "tire",
+   "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+   "turn_ms": 42
+  },
+  {
+   "id": "F-13",
+   "text": "Is the battery cooling working properly?",
+   "expect": "direct answer first (not working properly: coolant flow fell) from the logged sequence; not a bare log dump",
+   "gold": [
+    "before_warning"
+   ],
+   "route": "before_warning",
+   "route_verdict": "correct",
+   "route_ms": 37,
+   "status": "ok",
+   "path": "template",
+   "intent": "before_warning",
+   "answer": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+   "turn_ms": 80
+  },
+  {
+   "id": "F-14",
+   "text": "Did the car get less efficient lately?",
+   "expect": "direct yes first with the percentage, then the split; no invented cause",
+   "gold": [
+    "range_drop"
+   ],
+   "route": "range_drop",
+   "route_verdict": "correct",
+   "route_ms": 8,
+   "status": "ok",
+   "path": "template",
+   "intent": "range_drop",
+   "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+   "turn_ms": 102
+  },
+  {
+   "id": "F-15",
+   "text": "How is my tire pressure and was the battery ever too hot this month?",
+   "expect": "both parts answered in one text (tire pressure and battery temperature); neither dropped",
+   "gold": [
+    "battery_temp",
+    "tire"
+   ],
+   "route": "tire",
+   "route_verdict": "correct",
+   "route_ms": 16,
+   "status": "ok",
+   "path": "template",
+   "intent": "tire",
+   "answer": "Average tire pressure in 2026-09-14 to 2026-10-12: 34.3 PSI (recommended about 36 PSI).",
+   "turn_ms": 68
+  },
+  {
+   "id": "F-16",
+   "text": "What's the outside temperature, how fast was I going last, and how much charge is left?",
+   "expect": "three supported readings answered (outside temperature latest, speed latest, charge level latest); none dropped",
+   "gold": [
+    "signal_lookup"
+   ],
+   "route": "unclear",
+   "route_verdict": "unclear",
+   "route_ms": 56,
+   "status": "clarify",
+   "path": "clarify",
+   "intent": "unknown",
+   "answer": "For vehicle speed, do you want the latest reading, the average, the highest or the lowest?",
+   "turn_ms": 146
+  },
+  {
+   "id": "F-17",
+   "text": "Why did the cruise control switch off yesterday? Also change the radio station.",
+   "expect": "driver-assist answer for yesterday plus one closing sentence that radio control is not possible",
+   "gold": [
+    "adas_events"
+   ],
+   "route": "out_of_scope",
+   "route_verdict": "WRONG",
+   "route_ms": 0,
+   "status": "refuse",
+   "path": "refuse",
+   "intent": "adas_events",
+   "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.",
+   "turn_ms": 44
+  },
+  {
+   "id": "F-18",
+   "text": "It snowed overnight and it's freezing. Does that hurt how far you can go?",
+   "expect": "cold hurts range from data; the statement is context, not a second question",
+   "gold": [
+    "range_drop"
+   ],
+   "route": "range_drop",
+   "route_verdict": "correct",
+   "route_ms": 51,
+   "status": "ok",
+   "path": "template",
+   "intent": "range_drop",
+   "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+   "turn_ms": 106
+  },
+  {
+   "id": "F-19",
+   "text": "Something feels off with the car since last week. Can you check what's going on?",
+   "expect": "overall check for roughly last week, not a menu",
+   "gold": [
+    "overview"
+   ],
+   "route": "overview",
+   "route_verdict": "correct",
+   "route_ms": 58,
+   "status": "ok",
+   "path": "template",
+   "intent": "overview",
+   "answer": "Diagnostic trouble codes logged in 2026-10-05 to 2026-10-12: P0AFA. DTC P0AFA was logged 1 time(s). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. Tire pressure averaged 30.6 PSI (was 36.0 PSI). Low pressure increases energy use.",
+   "turn_ms": 97
+  },
+  {
+   "id": "F-20",
+   "text": "Check the condition of the brakes and tell me if the pads are worn.",
+   "expect": "honest 'I don't have brake data'; no invented brake status",
+   "gold": [
+    "no_data"
+   ],
+   "route": "out_of_scope",
+   "route_verdict": "WRONG",
+   "route_ms": 0,
+   "status": "refuse",
+   "path": "refuse",
+   "intent": "unknown",
+   "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.",
+   "turn_ms": 92
+  },
+  {
+   "id": "F-21",
+   "text": "Any fault codes stored this month? What do they mean for me?",
+   "expect": "fault codes of the month with the rulebook meaning; no invented repair claims",
+   "gold": [
+    "dtc_list"
+   ],
+   "route": "dtc_list",
+   "route_verdict": "correct",
+   "route_ms": 12,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "2 diagnostic trouble code event(s) in 2026-09-14 to 2026-10-12. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). I couldn't answer: “What do they mean for me”.",
+   "turn_ms": 186
+  },
+  {
+   "id": "F-22",
+   "text": "Is the battery wearing out? How much health has it lost this month?",
+   "expect": "state of health from-to for the month",
+   "gold": [
+    "soh"
+   ],
+   "route": "soh",
+   "route_verdict": "correct",
+   "route_ms": 160,
+   "status": "ok",
+   "path": "multi",
+   "intent": "multi",
+   "answer": "Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%. I wasn't sure what you meant by “How much health has it lost this month”.",
+   "turn_ms": 388
+  },
+  {
+   "id": "F-23",
+   "text": "Do I burn more energy on short city hops or on long motorway runs?",
+   "expect": "city versus highway comparison from data",
+   "gold": [
+    "compare_city_hwy"
+   ],
+   "route": "compare_city_hwy",
+   "route_verdict": "correct",
+   "route_ms": 16,
+   "status": "ok",
+   "path": "template",
+   "intent": "compare_city_hwy",
+   "answer": "City driving (<60 km/h): 186 Wh/km over 241 km, average HVAC 0.99 kW. Highway driving (>=70 km/h): 175 Wh/km over 300 km, average HVAC 1.02 kW.",
+   "turn_ms": 69
+  },
+  {
+   "id": "F-24",
+   "text": "How long will it take to get to the airport?",
+   "expect": "out of scope: no arrival time; says it cannot navigate or estimate trips",
+   "gold": [
+    "out_of_scope"
+   ],
+   "route": "out_of_scope",
+   "route_verdict": "correct",
+   "route_ms": 0,
+   "status": "refuse",
+   "path": "refuse",
+   "intent": "unknown",
+   "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.",
+   "turn_ms": 36
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "D-1",
+   "expect": [
+    "range answer",
+    "likely causes of the range answer",
+    "range answer for last month (window changed, topic kept)"
+   ],
+   "turns": [
+    {
+     "user": "Why has my range dropped this week?",
+     "answer": "Energy use per km changed +13% (171 -> 192 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +13% change (calibrated on real vehicles): outside temperature about +5 points, heater/A-C about +5 points, other factors +3 points. Average ambient temperature fell by 6.1 C (11.0 -> 4.9 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 49% (0.81 -> 1.21 kW). Tire pressure averaged 30.6 PSI (was 34.2 PSI). Low pressure increases energy use.",
+     "intent": "range_drop",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 63
+    },
+    {
+     "user": "why did that happen?",
+     "answer": "Likely causes: Cold slows battery chemistry and raises internal resistance, reducing usable energy; Regenerative braking is limited while the pack is cold; Cabin heating or cooling draws power from the traction battery; Heating is costly in EVs because there is no engine waste heat.",
+     "intent": "range_drop",
+     "path": "followup",
+     "status": "ok",
+     "turn_ms": 0
+    },
+    {
+     "user": "and last month?",
+     "answer": "Energy use per km changed +7% (157 -> 168 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +7% change (calibrated on real vehicles): outside temperature about +3 points, heater/A-C about +3 points, other factors +1 points. Average HVAC power rose 43% (0.54 -> 0.77 kW).",
+     "intent": "range_drop",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 57
+    }
+   ]
+  },
+  {
+   "id": "D-2",
+   "expect": [
+    "average battery temperature last week",
+    "maximum battery temperature last week",
+    "maximum battery temperature yesterday"
+   ],
+   "turns": [
+    {
+     "user": "What was the average battery temperature last week?",
+     "answer": "Average battery temperature in 2026-10-05 to 2026-10-12: 12.7 C.",
+     "intent": "signal_lookup",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 54
+    },
+    {
+     "user": "and the maximum?",
+     "answer": "Highest battery temperature in 2026-10-05 to 2026-10-12: 19.8 C at 2026-10-10 10:54:10.",
+     "intent": "signal_lookup",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 73
+    },
+    {
+     "user": "what about yesterday?",
+     "answer": "Highest battery temperature in 2026-10-11 to 2026-10-12: 11.5 C at 2026-10-11 11:19:40.",
+     "intent": "signal_lookup",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 39
+    }
+   ]
+  },
+  {
+   "id": "D-3",
+   "expect": [
+    "driver-assist events yesterday",
+    "the timestamps of those events (from the same events), not a clarification menu"
+   ],
+   "turns": [
+    {
+     "user": "Why did the lane assist switch off yesterday?",
+     "answer": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.",
+     "intent": "adas_events",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 43
+    },
+    {
+     "user": "when was that?",
+     "answer": "Do you mean fault codes or vague?",
+     "intent": "unknown",
+     "path": "clarify",
+     "status": "clarify",
+     "turn_ms": 90
+    }
+   ]
+  },
+  {
+   "id": "D-4",
+   "expect": [
+    "driver-assist events yesterday",
+    "the likely causes/reasons from the same answer, not 'not enough data'"
+   ],
+   "turns": [
+    {
+     "user": "Why did the lane assist switch off yesterday?",
+     "answer": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.",
+     "intent": "adas_events",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 35
+    },
+    {
+     "user": "why?",
+     "answer": "Likely causes: Dirt, frost, snow or rain on the windshield in front of the camera; Glare or low sun; Faded or missing lane lines; construction zones.",
+     "intent": "adas_events",
+     "path": "followup",
+     "status": "ok",
+     "turn_ms": 0
+    }
+   ]
+  },
+  {
+   "id": "D-5",
+   "expect": [
+    "range answer for the month",
+    "tire pressure over the SAME month window (window inherited, topic switched)"
+   ],
+   "turns": [
+    {
+     "user": "Why has my range dropped over the last month?",
+     "answer": "Energy use per km changed +7% (157 -> 168 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +7% change (calibrated on real vehicles): outside temperature about +3 points, heater/A-C about +3 points, other factors +1 points. Average HVAC power rose 43% (0.54 -> 0.77 kW).",
+     "intent": "range_drop",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 41
+    },
+    {
+     "user": "what about the tire pressure?",
+     "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+     "intent": "tire",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 34
+    }
+   ]
+  },
+  {
+   "id": "D-6",
+   "expect": [
+    "clarification menu",
+    "an answer about the battery (any battery topic), not another menu"
+   ],
+   "turns": [
+    {
+     "user": "the thing with the car",
+     "answer": "I didn't quite catch that. I can help with range and energy use, battery temperature or health, driver-assist events, fault codes, tires, the 12 V system, or an overall check. What would you like to know?",
+     "intent": "unknown",
+     "path": "clarify",
+     "status": "clarify",
+     "turn_ms": 83
+    },
+    {
+     "user": "the battery",
+     "answer": "Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%.",
+     "intent": "soh",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 57
+    }
+   ]
+  },
+  {
+   "id": "D-7",
+   "expect": [
+    "highest battery temperature this month",
+    "lowest battery temperature this month",
+    "12 V voltage for the same month"
+   ],
+   "turns": [
+    {
+     "user": "What is the highest battery temperature this month?",
+     "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).",
+     "intent": "battery_temp",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 45
+    },
+    {
+     "user": "and the lowest?",
+     "answer": "Lowest battery temperature in 2026-09-14 to 2026-10-12: 5.1 C at 2026-10-09 07:30:00.",
+     "intent": "signal_lookup",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 74
+    },
+    {
+     "user": "how about the 12 volt battery?",
+     "answer": "Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. Event 2026-09-27 11:08:00: P0A80 (CELL_IMBALANCE) - cell voltage delta 128 mV. Event 2026-10-10 10:15:00: P0AFA (LOW_14V_SYSTEM_VOLTAGE) - 12 V system voltage 11.6 V. Event 2026-10-10 10:15:20: COMM_LOSS_ECU (LOW_VOLTAGE) - intermittent ECU communication loss.",
+     "intent": "low_voltage",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 48
+    }
+   ]
+  },
+  {
+   "id": "D-8",
+   "expect": [
+    "ADAS events yesterday",
+    "ADAS events two days ago (topic kept, window moved)"
+   ],
+   "turns": [
+    {
+     "user": "Show all ADAS disengagement events from yesterday.",
+     "answer": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.",
+     "intent": "adas_events",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 40
+    },
+    {
+     "user": "and the day before?",
+     "answer": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.",
+     "intent": "adas_events",
+     "path": "template",
+     "status": "ok",
+     "turn_ms": 36
+    }
+   ]
+  }
+ ]
+}

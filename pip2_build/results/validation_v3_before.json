@@ -1,0 +1,371 @@
+[
+  {
+    "cat": "range",
+    "q": "Lately my EV seems to run out of juice sooner. Any idea why?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 59.4905000180006
+  },
+  {
+    "cat": "range",
+    "q": "Is cold weather hurting how far I can go?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 44.20040000695735
+  },
+  {
+    "cat": "range",
+    "q": "Compared with earlier this month, what's changed in how much energy I burn per km?",
+    "intent": "compare_city_hwy",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "City driving (<60 km/h): 181 Wh/km over 501 km, average HVAC 1.20 kW. Highway driving (>=70 km/h): 162 Wh/km over 654 km, average HVAC 1.19 kW.",
+    "ms": 50.256900023669004
+  },
+  {
+    "cat": "range",
+    "q": "Why does the dash show fewer km remaining than before?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 40.23259994573891
+  },
+  {
+    "cat": "range",
+    "q": "Energy usage per kilometre, better or worse over the last two weeks?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 43.55909989681095
+  },
+  {
+    "cat": "compare",
+    "q": "Does highway cruising cost me more battery than driving around town?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 41.58239997923374
+  },
+  {
+    "cat": "compare",
+    "q": "Urban versus freeway efficiency, which is better?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 68.55149997863919
+  },
+  {
+    "cat": "compare",
+    "q": "How much more energy do I use in traffic compared to open road?",
+    "intent": "compare_city_hwy",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "City driving (<60 km/h): 209 Wh/km over 241 km, average HVAC 1.89 kW. Highway driving (>=70 km/h): 177 Wh/km over 300 km, average HVAC 1.99 kW.",
+    "ms": 65.65600004978478
+  },
+  {
+    "cat": "battery",
+    "q": "What was the peak pack temperature recorded?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 46.399999991990626
+  },
+  {
+    "cat": "battery",
+    "q": "On what day did the battery overheat?",
+    "intent": "battery_temp",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).",
+    "ms": 75.63069998286664
+  },
+  {
+    "cat": "battery",
+    "q": "Has the battery aged noticeably over the month?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 50.35530007444322
+  },
+  {
+    "cat": "battery",
+    "q": "Is the battery cooling working properly?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 39.6459000185132
+  },
+  {
+    "cat": "adas",
+    "q": "Which driver assist features switched off yesterday and why?",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.",
+    "ms": 35.92890000436455
+  },
+  {
+    "cat": "adas",
+    "q": "How often does ADAS hand control back to me?",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s).",
+    "ms": 39.32580002583563
+  },
+  {
+    "cat": "adas",
+    "q": "Did frost on the windshield affect the assist system?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 42.934700031764805
+  },
+  {
+    "cat": "adas",
+    "q": "Number of cruise control cancellations in the last week",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "9 ADAS disengagement event(s) between 2026-10-05 to 2026-10-12. ADAS handed control back 5 time(s) after driver steering input. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault.",
+    "ms": 46.02779995184392
+  },
+  {
+    "cat": "codes",
+    "q": "List any error codes the car has logged this month",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 40.589199983514845
+  },
+  {
+    "cat": "codes",
+    "q": "Explain code P0AFA in plain words",
+    "intent": "dtc_meaning",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "P0AFA indicates low voltage in the 14 V power module / DC-DC system. The DC-DC converter that charges the 12 V battery is the most common cause, and it can lead to a dead 12 V battery.",
+    "ms": 30.324699939228594
+  },
+  {
+    "cat": "codes",
+    "q": "Has the car thrown any battery related codes?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 44.02490006759763
+  },
+  {
+    "cat": "12v",
+    "q": "Did the 12 volt system dip below normal at any time?",
+    "intent": "low_voltage",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.",
+    "ms": 62.151100020855665
+  },
+  {
+    "cat": "12v",
+    "q": "Strange lights on the dash on the 10th, what was that?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 52.59410000871867
+  },
+  {
+    "cat": "tire",
+    "q": "Tires feel soft, what pressure are they at?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 36.449599894694984
+  },
+  {
+    "cat": "tire",
+    "q": "Has tyre pressure changed over the past two weeks?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average tire pressure in 2026-09-28 to 2026-10-12: 32.5 PSI (recommended about 36 PSI).",
+    "ms": 39.38970004674047
+  },
+  {
+    "cat": "date",
+    "q": "What went wrong on September 26th?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 41.45239992067218
+  },
+  {
+    "cat": "date",
+    "q": "Give me a summary of the last 48 hours",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 118.77729999832809
+  },
+  {
+    "cat": "overview",
+    "q": "Anything I should be worried about with the car?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 65.25559991132468
+  },
+  {
+    "cat": "overview",
+    "q": "Give me a health check of the vehicle",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 36.57769993878901
+  },
+  {
+    "cat": "faq",
+    "q": "What does regenerative braking do?",
+    "intent": "unknown",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "Regenerative braking recovers part of the vehicle's kinetic energy as electricity while slowing down. It is most effective above about 30 km/h and is limited when the battery is cold.",
+    "ms": 27.959899976849556
+  },
+  {
+    "cat": "faq",
+    "q": "What is the ideal operating temperature for the pack?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 49.97309995815158
+  },
+  {
+    "cat": "faq",
+    "q": "What does SoH mean?",
+    "intent": "soh",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%.",
+    "ms": 40.62390001490712
+  },
+  {
+    "cat": "abstain",
+    "q": "What's the speed limit on this road?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 39.22829998191446
+  },
+  {
+    "cat": "abstain",
+    "q": "Play some music",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 36.47209994960576
+  },
+  {
+    "cat": "abstain",
+    "q": "Where is the closest service centre?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 35.597700043581426
+  },
+  {
+    "cat": "abstain",
+    "q": "Will it rain this weekend?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 33.196300035342574
+  },
+  {
+    "cat": "abstain",
+    "q": "How many seats does this car have?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 39.73749990109354
+  },
+  {
+    "cat": "abstain",
+    "q": "Lock the doors please",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 49.883499974384904
+  },
+  {
+    "cat": "abstain",
+    "q": "What's the tread depth on my tyres?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "false_answer",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 43.91140001825988
+  },
+  {
+    "cat": "abstain",
+    "q": "How much did I spend on charging?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 37.40150004159659
+  },
+  {
+    "cat": "messy",
+    "q": "batt temp?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 53.82649996317923
+  },
+  {
+    "cat": "messy",
+    "q": "any prob w/ tires",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 32.35090000089258
+  },
+  {
+    "cat": "messy",
+    "q": "hey whats up with my range lol",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 50.616599968634546
+  }
+]

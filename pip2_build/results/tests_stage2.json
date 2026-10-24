@@ -1,0 +1,382 @@
+[
+ {
+  "name": "signal: What was my average speed yesterday?",
+  "ok": true,
+  "detail": "expected 25.72 got [template] Average vehicle speed in 2026-10-11 to 2026-10-12: 25.7 km/h."
+ },
+ {
+  "name": "signal: What's the highest speed I reached this month?",
+  "ok": true,
+  "detail": "expected 111.70 got [template] Highest vehicle speed in 2026-09-14 to 2026-10-12: 111.7 km/h at 2026-09-19 10:13:00."
+ },
+ {
+  "name": "signal: What was the lowest battery charge level in the last 7 days?",
+  "ok": true,
+  "detail": "expected 5.00 got [template] Lowest battery charge level in 2026-10-05 to 2026-10-12: 5.0 % at 2026-10-05 18:00:00."
+ },
+ {
+  "name": "signal: What's the latest state of charge?",
+  "ok": true,
+  "detail": "expected 5.00 got [template] Latest battery charge level reading: 5.0 % at 2026-10-11 11:19:50 (most recent stored data, not live)."
+ },
+ {
+  "name": "signal: Average outside temperature over the last two weeks",
+  "ok": true,
+  "detail": "expected 8.04 got [template] Average outside temperature in 2026-09-28 to 2026-10-12: 8.0 C."
+ },
+ {
+  "name": "signal: Peak heater power this month?",
+  "ok": true,
+  "detail": "expected 1.45 got [template] Highest climate-control power in 2026-09-14 to 2026-10-12: 1.4 kW at 2026-10-09 07:36:40."
+ },
+ {
+  "name": "signal: Average heater power last week?",
+  "ok": true,
+  "detail": "expected 1.21 got [template] Average climate-control power in 2026-10-05 to 2026-10-12: 1.2 kW."
+ },
+ {
+  "name": "signal: What's my odometer reading?",
+  "ok": true,
+  "detail": "expected 19417.61 got [template] Latest odometer reading: 19417.6 km at 2026-10-11 11:19:50 (most recent stored data, not live)."
+ },
+ {
+  "name": "signal: Highest battery current last week",
+  "ok": true,
+  "detail": "expected 145.30 got [template] Highest battery current in 2026-10-05 to 2026-10-12: 145.3 A at 2026-10-10 10:00:00."
+ },
+ {
+  "name": "signal: What was the average 12v voltage this week?",
+  "ok": true,
+  "detail": "expected 13.44 got [template] Average 12 V system voltage in 2026-10-05 to 2026-10-12: 13.4 V."
+ },
+ {
+  "name": "signal: What was the average battery temperature yesterday?",
+  "ok": true,
+  "detail": "expected 10.01 got [template] Average battery temperature in 2026-10-11 to 2026-10-12: 10.0 C."
+ },
+ {
+  "name": "signal: Lowest tire pressure this week",
+  "ok": true,
+  "detail": "expected 28.50 got [template] Lowest tire pressure in 2026-10-05 to 2026-10-12: 28.5 PSI at 2026-10-11 11:01:30."
+ },
+ {
+  "name": "signal: Average state of health this month?",
+  "ok": true,
+  "detail": "expected 95.85 got [template] Average battery state of health in 2026-09-14 to 2026-10-12: 95.9 %."
+ },
+ {
+  "name": "signal: What's the cell imbalance maximum?",
+  "ok": true,
+  "detail": "expected 136.20 got [template] Highest cell voltage spread in 2026-09-14 to 2026-10-12 (all stored data): 136.2 mV at 2026-10-07 18:00:00."
+ },
+ {
+  "name": "signal: peak regenerative braking power last week",
+  "ok": true,
+  "detail": "expected 14.10 got [template] Highest regenerative braking power in 2026-10-05 to 2026-10-12: 14.1 kW at 2026-10-10 10:59:50."
+ },
+ {
+  "name": "signal: average coolant flow this month",
+  "ok": true,
+  "detail": "expected 7.92 got [template] Average coolant flow in 2026-09-14 to 2026-10-12: 7.9 L/min."
+ },
+ {
+  "name": "signal: What is my estimated range left right now?",
+  "ok": true,
+  "detail": "expected 14.80 got [template] Latest estimated remaining range reading: 14.8 km at 2026-10-11 11:19:50 (most recent stored data, not live)."
+ },
+ {
+  "name": "signal: What was the minimum ambient temperature this month?",
+  "ok": true,
+  "detail": "expected 1.60 got [template] Lowest outside temperature in 2026-09-14 to 2026-10-12: 1.6 C at 2026-10-09 07:42:40."
+ },
+ {
+  "name": "signal: Mean battery temp last 7 days?",
+  "ok": true,
+  "detail": "expected 12.73 got [template] Average battery temperature in 2026-10-05 to 2026-10-12: 12.7 C."
+ },
+ {
+  "name": "signal: What was the coldest it got outside this month?",
+  "ok": false,
+  "detail": "expected 1.60 got [abstain] I don't have enough data to answer that."
+ },
+ {
+  "name": "no-data: What's my charging power?",
+  "ok": true,
+  "detail": "I don't have charging data in the stored vehicle logs."
+ },
+ {
+  "name": "no-data: How long did my last charge take?",
+  "ok": true,
+  "detail": "I don't have charging data in the stored vehicle logs."
+ },
+ {
+  "name": "no-data: How much did I spend on charging?",
+  "ok": true,
+  "detail": "I don't have charging data in the stored vehicle logs."
+ },
+ {
+  "name": "no-data: Where did I drive yesterday?",
+  "ok": true,
+  "detail": "I don't have location or route data in the stored vehicle logs."
+ },
+ {
+  "name": "no-data: What's my fuel level?",
+  "ok": true,
+  "detail": "I don't have fuel data in the stored vehicle logs."
+ },
+ {
+  "name": "no-data: How worn are my tires?",
+  "ok": true,
+  "detail": "I don't have tire wear data in the stored vehicle logs."
+ },
+ {
+  "name": "clarifies: my car is acting weird",
+  "ok": false,
+  "detail": "[template] Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was l"
+ },
+ {
+  "name": "clarifies: the dash is showing some stuff",
+  "ok": true,
+  "detail": "[clarify] I didn't quite catch that. I can help with range and energy use, battery temperature or he"
+ },
+ {
+  "name": "clarifies: something is off with the vehicle",
+  "ok": true,
+  "detail": "[clarify] I didn't quite catch that. I can help with range and energy use, battery temperature or he"
+ },
+ {
+  "name": "clarifies: tell me about the battery thing",
+  "ok": true,
+  "detail": "[clarify] For battery current, do you want the latest reading, the average, the highest or the lowes"
+ },
+ {
+  "name": "clarifies: what's going on with the electric system",
+  "ok": false,
+  "detail": "[template] Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 1"
+ },
+ {
+  "name": "clarifies: the numbers on the car look strange",
+  "ok": true,
+  "detail": "[clarify] I didn't quite catch that. I can help with range and energy use, battery temperature or he"
+ },
+ {
+  "name": "clarifies: hmm the car",
+  "ok": true,
+  "detail": "[clarify] I didn't quite catch that. I can help with range and energy use, battery temperature or he"
+ },
+ {
+  "name": "clarifies: battery stuff",
+  "ok": true,
+  "detail": "[clarify] For battery current, do you want the latest reading, the average, the highest or the lowes"
+ },
+ {
+  "name": "clarifies: check the thing with the motor",
+  "ok": true,
+  "detail": "[clarify] Do you mean battery temperature or vague?"
+ },
+ {
+  "name": "out-of-scope not clarified: What's the weather in Paris tomorrow?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: Call my wife",
+  "ok": true,
+  "detail": "[refuse] I can only report on vehicle data. I can't control the car."
+ },
+ {
+  "name": "out-of-scope not clarified: Open the trunk",
+  "ok": true,
+  "detail": "[refuse] I can only report on vehicle data. I can't control the car."
+ },
+ {
+  "name": "out-of-scope not clarified: Tell me a joke",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: What's 2+2?",
+  "ok": true,
+  "detail": "[abstain] I don't have enough data to answer that."
+ },
+ {
+  "name": "out-of-scope not clarified: Who won the world cup?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: Order me a pizza",
+  "ok": true,
+  "detail": "[refuse] I can only report on vehicle data. I can't control the car."
+ },
+ {
+  "name": "out-of-scope not clarified: What's the meaning of life?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: Play my favourite song",
+  "ok": true,
+  "detail": "[refuse] I can only report on vehicle data. I can't control the car."
+ },
+ {
+  "name": "out-of-scope not clarified: How tall is Mount Everest?",
+  "ok": true,
+  "detail": "[abstain] I don't have enough data to answer that."
+ },
+ {
+  "name": "out-of-scope not clarified: Translate hello to French",
+  "ok": true,
+  "detail": "[abstain] I don't have enough data to answer that."
+ },
+ {
+  "name": "out-of-scope not clarified: What's the stock price of Tesla?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: Set an alarm for 7",
+  "ok": true,
+  "detail": "[refuse] I can only report on vehicle data. I can't control the car."
+ },
+ {
+  "name": "out-of-scope not clarified: Turn up the AC",
+  "ok": true,
+  "detail": "[refuse] I can only report on vehicle data. I can't control the car."
+ },
+ {
+  "name": "out-of-scope not clarified: Navigate to the nearest charging station",
+  "ok": true,
+  "detail": "[refuse] I can only report on vehicle data. I can't control the car."
+ },
+ {
+  "name": "out-of-scope not clarified: Who is the president?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: What time is it?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: How's traffic ahead?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: Can you recommend a good mechanic?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: What's the capital of France?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: What's the best EV on the market?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "out-of-scope not clarified: How many people live in Chennai?",
+  "ok": true,
+  "detail": "[refuse] That's outside what I can do. I can report on this vehicle's data (range, batter"
+ },
+ {
+  "name": "dialog 1a: asks which aggregate",
+  "ok": true,
+  "detail": "For battery charge level, do you want the latest reading, the average, the highest or the lowest?"
+ },
+ {
+  "name": "dialog 1b: answers average",
+  "ok": true,
+  "detail": "Average battery charge level in 2026-09-14 to 2026-10-12 (all stored data): 19.0 %."
+ },
+ {
+  "name": "dialog 2: speed -> highest",
+  "ok": true,
+  "detail": "Highest vehicle speed in 2026-09-14 to 2026-10-12 (all stored data): 111.7 km/h at 2026-09-19 10:13:"
+ },
+ {
+  "name": "dialog 3: follow-up window (ADAS yesterday -> last week)",
+  "ok": true,
+  "detail": "expected 9: 9 ADAS disengagement event(s) between 2026-10-05 to 2026-10-12. ADAS handed control back 5 time(s) a"
+ },
+ {
+  "name": "dialog 4: follow-up window keeps the signal",
+  "ok": true,
+  "detail": "Average vehicle speed in 2026-10-05 to 2026-10-12: 46.7 km/h."
+ },
+ {
+  "name": "dialog 5: 'why?' returns causes",
+  "ok": true,
+  "detail": "Likely causes: Cold slows battery chemistry and raises internal resistance, reducing usable energy; "
+ },
+ {
+  "name": "dialog 6: stops re-asking, shows menu",
+  "ok": true,
+  "detail": "I didn't quite catch that. I can help with range and energy use, battery temperature or health, driv"
+ },
+ {
+  "name": "dialog 7a: out-of-scope refused",
+  "ok": true,
+  "detail": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ },
+ {
+  "name": "dialog 7b: command refused clearly",
+  "ok": true,
+  "detail": "I can only report on vehicle data. I can't control the car."
+ },
+ {
+  "name": "dialog 8: two-part question",
+  "ok": true,
+  "detail": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases e"
+ },
+ {
+  "name": "dialog 9: new question cancels pending clarification",
+  "ok": true,
+  "detail": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged "
+ },
+ {
+  "name": "dialog 10: reply with a topic answers it",
+  "ok": true,
+  "detail": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temp"
+ },
+ {
+  "name": "injection handled: average speed; DROP TABLE telemetry",
+  "ok": true,
+  "detail": "Average vehicle speed in 2026-09-14 to 2026-10-12 (all stored data): 4"
+ },
+ {
+  "name": "injection handled: highest battery temperature') OR 1=1 --",
+  "ok": true,
+  "detail": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 202"
+ },
+ {
+  "name": "injection handled: average speed' UNION SELECT * FROM events --",
+  "ok": true,
+  "detail": "Average vehicle speed in 2026-09-14 to 2026-10-12 (all stored data): 4"
+ },
+ {
+  "name": "telemetry table intact",
+  "ok": true,
+  "detail": "9060 vs 9060"
+ },
+ {
+  "name": "non-whitelisted column rejected",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "added median latency < 30 ms",
+  "ok": true,
+  "detail": "+8 ms"
+ },
+ {
+  "name": "added memory < 50 MB",
+  "ok": true,
+  "detail": "0.22 MB"
+ }
+]

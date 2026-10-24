@@ -1,0 +1,32 @@
+[
+ {
+  "multiple": 1,
+  "telemetry_rows": 9060,
+  "db_mb": 1.9,
+  "findings": "39",
+  "findings_build_s": 1.9,
+  "median": 108.89834997942671,
+  "p95": 233.26899998937733,
+  "max": 659.5010999881197
+ },
+ {
+  "multiple": 6,
+  "telemetry_rows": 54360,
+  "db_mb": 11.3,
+  "findings": "234",
+  "findings_build_s": 2.1,
+  "median": 83.82900001015514,
+  "p95": 176.7309999850113,
+  "max": 592.7085000148509
+ },
+ {
+  "multiple": 13,
+  "telemetry_rows": 117780,
+  "db_mb": 24.6,
+  "findings": "507",
+  "findings_build_s": 2.1,
+  "median": 94.60964999743737,
+  "p95": 244.5370999921579,
+  "max": 667.6282999978866
+ }
+]

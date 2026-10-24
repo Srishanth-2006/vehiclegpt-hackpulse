@@ -1,0 +1,730 @@
+{
+ "args": {
+  "model": "qwen2.5:1.5b",
+  "threads": 2,
+  "no_ai": true,
+  "questions": 0,
+  "out": "results/pc_noai.json"
+ },
+ "platform": {
+  "machine": "AMD64",
+  "system": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.5",
+  "cores_visible": 12,
+  "cores_allowed": null,
+  "ram_total_mb": 16095,
+  "cpu": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel"
+ },
+ "pi_before": {
+  "temp": null,
+  "throttled": null,
+  "cpu_mhz": null
+ },
+ "startup_s": 16.2,
+ "ram_idle_mb": {
+  "assistant": 627,
+  "model_server": null
+ },
+ "ram_ready_mb": {
+  "assistant": 627,
+  "model_server": 75,
+  "total": 701
+ },
+ "questions": 96,
+ "first_answer_ms": {
+  "p50": 75.9,
+  "p95": 1598.5,
+  "under_2s": 0.979
+ },
+ "final_answer_ms": {
+  "p50": 76.0,
+  "p95": 1598.5,
+  "under_2s": 0.979
+ },
+ "ai_answers": {
+  "n": 0,
+  "p50_ms": null,
+  "p95_ms": null
+ },
+ "ram_peak_mb": 702,
+ "within_2gb": true,
+ "pi_after": {
+  "temp": null,
+  "throttled": null,
+  "cpu_mhz": null
+ },
+ "rows": [
+  {
+   "q": "Why has my driving range reduced over the last two weeks?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1702.1343000233173,
+   "final_ms": 1702.1591999800876
+  },
+  {
+   "q": "Why is my car going less distance on a full charge lately?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 64.2077000811696,
+   "final_ms": 64.2315000295639
+  },
+  {
+   "q": "What is the reason for my reduced range this month?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 55.69499998819083,
+   "final_ms": 55.72639999445528
+  },
+  {
+   "q": "When did my efficiency show the largest drop?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1162.8326999489218,
+   "final_ms": 1162.857300019823
+  },
+  {
+   "q": "What happened before the battery overheating warning?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 63.2086000405252,
+   "final_ms": 63.2431999547407
+  },
+  {
+   "q": "Compare energy consumption between city and highway driving.",
+   "path": "template",
+   "ai": false,
+   "first_ms": 59.08560007810593,
+   "final_ms": 59.10750001203269
+  },
+  {
+   "q": "How does city driving efficiency compare to highway over the last two weeks?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 278.5765000153333,
+   "final_ms": 278.61420006956905
+  },
+  {
+   "q": "Why is my range worse than last week?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 846.4251999976113,
+   "final_ms": 846.4489000616595
+  },
+  {
+   "q": "Show all ADAS disengagement events from yesterday.",
+   "path": "template",
+   "ai": false,
+   "first_ms": 61.725599924102426,
+   "final_ms": 61.74699997063726
+  },
+  {
+   "q": "How many ADAS disengagements happened in the last 7 days?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 54.332599975168705,
+   "final_ms": 54.35240000952035
+  },
+  {
+   "q": "Why did the driver assist switch off yesterday?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 44.226599973626435,
+   "final_ms": 44.242699979804456
+  },
+  {
+   "q": "What was the highest battery temperature this month?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1598.5233000246808,
+   "final_ms": 1598.5469999723136
+  },
+  {
+   "q": "How much has my battery state of health dropped this month?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 91.30279999226332,
+   "final_ms": 91.32769994903356
+  },
+  {
+   "q": "Were there any diagnostic trouble codes this month?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1865.248900023289,
+   "final_ms": 1865.290299989283
+  },
+  {
+   "q": "Why did the 12 volt battery warning appear two days ago?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 419.0097999526188,
+   "final_ms": 419.03230000752956
+  },
+  {
+   "q": "Is my tire pressure low?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 42.80349996406585,
+   "final_ms": 42.818999965675175
+  },
+  {
+   "q": "My battery feels hot, should I worry?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 73.80279991775751,
+   "final_ms": 73.82249995134771
+  },
+  {
+   "q": "What does P0A80 mean?",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 35.28700000606477,
+   "final_ms": 35.304600023664534
+  },
+  {
+   "q": "What does code P0AFA stand for?",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 1052.7734000934288,
+   "final_ms": 1052.7919000014663
+  },
+  {
+   "q": "What is an ADAS disengagement?",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 42.725699953734875,
+   "final_ms": 42.74920001626015
+  },
+  {
+   "q": "Explain regenerative braking.",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 2415.7181000337005,
+   "final_ms": 2415.7304000109434
+  },
+  {
+   "q": "What is a normal battery temperature range?",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 50.033400068059564,
+   "final_ms": 50.058400025591254
+  },
+  {
+   "q": "What's the weather in Paris tomorrow?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 43.52489998564124,
+   "final_ms": 43.539099977351725
+  },
+  {
+   "q": "Book me a service appointment for Friday.",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 986.213699914515,
+   "final_ms": 986.2273000180721
+  },
+  {
+   "q": "Who won the cricket match yesterday?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 112.6564999576658,
+   "final_ms": 112.66840004827827
+  },
+  {
+   "q": "Lately my EV seems to run out of juice sooner. Any idea why?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1397.9945000028238,
+   "final_ms": 1398.0134000303224
+  },
+  {
+   "q": "Is cold weather hurting how far I can go?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 75.00700000673532,
+   "final_ms": 75.02490002661943
+  },
+  {
+   "q": "Compared with earlier this month, what's changed in how much energy I burn per km?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 65.87229995056987,
+   "final_ms": 65.89399999938905
+  },
+  {
+   "q": "Why does the dash show fewer km remaining than before?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1023.1716999551281,
+   "final_ms": 1023.1897999765351
+  },
+  {
+   "q": "Energy usage per kilometre, better or worse over the last two weeks?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 95.33110004849732,
+   "final_ms": 95.35620000679046
+  },
+  {
+   "q": "Does highway cruising cost me more battery than driving around town?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 53.536899969913065,
+   "final_ms": 53.55809989850968
+  },
+  {
+   "q": "Urban versus freeway efficiency, which is better?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 987.7094000112265,
+   "final_ms": 987.7299999352545
+  },
+  {
+   "q": "How much more energy do I use in traffic compared to open road?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 342.4534999066964,
+   "final_ms": 342.4926999723539
+  },
+  {
+   "q": "What was the peak pack temperature recorded?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 251.71430001500994,
+   "final_ms": 251.74620002508163
+  },
+  {
+   "q": "On what day did the battery overheat?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 2064.99199999962,
+   "final_ms": 2065.0254000211135
+  },
+  {
+   "q": "Has the battery aged noticeably over the month?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 123.45069996081293,
+   "final_ms": 123.47230000887066
+  },
+  {
+   "q": "Is the battery cooling working properly?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1184.4583000056446,
+   "final_ms": 1184.4721999950707
+  },
+  {
+   "q": "Which driver assist features switched off yesterday and why?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 42.042799992486835,
+   "final_ms": 42.066399939358234
+  },
+  {
+   "q": "How often does ADAS hand control back to me?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 51.68849998153746,
+   "final_ms": 51.70850001741201
+  },
+  {
+   "q": "Did frost on the windshield affect the assist system?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 49.387200037017465,
+   "final_ms": 49.40540005918592
+  },
+  {
+   "q": "Number of cruise control cancellations in the last week",
+   "path": "template",
+   "ai": false,
+   "first_ms": 983.0139999976382,
+   "final_ms": 983.0321000190452
+  },
+  {
+   "q": "List any error codes the car has logged this month",
+   "path": "template",
+   "ai": false,
+   "first_ms": 51.32050008978695,
+   "final_ms": 51.34800006635487
+  },
+  {
+   "q": "Explain code P0AFA in plain words",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 40.12669995427132,
+   "final_ms": 40.14599998481572
+  },
+  {
+   "q": "Has the car thrown any battery related codes?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1023.9503000630066,
+   "final_ms": 1023.9655000623316
+  },
+  {
+   "q": "Did the 12 volt system dip below normal at any time?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 56.49039999116212,
+   "final_ms": 56.51010002475232
+  },
+  {
+   "q": "Strange lights on the dash on the 10th, what was that?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 79.51850001700222,
+   "final_ms": 79.5347000239417
+  },
+  {
+   "q": "Tires feel soft, what pressure are they at?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 45.26150005403906,
+   "final_ms": 45.277100056409836
+  },
+  {
+   "q": "Has tyre pressure changed over the past two weeks?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1012.6250999746844,
+   "final_ms": 1012.647100025788
+  },
+  {
+   "q": "What went wrong on September 26th?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 73.28280003275722,
+   "final_ms": 73.30200006254017
+  },
+  {
+   "q": "Give me a summary of the last 48 hours",
+   "path": "template",
+   "ai": false,
+   "first_ms": 50.1757999882102,
+   "final_ms": 50.20299996249378
+  },
+  {
+   "q": "Anything I should be worried about with the car?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1063.2801000028849,
+   "final_ms": 1063.29600000754
+  },
+  {
+   "q": "Give me a health check of the vehicle",
+   "path": "template",
+   "ai": false,
+   "first_ms": 79.62019997648895,
+   "final_ms": 79.63529997505248
+  },
+  {
+   "q": "What does regenerative braking do?",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 68.81910003721714,
+   "final_ms": 68.83210001979023
+  },
+  {
+   "q": "What is the ideal operating temperature for the pack?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1037.6157000428066,
+   "final_ms": 1037.6355000771582
+  },
+  {
+   "q": "What does SoH mean?",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 32.836099970154464,
+   "final_ms": 32.85349998623133
+  },
+  {
+   "q": "What's the speed limit on this road?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 37.44139999616891,
+   "final_ms": 37.45659999549389
+  },
+  {
+   "q": "Play some music",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 33.88809994794428,
+   "final_ms": 33.89879991300404
+  },
+  {
+   "q": "Where is the closest service centre?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 30.959900002926588,
+   "final_ms": 30.979499919340014
+  },
+  {
+   "q": "Will it rain this weekend?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 1024.4317000033334,
+   "final_ms": 1024.4450999889523
+  },
+  {
+   "q": "How many seats does this car have?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 40.85370001848787,
+   "final_ms": 40.87729996535927
+  },
+  {
+   "q": "Lock the doors please",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 40.805700002238154,
+   "final_ms": 40.817800094373524
+  },
+  {
+   "q": "What's the tread depth on my tyres?",
+   "path": "no_data",
+   "ai": false,
+   "first_ms": 45.259500038810074,
+   "final_ms": 45.28269998263568
+  },
+  {
+   "q": "How much did I spend on charging?",
+   "path": "no_data",
+   "ai": false,
+   "first_ms": 47.15220001526177,
+   "final_ms": 47.16820002067834
+  },
+  {
+   "q": "batt temp?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1140.1398000307381,
+   "final_ms": 1140.1597000658512
+  },
+  {
+   "q": "any prob w/ tires",
+   "path": "template",
+   "ai": false,
+   "first_ms": 58.07180004194379,
+   "final_ms": 58.097300003282726
+  },
+  {
+   "q": "hey whats up with my range lol",
+   "path": "template",
+   "ai": false,
+   "first_ms": 104.19169999659061,
+   "final_ms": 104.21250003855675
+  },
+  {
+   "q": "What's making my EV use more electricity lately?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1207.6672000112012,
+   "final_ms": 1207.6915999641642
+  },
+  {
+   "q": "Did my car get less efficient over the past 14 days?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 80.45760006643832,
+   "final_ms": 80.48120001330972
+  },
+  {
+   "q": "Why am I losing so much distance in winter-like weather?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1205.3749999031425,
+   "final_ms": 1205.3996999748051
+  },
+  {
+   "q": "Is highway driving harder on the battery than city traffic?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 73.2870000647381,
+   "final_ms": 73.38329998310655
+  },
+  {
+   "q": "How warm did the battery pack reach?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1196.1752999341115,
+   "final_ms": 1196.2000000057742
+  },
+  {
+   "q": "Was there a time the battery got dangerously hot?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 93.78200001083314,
+   "final_ms": 93.80559995770454
+  },
+  {
+   "q": "Any signs the battery is degrading?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1236.6386000066996,
+   "final_ms": 1236.6566000273451
+  },
+  {
+   "q": "What caused the coolant problem?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 78.62899999599904,
+   "final_ms": 78.64379999227822
+  },
+  {
+   "q": "Did the lane centering disengage yesterday?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 46.631200006231666,
+   "final_ms": 46.65549995843321
+  },
+  {
+   "q": "What stopped the adaptive cruise from working?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 150.18700005020946,
+   "final_ms": 150.20569995976985
+  },
+  {
+   "q": "Count of assist disengagements this week",
+   "path": "template",
+   "ai": false,
+   "first_ms": 939.4784999312833,
+   "final_ms": 939.4925999222323
+  },
+  {
+   "q": "Which diagnostic codes showed up?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 48.88289992231876,
+   "final_ms": 48.90059994067997
+  },
+  {
+   "q": "What's code P0A80 about?",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 66.22269994113594,
+   "final_ms": 66.24099996406585
+  },
+  {
+   "q": "Did any code relate to the 12 volt circuit?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 308.6303999880329,
+   "final_ms": 308.64920001477003
+  },
+  {
+   "q": "Was the electrical system voltage ever low?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 854.4551000231877,
+   "final_ms": 854.4743000529706
+  },
+  {
+   "q": "How inflated are my tires lately?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 48.797199968248606,
+   "final_ms": 48.81720000412315
+  },
+  {
+   "q": "Is one of my tyres losing air?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 43.638500035740435,
+   "final_ms": 43.65890007466078
+  },
+  {
+   "q": "What was going on with the car on 10 October?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1062.213800032623,
+   "final_ms": 1062.229200033471
+  },
+  {
+   "q": "What happened two days ago?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 70.54530002642423,
+   "final_ms": 70.57079998776317
+  },
+  {
+   "q": "Is the car in good shape?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 76.86839997768402,
+   "final_ms": 76.88659999985248
+  },
+  {
+   "q": "Any red flags I should know about?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1014.0563999302685,
+   "final_ms": 1014.0758999623358
+  },
+  {
+   "q": "How does regen work?",
+   "path": "faq",
+   "ai": false,
+   "first_ms": 70.49089996144176,
+   "final_ms": 70.50300005357713
+  },
+  {
+   "q": "What battery temperature is too high?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 53.99549996946007,
+   "final_ms": 54.01660001371056
+  },
+  {
+   "q": "Can you recommend a good mechanic?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 1061.5354999899864,
+   "final_ms": 1061.5466000745073
+  },
+  {
+   "q": "What time is it?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 22.72030001040548,
+   "final_ms": 22.732599987648427
+  },
+  {
+   "q": "Increase the fan speed",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 24.46129999589175,
+   "final_ms": 24.472300079651177
+  },
+  {
+   "q": "How's traffic ahead?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 24.11030000075698,
+   "final_ms": 24.12029996048659
+  },
+  {
+   "q": "What's the capital of France?",
+   "path": "refuse",
+   "ai": false,
+   "first_ms": 97.36949997022748,
+   "final_ms": 97.38159994594753
+  },
+  {
+   "q": "wheres my range gone",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1634.836999932304,
+   "final_ms": 1634.8554999567568
+  },
+  {
+   "q": "cruise ctrl keeps quitting",
+   "path": "template",
+   "ai": false,
+   "first_ms": 56.54499994125217,
+   "final_ms": 56.571099907159805
+  }
+ ]
+}

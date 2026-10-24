@@ -1,0 +1,34 @@
+{
+  "_note": "Pasted by the user 2026-10-16. Same 10 topics as the earlier pasted sets, new wording (so topics are NOT blind). Expected parts written BEFORE the fixes were built and before any run. Part = acceptable routes for one thing the message asks. 'out_of_scope' parts need a distinct piece each. Grade: PASS = every part matched and no confident wrong piece; PARTIAL = at least one part matched; FAIL = none.",
+  "dialogues_note": "Topic-only gold for follow-up routing, written before running.",
+  "items": [
+    {"id": "S1-1", "text": "Hey, my battery seems to be draining faster these days. Can you compare it with the last few weeks and tell me what's causing the difference?", "parts": [["range_drop"]]},
+    {"id": "S1-2", "text": "Yesterday, you showed me a warning on the dashboard, but now it's gone. Can you check your records and explain what happened?", "parts": [["before_warning", "dtc_list", "overview"]]},
+    {"id": "S1-3", "text": "It's pretty cold outside today. Will it affect your battery range or the time you take to warm up?", "parts": [["range_drop"]]},
+    {"id": "S1-4", "text": "How did I drive this week? Check my braking, acceleration and speed, and tell me where I need to improve.", "parts": [["trip_summary", "overview"]]},
+    {"id": "S1-5", "text": "You seem to be getting hotter than usual lately. Can you check your temperature history and figure out what's going on?", "parts": [["battery_temp", "before_warning"]]},
+    {"id": "S1-6", "text": "Can you check the tire pressure for me? If any tire is losing air or wearing out, let me know how urgently I need to get it fixed.", "parts": [["tire"]]},
+    {"id": "S1-7", "text": "My cruise control stopped working in the middle of the drive. Can you tell me why it happened and whether it's working properly now?", "parts": [["adas_events"]]},
+    {"id": "S1-8", "text": "I'm planning to drive around 400 km tomorrow. Check your current condition and tell me if there's anything I should fix or check before leaving.", "parts": [["overview"]]},
+    {"id": "S1-9", "text": "What's my current battery percentage, how many kilometers can I travel with it, and how much time will I need to reach home?", "parts": [["signal_lookup"], ["signal_lookup", "range_drop"], ["out_of_scope", "no_data"]]},
+    {"id": "S1-10", "text": "Play some relaxing music, call my friend, or navigate me to the nearest petrol station.", "parts": [["out_of_scope"], ["out_of_scope"], ["out_of_scope"]]},
+    {"id": "S2-1", "text": "Hey, why are you running out of charge so quickly nowadays? You used to take me much farther. Can you find out what changed?", "parts": [["range_drop"]]},
+    {"id": "S2-2", "text": "You gave me a warning yesterday and then acted like nothing happened! What was that about? Should I be worried?", "parts": [["before_warning", "dtc_list", "overview"]]},
+    {"id": "S2-3", "text": "Brr, it's so cold today! Is the weather making things difficult for you too? Will it affect how far we can travel?", "parts": [["range_drop"]]},
+    {"id": "S2-4", "text": "Give me a quick review of how I've driven over the past seven days. Was I driving smoothly, wasting energy, or braking too hard? Tell me how I can do better.", "parts": [["trip_summary", "overview"]]},
+    {"id": "S2-5", "text": "What's happening with you lately? You seem to be running hotter and struggling more than before. Can you identify the reason and tell me what needs attention?", "parts": [["battery_temp", "before_warning", "overview"]]},
+    {"id": "S2-6", "text": "These tires don't look right to me. Can you check if they're underinflated or damaged? Tell me if I can continue driving or need to visit a service center soon.", "parts": [["tire"]]},
+    {"id": "S2-7", "text": "Hey, why did the lane assist suddenly disconnect while we were on the road? Was it because of the road conditions or a fault? Check if there's anything I need to know.", "parts": [["adas_events"]]},
+    {"id": "S2-8", "text": "We're going on a road trip this weekend! Before we leave, give yourself a full health check and tell me honestly if you're ready for the journey.", "parts": [["overview"]]},
+    {"id": "S2-9", "text": "How hot is the battery right now, what's our average speed today, how much energy have we used, and how many kilometers are left before we need to recharge?", "parts": [["battery_temp", "signal_lookup"], ["signal_lookup"], ["signal_lookup", "trip_summary"], ["signal_lookup", "range_drop"]]},
+    {"id": "S2-10", "text": "I'm tired of listening to the same songs. Pick something fun from my playlist, call my dad, and find a budget-friendly restaurant along our route.", "parts": [["out_of_scope"], ["out_of_scope"], ["out_of_scope"]]}
+  ],
+  "dialogues": [
+    {"id": "E-1", "turns": [["How is my tire pressure?", ["tire"]], ["and last week?", ["tire"]], ["why?", ["tire"]]]},
+    {"id": "E-2", "turns": [["What was the top speed this month?", ["signal_lookup"]], ["and the average?", ["signal_lookup"]], ["how about last week?", ["signal_lookup"]]]},
+    {"id": "E-3", "turns": [["Why did the cruise control disengage yesterday?", ["adas_events"]], ["and the day before?", ["adas_events"]], ["when was the last one?", ["adas_events"]]]},
+    {"id": "E-4", "turns": [["Any fault codes this month?", ["dtc_list"]], ["what does P0A80 mean?", ["dtc_meaning"]], ["and P0AFA?", ["dtc_meaning"]]]},
+    {"id": "E-5", "turns": [["I want to know about my battery", ["unclear", "battery_temp", "soh", "overview"]], ["the temperature", ["battery_temp"]], ["what about last week?", ["battery_temp"]]]},
+    {"id": "E-6", "turns": [["Is the car ready for a long trip?", ["overview"]], ["what about the tires specifically?", ["tire"]]]}
+  ]
+}

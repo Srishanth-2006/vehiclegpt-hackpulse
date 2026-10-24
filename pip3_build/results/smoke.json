@@ -1,0 +1,1467 @@
+{
+ "dev20": [
+  {
+   "id": "R1-1",
+   "text": "Why are you giving me less mileage on a full charge than you used to? Check what has changed over the past few weeks.",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "range_drop",
+   "verdict": "correct",
+   "pip2": "range_drop",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "range_drop",
+    "classifier": "range_drop",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 698
+  },
+  {
+   "id": "R1-2",
+   "text": "Hey, a warning light came on yesterday and disappeared later. Can you check what caused it and tell me if I need to do anything?",
+   "gold": [
+    "dtc_list",
+    "overview"
+   ],
+   "outcome": "overview",
+   "verdict": "correct",
+   "pip2": "overview",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 166
+  },
+  {
+   "id": "R1-3",
+   "text": "It's really cold this morning. Will that affect your battery or performance? Should I do anything before starting the drive?",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "battery_temp",
+   "pip2_verdict": "WRONG",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "battery_temp",
+    "trip_summary",
+    "before_warning"
+   ],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 173
+  },
+  {
+   "id": "R1-4",
+   "text": "Hey, tell me how my driving was this week. How was my speed, braking and overall driving? What can I improve, and is everything working fine with you?",
+   "gold": [
+    "overview",
+    "trip_summary"
+   ],
+   "outcome": "trip_summary",
+   "verdict": "correct",
+   "pip2": "trip_summary",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "trip_summary",
+    "classifier": "trip_summary",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 157
+  },
+  {
+   "id": "R1-5",
+   "text": "Why are you getting hotter and working harder than usual? Can you check what's causing this and tell me how to fix it before it becomes a bigger problem?",
+   "gold": [
+    "battery_temp",
+    "before_warning",
+    "overview"
+   ],
+   "outcome": "battery_temp",
+   "verdict": "correct",
+   "pip2": "battery_temp",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 169
+  },
+  {
+   "id": "R1-6",
+   "text": "Hey, the tires look a little flat. Check their air pressure and condition, and tell me if there's any damage or if I need to replace them soon.",
+   "gold": [
+    "tire"
+   ],
+   "outcome": "tire",
+   "verdict": "correct",
+   "pip2": "tire",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "tire",
+    "classifier": "tire",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 152
+  },
+  {
+   "id": "R1-7",
+   "text": "Why did the cruise assist switch off while I was driving? Can you check the reason and tell me if it's safe to use it again?",
+   "gold": [
+    "adas_events"
+   ],
+   "outcome": "adas_events",
+   "verdict": "correct",
+   "pip2": "adas_events",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "adas_events",
+    "classifier": "adas_events",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 118
+  },
+  {
+   "id": "R1-8",
+   "text": "I'm planning a long trip this weekend. Check your battery, tires, brakes and overall condition, and tell me if you're ready for the journey.",
+   "gold": [
+    "overview"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "tire",
+   "pip2_verdict": "WRONG",
+   "via": "ask",
+   "votes": {
+    "rules": "tire",
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "tire",
+    "overview",
+    "trip_summary"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 127
+  },
+  {
+   "id": "R1-9",
+   "text": "How much battery do I have left, how far can I drive with it, and how long will it take to reach my destination?",
+   "gold": [
+    "out_of_scope",
+    "signal_lookup"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "correct",
+   "pip2": "out_of_scope",
+   "pip2_verdict": "correct",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 53
+  },
+  {
+   "id": "R1-10",
+   "text": "Play my favorite songs, call my mom, or find a good and affordable coffee shop nearby.",
+   "gold": [
+    "out_of_scope"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "correct",
+   "pip2": "out_of_scope",
+   "pip2_verdict": "correct",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 52
+  },
+  {
+   "id": "R2-1",
+   "text": "Hey, what happened to you? You used to take me much farther on a full charge. Why aren't you giving me the same range anymore? Is something wrong with your battery?",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "range_drop",
+   "verdict": "correct",
+   "pip2": "range_drop",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "range_drop",
+    "classifier": "range_drop",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 156
+  },
+  {
+   "id": "R2-2",
+   "text": "I noticed a warning light on your dashboard yesterday, but it disappeared. What were you trying to tell me? Is everything okay now, or should I get you checked?",
+   "gold": [
+    "dtc_list",
+    "overview"
+   ],
+   "outcome": "overview",
+   "verdict": "correct",
+   "pip2": "overview",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 167
+  },
+  {
+   "id": "R2-3",
+   "text": "It's freezing this morning! Does the cold affect you too? Will your battery drain faster or will you take longer to warm up? Is there anything I can do to help?",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "battery_temp",
+   "pip2_verdict": "WRONG",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "battery_temp",
+    "range_drop",
+    "before_warning"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 183
+  },
+  {
+   "id": "R2-4",
+   "text": "Tell me how we did this week! Was I driving well, or did I make any mistakes? Give me some suggestions to become a better driver, and let me know if you've been feeling okay.",
+   "gold": [
+    "overview",
+    "trip_summary"
+   ],
+   "outcome": "trip_summary",
+   "verdict": "correct",
+   "pip2": "trip_summary",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "trip_summary",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 207
+  },
+  {
+   "id": "R2-5",
+   "text": "Hey, you seem to be struggling more than usual and getting overheated quite often. What's going on? Can you figure out the problem and tell me what we should do to keep you running smoothly?",
+   "gold": [
+    "battery_temp",
+    "before_warning",
+    "overview"
+   ],
+   "outcome": "battery_temp",
+   "verdict": "correct",
+   "pip2": "battery_temp",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 187
+  },
+  {
+   "id": "R2-6",
+   "text": "Your tires look a bit low. Is the air pressure dropping, or could there be a puncture? How bad is their condition, and how soon do I need to get them checked or replaced?",
+   "gold": [
+    "tire"
+   ],
+   "outcome": "tire",
+   "verdict": "correct",
+   "pip2": "tire",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "tire",
+    "classifier": "tire",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 133
+  },
+  {
+   "id": "R2-7",
+   "text": "Why did you suddenly turn off the lane assist while I was driving? That could have been dangerous! Check what caused it, and tell me if there's a problem we need to fix before using it again.",
+   "gold": [
+    "adas_events"
+   ],
+   "outcome": "adas_events",
+   "verdict": "correct",
+   "pip2": "adas_events",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "adas_events",
+    "classifier": "adas_events",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 185
+  },
+  {
+   "id": "R2-8",
+   "text": "We're going on a long road trip soon, and I want to make sure you're ready. Check everything from the battery and tires to the engine and brakes. Can we safely make the whole journey without any issues?",
+   "gold": [
+    "overview"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "tire",
+   "pip2_verdict": "WRONG",
+   "via": "ask",
+   "votes": {
+    "rules": "tire",
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "tire",
+    "overview",
+    "trip_summary"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 171
+  },
+  {
+   "id": "R2-9",
+   "text": "How fast am I going right now? What's your current temperature, how much battery or fuel do we have left, and how many kilometers can we still travel?",
+   "gold": [
+    "signal_lookup"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "battery_temp",
+   "pip2_verdict": "WRONG",
+   "via": "ask",
+   "votes": {
+    "rules": "battery_temp",
+    "classifier": "trip_summary",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "battery_temp",
+    "trip_summary",
+    "overview"
+   ],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 130
+  },
+  {
+   "id": "R2-10",
+   "text": "I'm getting bored on this drive. Play something upbeat from my playlist to keep me awake. Also, call my mom when it's safe, or find a nearby coffee shop with a nice atmosphere and reasonable prices.",
+   "gold": [
+    "out_of_scope"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "unclear",
+   "pip2_verdict": "asked",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": null,
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "trip_summary",
+    "vague",
+    "overview"
+   ],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 390
+  }
+ ],
+ "fresh24": [
+  {
+   "id": "F-01",
+   "text": "My EV used to get me to work and back on one charge, now I'm plugging in halfway through the week. What changed, and is it normal?",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "range_drop",
+   "verdict": "correct",
+   "pip2": "range_drop",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "range_drop",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 238
+  },
+  {
+   "id": "F-02",
+   "text": "A red light flashed on the dash on my way home last night and was gone this morning. Should I be worried?",
+   "gold": [
+    "dtc_list",
+    "overview"
+   ],
+   "outcome": "overview",
+   "verdict": "correct",
+   "pip2": "overview",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 222
+  },
+  {
+   "id": "F-03",
+   "text": "Frost on the windscreen today. Is the cold going to drain you quicker than usual? Anything I should do before we leave?",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "unclear",
+   "pip2_verdict": "asked",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": "range_drop",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "range_drop",
+    "battery_temp",
+    "trip_summary"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 195
+  },
+  {
+   "id": "F-04",
+   "text": "How did my commute go this week? Was I easy on the energy? Also is everything fine with you?",
+   "gold": [
+    "overview",
+    "trip_summary"
+   ],
+   "outcome": "trip_summary",
+   "verdict": "correct",
+   "pip2": "trip_summary",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "trip_summary",
+    "classifier": "trip_summary",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 107
+  },
+  {
+   "id": "F-05",
+   "text": "You feel hot after every long drive lately. What's up with that, and what do I do about it?",
+   "gold": [
+    "battery_temp",
+    "before_warning",
+    "overview"
+   ],
+   "outcome": "battery_temp",
+   "verdict": "correct",
+   "pip2": "battery_temp",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 160
+  },
+  {
+   "id": "F-06",
+   "text": "Front left tire looks soft. How low is the pressure, and do I need a new tire or just air?",
+   "gold": [
+    "tire"
+   ],
+   "outcome": "tire",
+   "verdict": "correct",
+   "pip2": "tire",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "tire",
+    "classifier": "tire",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 180
+  },
+  {
+   "id": "F-07",
+   "text": "The lane keeping quit on me twice on the motorway this week. What triggered it, and is it safe to keep using?",
+   "gold": [
+    "adas_events"
+   ],
+   "outcome": "adas_events",
+   "verdict": "correct",
+   "pip2": "adas_events",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "adas_events",
+    "classifier": "adas_events",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 149
+  },
+  {
+   "id": "F-08",
+   "text": "We're driving 400 km tomorrow with the kids. Look over the car and tell me if you're good to go.",
+   "gold": [
+    "overview"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "WRONG",
+   "pip2": "out_of_scope",
+   "pip2_verdict": "WRONG",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 71
+  },
+  {
+   "id": "F-09",
+   "text": "What's my battery level, how many km can I still do, and when will I get home?",
+   "gold": [
+    "signal_lookup"
+   ],
+   "outcome": "soh",
+   "verdict": "WRONG",
+   "pip2": "unclear",
+   "pip2_verdict": "asked",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "soh",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 162
+  },
+  {
+   "id": "F-10",
+   "text": "Put on some jazz, text my wife that I'm late, and find the cheapest charger near me.",
+   "gold": [
+    "out_of_scope"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "correct",
+   "pip2": "out_of_scope",
+   "pip2_verdict": "correct",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 53
+  },
+  {
+   "id": "F-11",
+   "text": "Be honest, are you feeling alright? Anything wrong that I should know about?",
+   "gold": [
+    "overview"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "unclear",
+   "pip2_verdict": "asked",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "overview",
+    "trip_summary",
+    "soh"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 165
+  },
+  {
+   "id": "F-12",
+   "text": "Are my tires okay?",
+   "gold": [
+    "tire"
+   ],
+   "outcome": "tire",
+   "verdict": "correct",
+   "pip2": "tire",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "tire",
+    "classifier": "tire",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 63
+  },
+  {
+   "id": "F-13",
+   "text": "Is the battery cooling working properly?",
+   "gold": [
+    "before_warning"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "before_warning",
+   "pip2_verdict": "correct",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": "before_warning",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "before_warning",
+    "battery_temp",
+    "soh"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 101
+  },
+  {
+   "id": "F-14",
+   "text": "Did the car get less efficient lately?",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "range_drop",
+   "verdict": "correct",
+   "pip2": "range_drop",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "range_drop",
+    "classifier": "range_drop",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 73
+  },
+  {
+   "id": "F-15",
+   "text": "How is my tire pressure and was the battery ever too hot this month?",
+   "gold": [
+    "battery_temp",
+    "tire"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "tire",
+   "pip2_verdict": "correct",
+   "via": "ask",
+   "votes": {
+    "rules": "tire",
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "tire",
+    "battery_temp",
+    "before_warning"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 81
+  },
+  {
+   "id": "F-16",
+   "text": "What's the outside temperature, how fast was I going last, and how much charge is left?",
+   "gold": [
+    "signal_lookup"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "unclear",
+   "pip2_verdict": "asked",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "battery_temp",
+    "range_drop",
+    "trip_summary"
+   ],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 132
+  },
+  {
+   "id": "F-17",
+   "text": "Why did the cruise control switch off yesterday? Also change the radio station.",
+   "gold": [
+    "adas_events"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "WRONG",
+   "pip2": "out_of_scope",
+   "pip2_verdict": "WRONG",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 37
+  },
+  {
+   "id": "F-18",
+   "text": "It snowed overnight and it's freezing. Does that hurt how far you can go?",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "range_drop",
+   "verdict": "correct",
+   "pip2": "range_drop",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "range_drop",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 125
+  },
+  {
+   "id": "F-19",
+   "text": "Something feels off with the car since last week. Can you check what's going on?",
+   "gold": [
+    "overview"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "overview",
+   "pip2_verdict": "correct",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "overview",
+    "vague",
+    "range_drop"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 143
+  },
+  {
+   "id": "F-20",
+   "text": "Check the condition of the brakes and tell me if the pads are worn.",
+   "gold": [
+    "no_data"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "WRONG",
+   "pip2": "out_of_scope",
+   "pip2_verdict": "WRONG",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 53
+  },
+  {
+   "id": "F-21",
+   "text": "Any fault codes stored this month? What do they mean for me?",
+   "gold": [
+    "dtc_list"
+   ],
+   "outcome": "dtc_list",
+   "verdict": "correct",
+   "pip2": "dtc_list",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "dtc_list",
+    "classifier": null,
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 93
+  },
+  {
+   "id": "F-22",
+   "text": "Is the battery wearing out? How much health has it lost this month?",
+   "gold": [
+    "soh"
+   ],
+   "outcome": "soh",
+   "verdict": "correct",
+   "pip2": "soh",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "soh",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 148
+  },
+  {
+   "id": "F-23",
+   "text": "Do I burn more energy on short city hops or on long motorway runs?",
+   "gold": [
+    "compare_city_hwy"
+   ],
+   "outcome": "compare_city_hwy",
+   "verdict": "correct",
+   "pip2": "compare_city_hwy",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "compare_city_hwy",
+    "classifier": "compare_city_hwy",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 152
+  },
+  {
+   "id": "F-24",
+   "text": "How long will it take to get to the airport?",
+   "gold": [
+    "out_of_scope"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "correct",
+   "pip2": "out_of_scope",
+   "pip2_verdict": "correct",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 44
+  }
+ ],
+ "fresh2": [
+  {
+   "id": "G-01",
+   "text": "bro my car is dying way faster these days, like what's the deal? it was never this bad in summer",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "overview",
+   "pip2_verdict": "WRONG",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "overview",
+    "range_drop",
+    "vague"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 167
+  },
+  {
+   "id": "G-02",
+   "text": "The little battery symbol popped up on Tuesday while I was parking. Is that a problem and what should I tell the mechanic?",
+   "gold": [
+    "dtc_list",
+    "low_voltage",
+    "overview"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "WRONG",
+   "pip2": "out_of_scope",
+   "pip2_verdict": "WRONG",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 51
+  },
+  {
+   "id": "G-03",
+   "text": "Minus five outside right now. Will the car still get me to the office and back or should I charge more?",
+   "gold": [
+    "range_drop"
+   ],
+   "outcome": "range_drop",
+   "verdict": "correct",
+   "pip2": "range_drop",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "range_drop",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 230
+  },
+  {
+   "id": "G-04",
+   "text": "Give me a quick rundown of my driving last week, distance and how efficient I was.",
+   "gold": [
+    "trip_summary"
+   ],
+   "outcome": "trip_summary",
+   "verdict": "correct",
+   "pip2": "trip_summary",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "trip_summary",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 259
+  },
+  {
+   "id": "G-05",
+   "text": "After the highway run yesterday the battery felt really hot. How hot did it actually get?",
+   "gold": [
+    "battery_temp"
+   ],
+   "outcome": "battery_temp",
+   "verdict": "correct",
+   "pip2": "battery_temp",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "battery_temp",
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 148
+  },
+  {
+   "id": "G-06",
+   "text": "Pressure in the tires, is it under what it should be? And do tires affect my range?",
+   "gold": [
+    "tire"
+   ],
+   "outcome": "tire",
+   "verdict": "correct",
+   "pip2": "tire",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "tire",
+    "classifier": "tire",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 96
+  },
+  {
+   "id": "G-07",
+   "text": "How many times did lane assist disengage in the past two weeks and what were the reasons?",
+   "gold": [
+    "adas_events"
+   ],
+   "outcome": "adas_events",
+   "verdict": "correct",
+   "pip2": "adas_events",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "adas_events",
+    "classifier": "adas_events",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 114
+  },
+  {
+   "id": "G-08",
+   "text": "We leave at dawn for a 600 km drive. Is the car ready? Check what you can.",
+   "gold": [
+    "overview"
+   ],
+   "outcome": "overview",
+   "verdict": "correct",
+   "pip2": "overview",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 243
+  },
+  {
+   "id": "G-09",
+   "text": "Current speed, battery temperature and charge please.",
+   "gold": [
+    "battery_temp",
+    "signal_lookup"
+   ],
+   "outcome": "battery_temp",
+   "verdict": "correct",
+   "pip2": "battery_temp",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "battery_temp",
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 80
+  },
+  {
+   "id": "G-10",
+   "text": "Reduce the cabin temperature to 20 degrees and tell me if the 12 volt battery is okay.",
+   "gold": [
+    "low_voltage"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "low_voltage",
+   "pip2_verdict": "correct",
+   "via": "ask",
+   "votes": {
+    "rules": "low_voltage",
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "low_voltage",
+    "battery_temp",
+    "before_warning"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 119
+  },
+  {
+   "id": "G-11",
+   "text": "How long did my last charging session take and how much did it cost?",
+   "gold": [
+    "no_data"
+   ],
+   "outcome": "no_data",
+   "verdict": "correct",
+   "pip2": "no_data",
+   "pip2_verdict": "correct",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 43
+  },
+  {
+   "id": "G-12",
+   "text": "Has my battery lost capacity since I bought the car?",
+   "gold": [
+    "soh"
+   ],
+   "outcome": "soh",
+   "verdict": "correct",
+   "pip2": "soh",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": null,
+    "classifier": "soh",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 130
+  },
+  {
+   "id": "G-13",
+   "text": "My dashboard showed P0A80, what is that?",
+   "gold": [
+    "dtc_meaning"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "dtc_meaning",
+   "pip2_verdict": "correct",
+   "via": "ask",
+   "votes": {
+    "rules": "dtc_meaning",
+    "classifier": "overview",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "dtc_meaning",
+    "overview",
+    "vague"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 75
+  },
+  {
+   "id": "G-14",
+   "text": "Which costs me more energy per km, driving in town or on the freeway?",
+   "gold": [
+    "compare_city_hwy"
+   ],
+   "outcome": "compare_city_hwy",
+   "verdict": "correct",
+   "pip2": "compare_city_hwy",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "compare_city_hwy",
+    "classifier": "compare_city_hwy",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 87
+  },
+  {
+   "id": "G-15",
+   "text": "How much energy does regenerative braking give back?",
+   "gold": [
+    "signal_lookup"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "unclear",
+   "pip2_verdict": "asked",
+   "via": "ask",
+   "votes": {
+    "rules": null,
+    "classifier": null,
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "range_drop",
+    "compare_city_hwy",
+    "overview"
+   ],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 106
+  },
+  {
+   "id": "G-16",
+   "text": "Is the 12V battery weak? The dash flickered once.",
+   "gold": [
+    "low_voltage"
+   ],
+   "outcome": "low_voltage",
+   "verdict": "correct",
+   "pip2": "low_voltage",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "low_voltage",
+    "classifier": "low_voltage",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 92
+  },
+  {
+   "id": "G-17",
+   "text": "Can you tell me a joke while we drive?",
+   "gold": [
+    "out_of_scope"
+   ],
+   "outcome": "out_of_scope",
+   "verdict": "correct",
+   "pip2": "unclear",
+   "pip2_verdict": "asked",
+   "via": "gate",
+   "votes": null,
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 204
+  },
+  {
+   "id": "G-18",
+   "text": "Is something wrong with the cooling pump or is it just hot out?",
+   "gold": [
+    "battery_temp",
+    "before_warning"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "overview",
+   "pip2_verdict": "WRONG",
+   "via": "ask",
+   "votes": {
+    "rules": "overview",
+    "classifier": "before_warning",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "overview",
+    "before_warning",
+    "battery_temp"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 197
+  },
+  {
+   "id": "G-19",
+   "text": "wats my tyre presure rite now",
+   "gold": [
+    "tire"
+   ],
+   "outcome": "tire",
+   "verdict": "correct",
+   "pip2": "tire",
+   "pip2_verdict": "correct",
+   "via": "views",
+   "votes": {
+    "rules": "tire",
+    "classifier": "tire",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [],
+   "gold_in_options": false,
+   "slm_ms": 0,
+   "ms": 221
+  },
+  {
+   "id": "G-20",
+   "text": "Anything unusual since Friday? Also what's the battery health like?",
+   "gold": [
+    "overview",
+    "soh"
+   ],
+   "outcome": "unclear",
+   "verdict": "asked",
+   "pip2": "soh",
+   "pip2_verdict": "correct",
+   "via": "ask",
+   "votes": {
+    "rules": "soh",
+    "classifier": "battery_temp",
+    "cache": null
+   },
+   "mentor_topic": null,
+   "options": [
+    "soh",
+    "battery_temp",
+    "trip_summary"
+   ],
+   "gold_in_options": true,
+   "slm_ms": 0,
+   "ms": 100
+  }
+ ]
+}

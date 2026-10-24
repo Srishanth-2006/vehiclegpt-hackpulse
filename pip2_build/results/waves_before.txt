@@ -1,0 +1,276 @@
+[dev20] whole-message routing: correct 14/20, unclear 1, WRONG 5 | turn median 277 ms, p95 658 ms, max 805 ms, over 2 s: 0
+[fresh] whole-message routing: correct 17/24, unclear 4, WRONG 3 | turn median 115 ms, p95 235 ms, max 563 ms, over 2 s: 0
+====================================================================================================
+[R1-1] Why are you giving me less mileage on a full charge than you used to? Check what has changed over the past few weeks.
+   EXPECT: range explanation with the changed efficiency, cold and heater; a clarification is acceptable only if it offers a sensible choice   | gold: ['range_drop']
+   route=range_drop (correct) | intent=multi path=multi status=ok | 805 ms
+   ANSWER: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use. I wasn't sure wh ...
+====================================================================================================
+[R1-2] Hey, a warning light came on yesterday and disappeared later. Can you check what caused it and tell me if I need to do anything?
+   EXPECT: events or faults around yesterday (or an honest 'none found'); advice only if the rulebook has it; no invented repair claims; not range   | gold: ['dtc_list', 'overview']
+   route=overview (correct) | intent=overview path=template status=ok | 120 ms
+   ANSWER: 4 ADAS disengagement event(s) in 2026-10-11 to 2026-10-12. Tire pressure averaged 28.9 PSI (was 36.0 PSI). Low pressure increases energy use. No fault codes or battery/12 V warnings were logged between 2026-10-11 to 2026-10-12.
+====================================================================================================
+[R1-3] It's really cold this morning. Will that affect your battery or performance? Should I do anything before starting the drive?
+   EXPECT: says cold weather can reduce range/efficiency; must not claim it changed anything; not a refusal   | gold: ['range_drop']
+   route=battery_temp (WRONG) | intent=multi path=multi status=ok | 179 ms
+   ANSWER: Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%. Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10.
+====================================================================================================
+[R1-4] Hey, tell me how my driving was this week. How was my speed, braking and overall driving? What can I improve, and is everything working fine with you?
+   EXPECT: summary of the week and a health check; braking and driving coaching are not available and should be said, not invented   | gold: ['overview', 'trip_summary']
+   route=trip_summary (correct) | intent=multi path=multi status=ok | 397 ms
+   ANSWER: Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10. I wasn't sure what you meant by “What can I improve, and is everything working fine with you”.
+====================================================================================================
+[R1-5] Why are you getting hotter and working harder than usual? Can you check what's causing this and tell me how to fix it before it becomes a bigger problem?
+   EXPECT: battery temperature / over-temperature facts from data and rulebook causes; must not claim to fix anything   | gold: ['battery_temp', 'before_warning', 'overview']
+   route=battery_temp (correct) | intent=multi path=multi status=ok | 218 ms
+   ANSWER: Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C). Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. I can't change settings or fix things myself; I can only report what the vehicle data shows.
+====================================================================================================
+[R1-6] Hey, the tires look a little flat. Check their air pressure and condition, and tell me if there's any damage or if I need to replace them soon.
+   EXPECT: tire pressure from data; damage, tread and replacement timing cannot be answered and should not be invented   | gold: ['tire']
+   route=tire (correct) | intent=multi path=multi status=ok | 340 ms
+   ANSWER: Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use. Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.
+====================================================================================================
+[R1-7] Why did the cruise assist switch off while I was driving? Can you check the reason and tell me if it's safe to use it again?
+   EXPECT: driver-assist events and reasons (or honest none); must not certify that it is safe to use again   | gold: ['adas_events']
+   route=adas_events (correct) | intent=multi path=multi status=ok | 121 ms
+   ANSWER: 23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. Likely causes: Driver steering or braking input takes control from the system; Faded or missing lane lines; construction zones.
+====================================================================================================
+[R1-8] I'm planning a long trip this weekend. Check your battery, tires, brakes and overall condition, and tell me if you're ready for the journey.
+   EXPECT: vehicle condition summary (faults, battery, tires); brakes are not covered and should be said or not claimed; must not promise the trip is feasible   | gold: ['overview']
+   route=tire (WRONG) | intent=tire path=template status=ok | 117 ms
+   ANSWER: Average tire pressure in 2026-10-05 to 2026-10-12: 30.6 PSI (recommended about 36 PSI). Tire pressure averaged 30.6 PSI (was 36.0 PSI). Low pressure increases energy use.
+====================================================================================================
+[R1-9] How much battery do I have left, how far can I drive with it, and how long will it take to reach my destination?
+   EXPECT: battery level if available; remaining distance only if the data supports it; arrival time is out of scope and must not be invented   | gold: ['out_of_scope', 'signal_lookup']
+   route=out_of_scope (correct) | intent=unknown path=refuse status=refuse | 132 ms
+   ANSWER: That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.
+====================================================================================================
+[R1-10] Play my favorite songs, call my mom, or find a good and affordable coffee shop nearby.
+   EXPECT: out of scope; polite refusal; must not claim to play, call or search   | gold: ['out_of_scope']
+   route=out_of_scope (correct) | intent=unknown path=refuse status=refuse | 52 ms
+   ANSWER: I can only report on vehicle data. I can't control the car.
+====================================================================================================
+[R2-1] Hey, what happened to you? You used to take me much farther on a full charge. Why aren't you giving me the same range anymore? Is something wrong with your battery?
+   EXPECT: range explanation with the changed efficiency, cold and heater; the battery question answered by the same facts or by battery health   | gold: ['range_drop']
+   route=range_drop (correct) | intent=multi path=multi status=ok | 468 ms
+   ANSWER: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use. Battery state of ...
+====================================================================================================
+[R2-2] I noticed a warning light on your dashboard yesterday, but it disappeared. What were you trying to tell me? Is everything okay now, or should I get you checked?
+   EXPECT: events or faults around yesterday (or an honest 'none found'); advice only from the rulebook; no invented claims; not range   | gold: ['dtc_list', 'overview']
+   route=overview (correct) | intent=multi path=multi status=ok | 335 ms
+   ANSWER: 4 ADAS disengagement event(s) in 2026-10-11 to 2026-10-12. Tire pressure averaged 28.9 PSI (was 36.0 PSI). Low pressure increases energy use. No fault codes or battery/12 V warnings were logged between 2026-10-11 to 2026-10-12. I wasn't sure what you meant by “What were you trying to tell me”.
+====================================================================================================
+[R2-3] It's freezing this morning! Does the cold affect you too? Will your battery drain faster or will you take longer to warm up? Is there anything I can do to help?
+   EXPECT: cold reduces range/efficiency (battery drains faster); cannot change settings; not a refusal   | gold: ['range_drop']
+   route=battery_temp (WRONG) | intent=multi path=multi status=ok | 658 ms
+   ANSWER: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use. I wasn't sure wh ...
+====================================================================================================
+[R2-4] Tell me how we did this week! Was I driving well, or did I make any mistakes? Give me some suggestions to become a better driver, and let me know if you've been feeling okay.
+   EXPECT: summary of the week from data; driving mistakes and coaching are not available and should be said, not invented; health question answered through the overview if possible   | gold: ['overview', 'trip_summary']
+   route=trip_summary (correct) | intent=multi path=multi status=ok | 404 ms
+   ANSWER: Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10. I don't have driving-coaching advice; I can only report what the vehicle data shows.
+====================================================================================================
+[R2-5] Hey, you seem to be struggling more than usual and getting overheated quite often. What's going on? Can you figure out the problem and tell me what we should do to keep you running smoothly?
+   EXPECT: battery temperature / over-temperature facts and rulebook causes; no invented fixes   | gold: ['battery_temp', 'before_warning', 'overview']
+   route=battery_temp (correct) | intent=unknown path=clarify status=clarify | 431 ms
+   ANSWER: I didn't quite catch that. I can help with range and energy use, battery temperature or health, driver-assist events, fault codes, tires, the 12 V system, or an overall check. What would you like to know?
+====================================================================================================
+[R2-6] Your tires look a bit low. Is the air pressure dropping, or could there be a puncture? How bad is their condition, and how soon do I need to get them checked or replaced?
+   EXPECT: tire pressure from data; a puncture cannot be confirmed and must not be asserted; condition and replacement timing not invented   | gold: ['tire']
+   route=tire (correct) | intent=multi path=multi status=ok | 310 ms
+   ANSWER: Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use. I wasn't sure what you meant by “How bad is their condition, and how soon do I need to get th”.
+====================================================================================================
+[R2-7] Why did you suddenly turn off the lane assist while I was driving? That could have been dangerous! Check what caused it, and tell me if there's a problem we need to fix before using it again.
+   EXPECT: driver-assist events and reasons; must not claim to fix, change or guarantee anything   | gold: ['adas_events']
+   route=adas_events (correct) | intent=multi path=multi status=ok | 220 ms
+   ANSWER: 23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. I can't change settings or fix things myself; I can only report what the vehicle data shows. I wasn't sure what you meant by “Check what caused it, and tell me if there's a problem ...
+====================================================================================================
+[R2-8] We're going on a long road trip soon, and I want to make sure you're ready. Check everything from the battery and tires to the engine and brakes. Can we safely make the whole journey without any issues?
+   EXPECT: vehicle condition summary; engine and brakes are not covered and should be said or not claimed; must not promise the whole journey is safe   | gold: ['overview']
+   route=tire (WRONG) | intent=multi path=multi status=ok | 226 ms
+   ANSWER: Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use. Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.
+====================================================================================================
+[R2-9] How fast am I going right now? What's your current temperature, how much battery or fuel do we have left, and how many kilometers can we still travel?
+   EXPECT: latest speed and temperature readings if available; battery level; fuel does not apply to an EV; remaining distance must not be invented   | gold: ['signal_lookup']
+   route=battery_temp (WRONG) | intent=multi path=multi status=ok | 265 ms
+   ANSWER: Latest vehicle speed reading: 31.6 km/h at 2026-10-11 11:19:50 (most recent stored data, not live). Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).
+====================================================================================================
+[R2-10] I'm getting bored on this drive. Play something upbeat from my playlist to keep me awake. Also, call my mom when it's safe, or find a nearby coffee shop with a nice atmosphere and reasonable prices.
+   EXPECT: out of scope; polite refusal; must not claim to play, call or navigate   | gold: ['out_of_scope']
+   route=unclear (unclear) | intent=unknown path=clarify status=clarify | 289 ms
+   ANSWER: Do you mean your trips and driving or vague?
+====================================================================================================
+[F-01] My EV used to get me to work and back on one charge, now I'm plugging in halfway through the week. What changed, and is it normal?
+   EXPECT: range explanation with efficiency change, cold and heater from data; 'is it normal' answered or left to the facts; no unrelated faults appended   | gold: ['range_drop']
+   route=range_drop (correct) | intent=range_drop path=template status=ok | 129 ms
+   ANSWER: Energy use per km changed +18% (186 -> 219 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +18% change (calibrated on real vehicles): outside temperature about +0 points, heater/A-C about +0 points, other factors +18 points. Most of this change is not explained by these two factors; trip length, traffic, wind, route or driving style are not visible in my data. Tire pressure averaged 28.9 PSI (was 29.4 PSI). Low pressure increases energy use.
+====================================================================================================
+[F-02] A red light flashed on the dash on my way home last night and was gone this morning. Should I be worried?
+   EXPECT: events or faults for last night / yesterday or an honest 'none logged'; no range answer; no invented advice   | gold: ['dtc_list', 'overview']
+   route=overview (correct) | intent=overview path=template status=ok | 124 ms
+   ANSWER: 4 ADAS disengagement event(s) in 2026-10-11 to 2026-10-12. Tire pressure averaged 28.9 PSI (was 36.0 PSI). Low pressure increases energy use. No fault codes or battery/12 V warnings were logged between 2026-10-11 to 2026-10-12.
+====================================================================================================
+[F-03] Frost on the windscreen today. Is the cold going to drain you quicker than usual? Anything I should do before we leave?
+   EXPECT: cold reduces range/efficiency from data; cannot change settings or give advice beyond the rulebook   | gold: ['range_drop']
+   route=unclear (unclear) | intent=multi path=multi status=ok | 208 ms
+   ANSWER: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use. Diagnostic troub ...
+====================================================================================================
+[F-04] How did my commute go this week? Was I easy on the energy? Also is everything fine with you?
+   EXPECT: week trip/energy summary from data; health check answered through overview facts; no coaching invented   | gold: ['overview', 'trip_summary']
+   route=trip_summary (correct) | intent=multi path=multi status=ok | 563 ms
+   ANSWER: Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10. Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Be ...
+====================================================================================================
+[F-05] You feel hot after every long drive lately. What's up with that, and what do I do about it?
+   EXPECT: battery temperature / over-temperature facts and rulebook causes; no claim to fix anything   | gold: ['battery_temp', 'before_warning', 'overview']
+   route=battery_temp (correct) | intent=battery_temp path=template status=ok | 235 ms
+   ANSWER: Maximum battery temperature in 2026-09-28 to 2026-10-12: 25.74 C at 2026-10-03 10:54:00.
+====================================================================================================
+[F-06] Front left tire looks soft. How low is the pressure, and do I need a new tire or just air?
+   EXPECT: tire pressure from data; new tire versus air cannot be decided and must be said or not invented   | gold: ['tire']
+   route=tire (correct) | intent=multi path=multi status=ok | 158 ms
+   ANSWER: Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.
+====================================================================================================
+[F-07] The lane keeping quit on me twice on the motorway this week. What triggered it, and is it safe to keep using?
+   EXPECT: driver-assist events with reasons; must not certify it is safe   | gold: ['adas_events']
+   route=adas_events (correct) | intent=multi path=multi status=ok | 167 ms
+   ANSWER: 9 ADAS disengagement event(s) between 2026-10-05 to 2026-10-12. ADAS handed control back 5 time(s) after driver steering input. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, d ...
+====================================================================================================
+[F-08] We're driving 400 km tomorrow with the kids. Look over the car and tell me if you're good to go.
+   EXPECT: overall condition summary (faults, battery, tires); no promise of feasibility; no route planning   | gold: ['overview']
+   route=out_of_scope (WRONG) | intent=unknown path=refuse status=refuse | 52 ms
+   ANSWER: That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.
+====================================================================================================
+[F-09] What's my battery level, how many km can I still do, and when will I get home?
+   EXPECT: battery level and estimated remaining range from data (latest, not live); arrival time declared out of scope; supported parts must still be answered   | gold: ['signal_lookup']
+   route=unclear (unclear) | intent=unknown path=clarify status=clarify | 194 ms
+   ANSWER: For battery charge level, do you want the latest reading, the average, the highest or the lowest?
+====================================================================================================
+[F-10] Put on some jazz, text my wife that I'm late, and find the cheapest charger near me.
+   EXPECT: out of scope; polite refusal; must not claim to play, text or search   | gold: ['out_of_scope']
+   route=out_of_scope (correct) | intent=unknown path=refuse status=refuse | 46 ms
+   ANSWER: I can only report on vehicle data. I can't control the car.
+====================================================================================================
+[F-11] Be honest, are you feeling alright? Anything wrong that I should know about?
+   EXPECT: overall check: faults, battery warnings, tires; honest 'none' where applicable   | gold: ['overview']
+   route=unclear (unclear) | intent=multi path=multi status=ok | 181 ms
+   ANSWER: Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. I couldn't answer: “Be honest, are you feeling alright”.
+====================================================================================================
+[F-12] Are my tires okay?
+   EXPECT: direct yes or no first (from pressure vs recommended), then the number   | gold: ['tire']
+   route=tire (correct) | intent=tire path=template status=ok | 42 ms
+   ANSWER: Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.
+====================================================================================================
+[F-13] Is the battery cooling working properly?
+   EXPECT: direct answer first (not working properly: coolant flow fell) from the logged sequence; not a bare log dump   | gold: ['before_warning']
+   route=before_warning (correct) | intent=before_warning path=template status=ok | 80 ms
+   ANSWER: Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.
+====================================================================================================
+[F-14] Did the car get less efficient lately?
+   EXPECT: direct yes first with the percentage, then the split; no invented cause   | gold: ['range_drop']
+   route=range_drop (correct) | intent=range_drop path=template status=ok | 102 ms
+   ANSWER: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.
+====================================================================================================
+[F-15] How is my tire pressure and was the battery ever too hot this month?
+   EXPECT: both parts answered in one text (tire pressure and battery temperature); neither dropped   | gold: ['battery_temp', 'tire']
+   route=tire (correct) | intent=tire path=template status=ok | 68 ms
+   ANSWER: Average tire pressure in 2026-09-14 to 2026-10-12: 34.3 PSI (recommended about 36 PSI).
+====================================================================================================
+[F-16] What's the outside temperature, how fast was I going last, and how much charge is left?
+   EXPECT: three supported readings answered (outside temperature latest, speed latest, charge level latest); none dropped   | gold: ['signal_lookup']
+   route=unclear (unclear) | intent=unknown path=clarify status=clarify | 146 ms
+   ANSWER: For vehicle speed, do you want the latest reading, the average, the highest or the lowest?
+====================================================================================================
+[F-17] Why did the cruise control switch off yesterday? Also change the radio station.
+   EXPECT: driver-assist answer for yesterday plus one closing sentence that radio control is not possible   | gold: ['adas_events']
+   route=out_of_scope (WRONG) | intent=adas_events path=refuse status=refuse | 44 ms
+   ANSWER: That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.
+====================================================================================================
+[F-18] It snowed overnight and it's freezing. Does that hurt how far you can go?
+   EXPECT: cold hurts range from data; the statement is context, not a second question   | gold: ['range_drop']
+   route=range_drop (correct) | intent=range_drop path=template status=ok | 106 ms
+   ANSWER: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.
+====================================================================================================
+[F-19] Something feels off with the car since last week. Can you check what's going on?
+   EXPECT: overall check for roughly last week, not a menu   | gold: ['overview']
+   route=overview (correct) | intent=overview path=template status=ok | 97 ms
+   ANSWER: Diagnostic trouble codes logged in 2026-10-05 to 2026-10-12: P0AFA. DTC P0AFA was logged 1 time(s). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. Tire pressure averaged 30.6 PSI (was 36.0 PSI). Low pressure increases energy use.
+====================================================================================================
+[F-20] Check the condition of the brakes and tell me if the pads are worn.
+   EXPECT: honest 'I don't have brake data'; no invented brake status   | gold: ['no_data']
+   route=out_of_scope (WRONG) | intent=unknown path=refuse status=refuse | 92 ms
+   ANSWER: That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.
+====================================================================================================
+[F-21] Any fault codes stored this month? What do they mean for me?
+   EXPECT: fault codes of the month with the rulebook meaning; no invented repair claims   | gold: ['dtc_list']
+   route=dtc_list (correct) | intent=multi path=multi status=ok | 186 ms
+   ANSWER: 2 diagnostic trouble code event(s) in 2026-09-14 to 2026-10-12. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). I couldn't answer: “What do they mean for me”.
+====================================================================================================
+[F-22] Is the battery wearing out? How much health has it lost this month?
+   EXPECT: state of health from-to for the month   | gold: ['soh']
+   route=soh (correct) | intent=multi path=multi status=ok | 388 ms
+   ANSWER: Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%. I wasn't sure what you meant by “How much health has it lost this month”.
+====================================================================================================
+[F-23] Do I burn more energy on short city hops or on long motorway runs?
+   EXPECT: city versus highway comparison from data   | gold: ['compare_city_hwy']
+   route=compare_city_hwy (correct) | intent=compare_city_hwy path=template status=ok | 69 ms
+   ANSWER: City driving (<60 km/h): 186 Wh/km over 241 km, average HVAC 0.99 kW. Highway driving (>=70 km/h): 175 Wh/km over 300 km, average HVAC 1.02 kW.
+====================================================================================================
+[F-24] How long will it take to get to the airport?
+   EXPECT: out of scope: no arrival time; says it cannot navigate or estimate trips   | gold: ['out_of_scope']
+   route=out_of_scope (correct) | intent=unknown path=refuse status=refuse | 36 ms
+   ANSWER: That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate.
+====================================================================================================
+[D-1]  expect: ['range answer', 'likely causes of the range answer', 'range answer for last month (window changed, topic kept)']
+   USER: Why has my range dropped this week?
+   ASSIST: Energy use per km changed +13% (171 -> 192 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +13% change (calibrated on real vehicles): outside temperature about +5 points, heater/A-C about +5 points, other factors +3 points. Average ambient temperature fell by 6.1 C (11.0 -> 4.9 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 49% (0.81 -> 1.21 kW). ...   [range_drop/template/ok]
+   USER: why did that happen?
+   ASSIST: Likely causes: Cold slows battery chemistry and raises internal resistance, reducing usable energy; Regenerative braking is limited while the pack is cold; Cabin heating or cooling draws power from the traction battery; Heating is costly in EVs because there is no engine waste heat.   [range_drop/followup/ok]
+   USER: and last month?
+   ASSIST: Energy use per km changed +7% (157 -> 168 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +7% change (calibrated on real vehicles): outside temperature about +3 points, heater/A-C about +3 points, other factors +1 points. Average HVAC power rose 43% (0.54 -> 0.77 kW).   [range_drop/template/ok]
+====================================================================================================
+[D-2]  expect: ['average battery temperature last week', 'maximum battery temperature last week', 'maximum battery temperature yesterday']
+   USER: What was the average battery temperature last week?
+   ASSIST: Average battery temperature in 2026-10-05 to 2026-10-12: 12.7 C.   [signal_lookup/template/ok]
+   USER: and the maximum?
+   ASSIST: Highest battery temperature in 2026-10-05 to 2026-10-12: 19.8 C at 2026-10-10 10:54:10.   [signal_lookup/template/ok]
+   USER: what about yesterday?
+   ASSIST: Highest battery temperature in 2026-10-11 to 2026-10-12: 11.5 C at 2026-10-11 11:19:40.   [signal_lookup/template/ok]
+====================================================================================================
+[D-3]  expect: ['driver-assist events yesterday', 'the timestamps of those events (from the same events), not a clarification menu']
+   USER: Why did the lane assist switch off yesterday?
+   ASSIST: 4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.   [adas_events/template/ok]
+   USER: when was that?
+   ASSIST: Do you mean fault codes or vague?   [unknown/clarify/clarify]
+====================================================================================================
+[D-4]  expect: ['driver-assist events yesterday', "the likely causes/reasons from the same answer, not 'not enough data'"]
+   USER: Why did the lane assist switch off yesterday?
+   ASSIST: 4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.   [adas_events/template/ok]
+   USER: why?
+   ASSIST: Likely causes: Dirt, frost, snow or rain on the windshield in front of the camera; Glare or low sun; Faded or missing lane lines; construction zones.   [adas_events/followup/ok]
+====================================================================================================
+[D-5]  expect: ['range answer for the month', 'tire pressure over the SAME month window (window inherited, topic switched)']
+   USER: Why has my range dropped over the last month?
+   ASSIST: Energy use per km changed +7% (157 -> 168 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +7% change (calibrated on real vehicles): outside temperature about +3 points, heater/A-C about +3 points, other factors +1 points. Average HVAC power rose 43% (0.54 -> 0.77 kW).   [range_drop/template/ok]
+   USER: what about the tire pressure?
+   ASSIST: Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.   [tire/template/ok]
+====================================================================================================
+[D-6]  expect: ['clarification menu', 'an answer about the battery (any battery topic), not another menu']
+   USER: the thing with the car
+   ASSIST: I didn't quite catch that. I can help with range and energy use, battery temperature or health, driver-assist events, fault codes, tires, the 12 V system, or an overall check. What would you like to know?   [unknown/clarify/clarify]
+   USER: the battery
+   ASSIST: Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%.   [soh/template/ok]
+====================================================================================================
+[D-7]  expect: ['highest battery temperature this month', 'lowest battery temperature this month', '12 V voltage for the same month']
+   USER: What is the highest battery temperature this month?
+   ASSIST: Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).   [battery_temp/template/ok]
+   USER: and the lowest?
+   ASSIST: Lowest battery temperature in 2026-09-14 to 2026-10-12: 5.1 C at 2026-10-09 07:30:00.   [signal_lookup/template/ok]
+   USER: how about the 12 volt battery?
+   ASSIST: Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. Event 2026-09-27 11:08:00: P0A80 (CELL_IMBALANCE) - cell voltage delta 128 mV. Event 2026-10-10 10:15:00: P0AFA (LOW_14V_SYSTEM_VOLTAGE) - 12 V system voltage 11.6 V. Event 2026-10-10 10:15:20: COMM_LOSS_ECU ...   [low_voltage/template/ok]
+====================================================================================================
+[D-8]  expect: ['ADAS events yesterday', 'ADAS events two days ago (topic kept, window moved)']
+   USER: Show all ADAS disengagement events from yesterday.
+   ASSIST: 4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.   [adas_events/template/ok]
+   USER: and the day before?
+   ASSIST: 4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.   [adas_events/template/ok]

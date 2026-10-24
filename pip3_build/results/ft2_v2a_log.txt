@@ -1,0 +1,35 @@
+v2a: train rows 1830, monitoring rows 221, steps 127 (about 1.11 epochs), lr 0.0001, init qwen05_ft_merged_safetensors
+step 5/127 loss 0.1217 55.8s/step
+step 10/127 loss 0.0405 51.5s/step
+step 15/127 loss 0.0664 48.4s/step
+step 20/127 loss 0.0112 46.7s/step
+checkpoint saved at step 20
+step 25/127 loss 0.0038 46.5s/step
+step 30/127 loss 0.0056 48.0s/step
+step 35/127 loss 0.0157 46.4s/step
+step 40/127 loss 0.0089 46.3s/step
+checkpoint saved at step 40
+step 45/127 loss 0.0132 46.9s/step
+step 50/127 loss 0.0048 46.7s/step
+step 55/127 loss 0.0055 46.3s/step
+step 60/127 loss 0.0025 45.0s/step
+checkpoint saved at step 60
+step 65/127 loss 0.0017 44.2s/step
+step 70/127 loss 0.0063 43.8s/step
+step 75/127 loss 0.0032 43.1s/step
+step 80/127 loss 0.0014 42.6s/step
+checkpoint saved at step 80
+step 85/127 loss 0.0008 42.4s/step
+step 90/127 loss 0.0173 41.4s/step
+step 95/127 loss 0.0063 41.9s/step
+step 100/127 loss 0.0017 41.8s/step
+checkpoint saved at step 100
+step 105/127 loss 0.0059 41.3s/step
+step 110/127 loss 0.0142 41.1s/step
+step 115/127 loss 0.0004 41.4s/step
+step 120/127 loss 0.0009 41.7s/step
+checkpoint saved at step 120
+step 125/127 loss 0.0025 41.9s/step
+checkpoint saved at step 127
+validation loss (held-out seeds) 0.0037
+saved C:\Users\Srishanth S\Desktop\Sri folder\Tata Elxi\pip3_build\models\v2a in 92.0 min this session

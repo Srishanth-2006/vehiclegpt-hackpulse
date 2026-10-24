@@ -1,0 +1,105 @@
+{
+ "args": {
+  "model": "qwen2.5:1.5b",
+  "threads": 2,
+  "no_ai": true,
+  "questions": 5,
+  "out": "results/_pi_smoke.json"
+ },
+ "platform": {
+  "machine": "AMD64",
+  "system": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.5",
+  "cores_visible": 12,
+  "cores_allowed": null,
+  "ram_total_mb": 16095,
+  "cpu": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel"
+ },
+ "pi_before": {
+  "temp": null,
+  "throttled": null,
+  "cpu_mhz": null
+ },
+ "nlu_mode": "off",
+ "startup_s": 18.0,
+ "ram_idle_mb": {
+  "assistant": 626,
+  "model_server": null
+ },
+ "model_loaded_mb": {
+  "reported_by_server": null,
+  "in_gpu_memory": null,
+  "in_system_ram": 0
+ },
+ "ram_ready_mb": {
+  "assistant": 626,
+  "model_server_process": 159,
+  "model_in_ram_per_server": 0,
+  "total": 785
+ },
+ "questions": 5,
+ "first_answer_ms": {
+  "p50": 77.4,
+  "p95": 1144.4,
+  "under_2s": 1.0
+ },
+ "final_answer_ms": {
+  "p50": 77.4,
+  "p95": 1144.4,
+  "under_2s": 1.0
+ },
+ "ai_answers": {
+  "n": 0,
+  "p50_ms": null,
+  "p95_ms": null
+ },
+ "ram_peak_mb": 785,
+ "within_2gb": true,
+ "pi_after": {
+  "temp": null,
+  "throttled": null,
+  "cpu_mhz": null
+ },
+ "rows": [
+  {
+   "q": "Why has my driving range reduced over the last two weeks?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1144.4004999939352,
+   "final_ms": 1144.42120003514,
+   "verify": null
+  },
+  {
+   "q": "Why is my car going less distance on a full charge lately?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 54.63409994263202,
+   "final_ms": 54.650999954901636,
+   "verify": null
+  },
+  {
+   "q": "What is the reason for my reduced range this month?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 45.592800015583634,
+   "final_ms": 45.62900005839765,
+   "verify": null
+  },
+  {
+   "q": "When did my efficiency show the largest drop?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 1018.268599989824,
+   "final_ms": 1018.2851999998093,
+   "verify": null
+  },
+  {
+   "q": "What happened before the battery overheating warning?",
+   "path": "template",
+   "ai": false,
+   "first_ms": 77.43149995803833,
+   "final_ms": 77.4482999695465,
+   "verify": null
+  }
+ ]
+}

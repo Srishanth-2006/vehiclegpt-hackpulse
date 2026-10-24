@@ -1,0 +1,15 @@
+{
+  "_note": "10 short dialogues (25 turns) written 2026-10-18 BEFORE the follow-up handler was built. 'topic' = accepted intents; 'days' = expected length of the data window (1 = a single day, 7 = a week, 28 = the stored month); 'has' = text the answer must contain; 'earlier' = the window must start before the previous turn's window. Window lengths are measured from the frame PIP2 reports.",
+  "dialogues": [
+    {"id": "D1", "turns": [{"q": "How is my tire pressure?", "topic": ["tire"]}, {"q": "and last week?", "topic": ["tire"], "days": 7}, {"q": "and yesterday?", "topic": ["tire"], "days": 1}]},
+    {"id": "D2", "turns": [{"q": "What was the top speed this month?", "topic": ["signal_lookup"], "days": 28}, {"q": "and the average?", "topic": ["signal_lookup"], "days": 28, "has": "Average"}, {"q": "how about last week?", "topic": ["signal_lookup"], "days": 7, "has": "Average"}]},
+    {"id": "D3", "turns": [{"q": "Why did the cruise control disengage yesterday?", "topic": ["adas_events"], "days": 1}, {"q": "and the day before?", "topic": ["adas_events"], "days": 1, "earlier": true}, {"q": "when was the last one?", "topic": ["adas_events"], "has": "2026-"}]},
+    {"id": "D4", "turns": [{"q": "Any fault codes this month?", "topic": ["dtc_list"]}, {"q": "what does P0A80 mean?", "topic": ["dtc_meaning"], "has": "P0A80"}, {"q": "and P0AFA?", "topic": ["dtc_meaning"], "has": "P0AFA"}]},
+    {"id": "D5", "turns": [{"q": "I want to know about my battery", "topic": ["unknown", "battery_temp", "soh", "overview", "range_drop", "signal_lookup"]}, {"q": "the temperature", "topic": ["battery_temp"]}, {"q": "what about last week?", "topic": ["battery_temp"], "days": 7}]},
+    {"id": "D6", "turns": [{"q": "Is the car ready for a long trip?", "topic": ["overview"]}, {"q": "what about the tires specifically?", "topic": ["tire"]}]},
+    {"id": "D7", "turns": [{"q": "How is my tire pressure?", "topic": ["tire"]}, {"q": "why?", "topic": ["tire"], "has": "Likely causes"}]},
+    {"id": "D8", "turns": [{"q": "What's my battery health?", "topic": ["soh"]}, {"q": "and the 12 V one?", "topic": ["low_voltage"]}]},
+    {"id": "D9", "turns": [{"q": "Why did my range drop recently?", "topic": ["range_drop"]}, {"q": "and in the last month?", "topic": ["range_drop"], "days": 28}]},
+    {"id": "D10", "turns": [{"q": "What's the highest battery temperature this week?", "topic": ["battery_temp"], "days": 7}, {"q": "and the lowest?", "topic": ["battery_temp"], "days": 7, "has": "inimum"}]}
+  ]
+}

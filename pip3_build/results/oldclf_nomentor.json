@@ -1,0 +1,874 @@
+{
+ "set3": [
+  {
+   "mode": "whole",
+   "id": "S1-1",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Hey, my battery seems to be draining faster these days. Can you compar",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-2",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Yesterday, you showed me a warning on the dashboard, but now it's gone",
+     "overview",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-3",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "It's pretty cold outside today. Will it affect your battery range or t",
+     "range_drop",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-4",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "How did I drive this week? Check my braking, acceleration and speed, a",
+     "trip_summary",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-5",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "You seem to be getting hotter than usual lately. Can you check your te",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-6",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Can you check the tire pressure for me? If any tire is losing air or w",
+     "tire",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-7",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "My cruise control stopped working in the middle of the drive. Can you ",
+     "adas_events",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-8",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 1,
+   "pieces": [
+    [
+     "I'm planning to drive around 400 km tomorrow. Check your current condi",
+     "trip_summary",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-9",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 3,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "What's my current battery percentage, how many kilometers can I travel",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S1-10",
+   "verdict": "PARTIAL",
+   "matched": 1,
+   "nparts": 3,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Play some relaxing music, call my friend, or navigate me to the neares",
+     "out_of_scope",
+     "gate"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-1",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Hey, why are you running out of charge so quickly nowadays? You used t",
+     "range_drop",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-2",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "You gave me a warning yesterday and then acted like nothing happened! ",
+     "before_warning",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-3",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Brr, it's so cold today! Is the weather making things difficult for yo",
+     "out_of_scope",
+     "gate"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-4",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Give me a quick review of how I've driven over the past seven days. Wa",
+     "trip_summary",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-5",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "What's happening with you lately? You seem to be running hotter and st",
+     "battery_temp",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-6",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "These tires don't look right to me. Can you check if they're underinfl",
+     "tire",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-7",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Hey, why did the lane assist suddenly disconnect while we were on the ",
+     "adas_events",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-8",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "We're going on a road trip this weekend! Before we leave, give yoursel",
+     "overview",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-9",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 4,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "How hot is the battery right now, what's our average speed today, how ",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "whole",
+   "id": "S2-10",
+   "verdict": "PARTIAL",
+   "matched": 1,
+   "nparts": 3,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "I'm tired of listening to the same songs. Pick something fun from my p",
+     "out_of_scope",
+     "gate"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-1",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Can you compare it with the last few weeks tell me what's causing the ",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-2",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Yesterday, you showed me a warning on the dashboard, but now it's gone",
+     "overview",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-3",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 1,
+   "pieces": [
+    [
+     "Will it affect your battery range or the time you take to warm up?",
+     "battery_temp",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-4",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "How did I drive this week?",
+     "trip_summary",
+     "views"
+    ],
+    [
+     "How did I drive this week? Check my braking, acceleration and speed te",
+     "trip_summary",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-5",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "You seem to be getting hotter than usual lately. Can you check your te",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-6",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Can you check the tire pressure for me?",
+     "tire",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-7",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "My cruise control stopped working in the middle of the drive. Can you ",
+     "adas_events",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-8",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 1,
+   "pieces": [
+    [
+     "I'm planning to drive around 400 km tomorrow. Check your current condi",
+     "trip_summary",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-9",
+   "verdict": "PARTIAL",
+   "matched": 1,
+   "nparts": 3,
+   "wrong_pieces": 1,
+   "pieces": [
+    [
+     "What's my current battery percentage",
+     "soh",
+     "views"
+    ],
+    [
+     "What's my current battery percentage how many kilometers can I travel ",
+     "unclear",
+     "ask"
+    ],
+    [
+     "how much time will I need to reach home?",
+     "out_of_scope",
+     "unsupported"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S1-10",
+   "verdict": "PASS",
+   "matched": 3,
+   "nparts": 3,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Play some relaxing music",
+     "out_of_scope",
+     "unsupported"
+    ],
+    [
+     "call my friend",
+     "out_of_scope",
+     "unsupported"
+    ],
+    [
+     "navigate me to the nearest petrol station.",
+     "out_of_scope",
+     "unsupported"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-1",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "why are you running out of charge so quickly nowadays?",
+     "range_drop",
+     "views"
+    ],
+    [
+     "why are you running out of charge so quickly nowadays? Can you find ou",
+     "range_drop",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-2",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "You gave me a warning yesterday and then acted like nothing happened! ",
+     "before_warning",
+     "views"
+    ],
+    [
+     "You gave me a warning yesterday and then acted like nothing happened! ",
+     "before_warning",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-3",
+   "verdict": "FAIL",
+   "matched": 0,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Brr, it's so cold today! Is the weather making things difficult for yo",
+     "unclear",
+     "ask"
+    ],
+    [
+     "Brr, it's so cold today! Is the weather making things difficult for yo",
+     "out_of_scope",
+     "gate"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-4",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Give me a quick review of how I've driven over the past seven days.",
+     "trip_summary",
+     "views"
+    ],
+    [
+     "Was I driving smoothly, wasting energy",
+     "trip_summary",
+     "views"
+    ],
+    [
+     "Was I driving smoothly, wasting energy braking too hard? Tell me how I",
+     "trip_summary",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-5",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "You seem to be running hotter and struggling more than before. What's ",
+     "battery_temp",
+     "views"
+    ],
+    [
+     "What's happening with you lately? Can you identify the reason tell me ",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-6",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "These tires don't look right to me. Can you check if they're underinfl",
+     "tire",
+     "views"
+    ],
+    [
+     "Tell me if I can continue driving or need to visit a service center so",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-7",
+   "verdict": "PARTIAL",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 1,
+   "pieces": [
+    [
+     "why did the lane assist suddenly disconnect while we were on the road?",
+     "adas_events",
+     "views"
+    ],
+    [
+     "Was it because of the road conditions or a fault?",
+     "unclear",
+     "ask"
+    ],
+    [
+     "Was it because of the road conditions or a fault? Check if there's any",
+     "overview",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-8",
+   "verdict": "PASS",
+   "matched": 1,
+   "nparts": 1,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "We're going on a road trip this weekend! Before we leave, give yoursel",
+     "overview",
+     "views"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-9",
+   "verdict": "PARTIAL",
+   "matched": 1,
+   "nparts": 4,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "How hot is the battery right now",
+     "battery_temp",
+     "views"
+    ],
+    [
+     "How hot is the battery right now what's our average speed today",
+     "battery_temp",
+     "views"
+    ],
+    [
+     "How hot is the battery right now what's our average speed today how mu",
+     "unclear",
+     "ask"
+    ],
+    [
+     "How hot is the battery right now what's our average speed today how mu",
+     "unclear",
+     "ask"
+    ]
+   ]
+  },
+  {
+   "mode": "split",
+   "id": "S2-10",
+   "verdict": "PASS",
+   "matched": 3,
+   "nparts": 3,
+   "wrong_pieces": 0,
+   "pieces": [
+    [
+     "Pick something fun from my playlist",
+     "out_of_scope",
+     "unsupported"
+    ],
+    [
+     "call my dad",
+     "out_of_scope",
+     "unsupported"
+    ],
+    [
+     "find a budget-friendly restaurant along our route.",
+     "out_of_scope",
+     "unsupported"
+    ]
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "E-1",
+   "text": "How is my tire pressure?",
+   "got": "tire",
+   "via": "views",
+   "gold": [
+    "tire"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-1",
+   "text": "and last week?",
+   "got": "tire",
+   "via": "followup",
+   "gold": [
+    "tire"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-1",
+   "text": "why?",
+   "got": "tire",
+   "via": "followup",
+   "gold": [
+    "tire"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-2",
+   "text": "What was the top speed this month?",
+   "got": "signal_lookup",
+   "via": "views",
+   "gold": [
+    "signal_lookup"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-2",
+   "text": "and the average?",
+   "got": "signal_lookup",
+   "via": "followup",
+   "gold": [
+    "signal_lookup"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-2",
+   "text": "how about last week?",
+   "got": "signal_lookup",
+   "via": "followup",
+   "gold": [
+    "signal_lookup"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-3",
+   "text": "Why did the cruise control disengage yesterday?",
+   "got": "adas_events",
+   "via": "views",
+   "gold": [
+    "adas_events"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-3",
+   "text": "and the day before?",
+   "got": "adas_events",
+   "via": "followup",
+   "gold": [
+    "adas_events"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-3",
+   "text": "when was the last one?",
+   "got": "adas_events",
+   "via": "followup",
+   "gold": [
+    "adas_events"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-4",
+   "text": "Any fault codes this month?",
+   "got": "unclear",
+   "via": "ask",
+   "gold": [
+    "dtc_list"
+   ],
+   "ok": false
+  },
+  {
+   "id": "E-4",
+   "text": "what does P0A80 mean?",
+   "got": "unclear",
+   "via": "ask",
+   "gold": [
+    "dtc_meaning"
+   ],
+   "ok": false
+  },
+  {
+   "id": "E-4",
+   "text": "and P0AFA?",
+   "got": "unclear",
+   "via": "ask",
+   "gold": [
+    "dtc_meaning"
+   ],
+   "ok": false
+  },
+  {
+   "id": "E-5",
+   "text": "I want to know about my battery",
+   "got": "unclear",
+   "via": "ask",
+   "gold": [
+    "unclear",
+    "battery_temp",
+    "soh",
+    "overview"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-5",
+   "text": "the temperature",
+   "got": "unclear",
+   "via": "ask",
+   "gold": [
+    "battery_temp"
+   ],
+   "ok": false
+  },
+  {
+   "id": "E-5",
+   "text": "what about last week?",
+   "got": "out_of_scope",
+   "via": "gate",
+   "gold": [
+    "battery_temp"
+   ],
+   "ok": false
+  },
+  {
+   "id": "E-6",
+   "text": "Is the car ready for a long trip?",
+   "got": "overview",
+   "via": "views",
+   "gold": [
+    "overview"
+   ],
+   "ok": true
+  },
+  {
+   "id": "E-6",
+   "text": "what about the tires specifically?",
+   "got": "tire",
+   "via": "views",
+   "gold": [
+    "tire"
+   ],
+   "ok": true
+  }
+ ]
+}

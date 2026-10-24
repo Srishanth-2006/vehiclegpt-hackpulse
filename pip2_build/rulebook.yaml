@@ -1,0 +1,268 @@
+# Vehicle diagnostic rulebook (v0.1)
+#
+# Each rule has:
+#   id, title, category      identity
+#   sensors                  signals needed as evidence
+#   detect                   machine-evaluable trigger (used by the rules engine)
+#       type: sustained      metric <op> value for >= min_duration_s
+#       type: event          event match (category/code/reason) with min_count in window
+#       type: factor         compare window mean vs preceding equal window (range-drop contributors)
+#   severity                 info | low | medium | high
+#   causes                   ranked probable causes
+#   check                    what to look at / do next
+#   explanation              plain-language template (slots filled by the engine)
+#   dtc                      related codes
+#   tags / search_text       retrieval hints (embedded + BM25)
+#   threshold_basis          sourced | assumption
+#   sources                  URLs (see research_notes.md)
+
+version: 1
+
+rules:
+  # ------------------------------------------------------------------ RANGE
+  - id: R_RANGE_COLD
+    title: Lower ambient temperature reduces range
+    category: range
+    sensors: [ambient_c, batt_temp_c, wh_per_km]
+    detect: {type: factor, metric: ambient_c, direction: down, min_abs_delta: 6.0}
+    severity: info
+    causes:
+      - Cold slows battery chemistry and raises internal resistance, reducing usable energy
+      - Regenerative braking is limited while the pack is cold
+    check: [compare mean ambient temperature with the previous period, check battery temperature at trip start]
+    explanation: "Average ambient temperature fell by {delta:.1f} C ({base:.1f} -> {recent:.1f} C). Cold weather typically costs roughly 10-30% of range."
+    tags: [range, cold, temperature, winter, efficiency]
+    search_text: "range reduced cold weather low ambient temperature winter battery less efficient driving distance dropped"
+    threshold_basis: calibrated
+    sources: ["https://insideevs.com/news/342853/how-icy-cold-weather-impacts-electric-car-range/", "VED calibration (TASK3b)"]
+
+  - id: R_RANGE_HVAC
+    title: Higher cabin climate-control load reduces range
+    category: range
+    sensors: [hvac_kw, ambient_c]
+    detect: {type: factor, metric: hvac_kw, direction: up, min_abs_delta: 0.2}
+    severity: info
+    causes:
+      - Cabin heating or cooling draws power from the traction battery
+      - Heating is costly in EVs because there is no engine waste heat
+    check: [compare average HVAC power with the previous period, consider pre-conditioning while plugged in]
+    explanation: "Average HVAC power rose {rel:.0f}% ({base:.2f} -> {recent:.2f} kW)."
+    tags: [range, hvac, heater, climate, cabin]
+    search_text: "heater air conditioning hvac climate control cabin heating power draw range loss energy consumption"
+    threshold_basis: assumption
+    sources: ["https://saemobilus.sae.org/content/2013-01-0040"]
+
+  - id: R_RANGE_TIRE
+    title: Low tire pressure raises rolling resistance
+    category: range
+    sensors: [tire_psi]
+    detect: {type: sustained, metric: tire_psi, op: "<", value: 32, min_duration_s: 600}
+    severity: medium
+    causes:
+      - Slow leak or temperature-related pressure loss
+      - Under-inflated tires increase rolling resistance, roughly 0.2-0.5% energy per PSI below spec
+    check: [check and inflate tires to the placard pressure, inspect for slow leak or puncture]
+    explanation: "Tire pressure averaged {recent:.1f} PSI (was {base:.1f} PSI). Low pressure increases energy use."
+    tags: [range, tire, pressure, psi, rolling resistance]
+    search_text: "tire pressure low psi rolling resistance energy consumption slow leak puncture"
+    threshold_basis: assumption
+    sources: ["https://www.energytrend.com/news/20201106-19724.html"]
+
+  # ---------------------------------------------------------------- BATTERY
+  - id: R_BATT_OVERTEMP
+    title: Battery pack over-temperature
+    category: battery
+    sensors: [batt_temp_c, batt_current_a, coolant_flow_lpm, ambient_c]
+    detect: {type: sustained, metric: batt_temp_c, op: ">", value: 45, min_duration_s: 120}
+    severity: high
+    causes:
+      - Reduced coolant flow or cooling-system fault
+      - Sustained high discharge current (fast driving, climbing, towing)
+      - High ambient temperature
+    check: [review coolant flow and pump status before the event, review current draw, reduce load and let the pack cool]
+    explanation: "Battery temperature stayed above 45 C for {duration_min:.0f} min (peak {peak:.1f} C)."
+    dtc: []
+    tags: [battery, temperature, overheating, thermal, warning, cooling]
+    search_text: "battery overheating warning high pack temperature thermal cooling pump coolant flow current"
+    threshold_basis: sourced
+    sources: ["https://eepower.com/tech-insights/keeping-an-electric-vehicle-batteries-systems-cool/"]
+    note: "Thermal warning is OEM-specific; 45 C is a planning limit from literature, not an OEM threshold."
+
+  - id: R_BATT_WARM
+    title: Battery above recommended operating window
+    category: battery
+    sensors: [batt_temp_c]
+    detect: {type: sustained, metric: batt_temp_c, op: ">", value: 38, min_duration_s: 900}
+    severity: low
+    causes: [Extended high load, warm ambient, limited cooling]
+    check: [check cooling performance, avoid sustained maximum load]
+    explanation: "Battery spent {duration_min:.0f} min above 38 C. Longevity guidance favors staying below about 35 C."
+    tags: [battery, temperature, warm, longevity]
+    search_text: "battery warm above recommended temperature window longevity degradation"
+    threshold_basis: assumption
+    sources: ["https://www.wevolver.com/article/battery-thermal-management-for-ev-battery-packs"]
+
+  - id: R_CELL_IMBALANCE
+    title: Cell or module voltage imbalance
+    category: battery
+    sensors: [cell_delta_mv]
+    detect: {type: sustained, metric: cell_delta_mv, op: ">", value: 100, min_duration_s: 300}
+    severity: medium
+    causes:
+      - One or a few weak modules or cells
+      - Degraded cell balancing
+      - Corroded high-voltage connections or a faulty voltage sensor
+    check: [run a cell-balancing cycle, request a module-level voltage diagnosis, inspect cooling and connections]
+    explanation: "Cell voltage spread exceeded 100 mV for {duration_min:.0f} min (peak {peak:.0f} mV)."
+    dtc: [P0A80]
+    tags: [battery, imbalance, cell, module, p0a80, soh]
+    search_text: "battery cell imbalance weak module voltage difference replace battery pack p0a80 degradation"
+    threshold_basis: assumption
+    sources: ["https://greenbeanbattery.com/blog-hybrid-battery-error-codes-what-they-mean-what-to-do-next/"]
+
+  - id: R_DTC_P0A80
+    title: DTC P0A80 - replace battery pack (imbalance)
+    category: dtc
+    sensors: [cell_delta_mv]
+    detect: {type: event, category: DTC, code: P0A80, min_count: 1}
+    severity: high
+    causes: [Voltage difference between battery blocks above the standard, usually one weak module]
+    check: [diagnose at module level before replacing the whole pack]
+    explanation: "DTC P0A80 was logged {count} time(s)."
+    dtc: [P0A80]
+    tags: [dtc, p0a80, battery]
+    search_text: "p0a80 replace hybrid battery pack code meaning cell imbalance"
+    threshold_basis: sourced
+    sources: ["https://greenbeanbattery.com/blog-hybrid-battery-error-codes-what-they-mean-what-to-do-next/"]
+
+  # ------------------------------------------------------------- LOW VOLTAGE
+  - id: R_LV_12V_LOW
+    title: Low 12 V system voltage
+    category: low_voltage
+    sensors: [v12]
+    detect: {type: sustained, metric: v12, op: "<", value: 12.0, min_duration_s: 120}
+    severity: high
+    causes:
+      - DC-DC converter not charging the 12 V battery
+      - Aged or discharged 12 V battery
+    check: [test DC-DC converter output, test 12 V battery, expect false faults in other modules while voltage is low]
+    explanation: "12 V system voltage stayed below 12.0 V for {duration_min:.0f} min (minimum {minv:.1f} V). Below about 11.5 V other modules may log false faults."
+    dtc: [P0AFA]
+    tags: [12v, low voltage, dc-dc, auxiliary battery, false faults]
+    search_text: "12 volt battery low voltage dc-dc converter auxiliary battery false fault codes warning lights"
+    threshold_basis: sourced
+    sources: ["https://www.autotrainingcentre.com/blog/ev-12v-battery-failures-symptoms-causes-fixes/"]
+
+  - id: R_DTC_P0AFA
+    title: DTC P0AFA - low 14 V power module voltage
+    category: dtc
+    sensors: [v12]
+    detect: {type: event, category: DTC, code: P0AFA, min_count: 1}
+    severity: high
+    causes: [DC-DC converter fault, 12 V charging problem]
+    check: [test DC-DC converter, check 12 V battery]
+    explanation: "DTC P0AFA was logged {count} time(s)."
+    dtc: [P0AFA]
+    tags: [dtc, p0afa, 12v, dc-dc]
+    search_text: "p0afa 14v power module system voltage low dc-dc converter code meaning"
+    threshold_basis: sourced
+    sources: ["https://greenbeanbattery.com/blog-hybrid-battery-error-codes-what-they-mean-what-to-do-next/"]
+
+  # -------------------------------------------------------------------- ADAS
+  - id: R_ADAS_CAMERA_OBSCURED
+    title: ADAS disengaged - camera obscured
+    category: adas
+    sensors: [adas_state, ambient_c]
+    detect: {type: event, category: ADAS, reason: CAMERA_OBSCURED, min_count: 1}
+    severity: low
+    causes:
+      - Dirt, frost, snow or rain on the windshield in front of the camera
+      - Glare or low sun
+    check: [clean the windshield and camera area, clear frost or snow, features resume automatically]
+    explanation: "ADAS disengaged {count} time(s) because the camera view was obscured. This is a protective behavior, not a fault."
+    tags: [adas, camera, obscured, windshield, snow, frost, rain, lane keep, cruise]
+    search_text: "adas disengagement camera obscured blocked windshield dirt frost snow rain lane keep assist unavailable"
+    threshold_basis: sourced
+    sources: ["https://static.nhtsa.gov/odi/tsbs/2025/MC-11020513-0001.pdf"]
+
+  - id: R_ADAS_LANE_MARKINGS
+    title: ADAS disengaged - lane markings unclear
+    category: adas
+    sensors: [adas_state]
+    detect: {type: event, category: ADAS, reason: LANE_MARKINGS_UNCLEAR, min_count: 1}
+    severity: low
+    causes: [Faded or missing lane lines, construction zones, intersections, wet or dirty road]
+    check: [expected behavior; no repair needed unless frequent on clear roads]
+    explanation: "ADAS disengaged {count} time(s) because lane markings were unclear."
+    tags: [adas, lane, markings, construction]
+    search_text: "adas lane keep disengaged lane markings unclear faded construction zone intersection"
+    threshold_basis: sourced
+    sources: ["https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11820427"]
+
+  - id: R_ADAS_DRIVER_OVERRIDE
+    title: ADAS disengaged - driver override
+    category: adas
+    sensors: [adas_state, steering_angle]
+    detect: {type: event, category: ADAS, reason: DRIVER_STEERING_OVERRIDE, min_count: 1}
+    severity: info
+    causes: [Driver steering or braking input takes control from the system]
+    check: [normal behavior]
+    explanation: "ADAS handed control back {count} time(s) after driver steering input."
+    tags: [adas, driver, override, steering, takeover]
+    search_text: "adas disengaged driver takeover steering override brake input"
+    threshold_basis: sourced
+    sources: ["https://gb.e-guide.renault.com/eng/node/6828"]
+
+  - id: R_ADAS_SYSTEM_FAULT
+    title: ADAS disengaged - system fault
+    category: adas
+    sensors: [adas_state, v12]
+    detect: {type: event, category: ADAS, reason: SYSTEM_FAULT, min_count: 1}
+    severity: medium
+    causes: [Low supply voltage, ECU communication loss, sensor calibration problem]
+    check: [check for concurrent low-voltage events, scan ADAS ECU for stored codes]
+    explanation: "ADAS reported a system fault {count} time(s)."
+    tags: [adas, fault, ecu, voltage]
+    search_text: "adas system fault ecu communication loss low voltage sensor calibration"
+    threshold_basis: assumption
+    sources: ["https://static.nhtsa.gov/odi/tsbs/2018/MC-10144463-9999.pdf"]
+
+  # ---------------------------------------------------------------- SEQUENCE
+  - id: R_SEQ_BEFORE_WARNING
+    title: Events preceding a warning
+    category: sequence
+    sensors: [batt_temp_c, batt_current_a, coolant_flow_lpm]
+    detect: {type: sequence, anchor: R_BATT_OVERTEMP, lookback_min: 30}
+    severity: info
+    causes: [Chain of changes in the minutes before the anchor event]
+    check: [list signal changes and events in the lookback window]
+    explanation: "Changes in the {lookback:.0f} minutes before the warning are listed below."
+    tags: [before, preceding, sequence, warning, what happened]
+    search_text: "what happened before warning preceding events sequence timeline lookback cause"
+    threshold_basis: assumption
+    sources: []
+
+  - id: R_SOH_TREND
+    title: Battery state-of-health trend
+    category: battery
+    sensors: [soh_pct]
+    detect: {type: factor, metric: soh_pct, direction: down, min_abs_delta: 0.5}
+    severity: info
+    causes: [Normal calendar and cycle ageing]
+    check: [monitor trend; sudden drops warrant diagnosis]
+    explanation: "State of health moved from {base:.1f}% to {recent:.1f}%."
+    tags: [soh, health, degradation, battery]
+    search_text: "battery health state of health soh degradation ageing capacity"
+    threshold_basis: assumption
+    sources: []
+
+# Calibrated on real vehicles (Vehicle Energy Dataset, calibration vehicles only; see TASK3b_plan.md / TASK3b_results.md).
+# Used for the rough per-factor split of a range change. Held-out vehicles were not used to choose these numbers.
+calibration:
+  source: "VED real-vehicle 14-day windows; electric-only trips"
+  model: "change in Wh/km (%) = intercept + b_temp * fall_in_outside_temp_C + b_hvac * rise_in_hvac_kW"
+  intercept: 0.278
+  b_temp: 0.745
+  b_hvac: 12.456
+  r2: 0.31
+  dropped_factors: "stop-and-go share and high-speed share were not significant (|t| < 2) and are not used"

@@ -1,0 +1,8 @@
+training rows 1977, classes 15, best C 8.0, grouped 5-fold accuracy 0.846
+thresholds chosen on training CV only: T1 0.55 lead T2 0.35 -> coverage 0.72, precision on accepted 0.950
+
+dev20 (other AI)       n=20  NEW head: correct 13 asked  3 wrong  4 | OLD prototypes: correct 14 asked  2 wrong  4
+set3 (other AI)        n=20  NEW head: correct 16 asked  3 wrong  1 | OLD prototypes: correct 17 asked  2 wrong  1
+fresh24 (assistant)    n=23  NEW head: correct 15 asked  6 wrong  2 | OLD prototypes: correct 17 asked  4 wrong  2
+fresh2 (assistant)     n=18  NEW head: correct 14 asked  4 wrong  0 | OLD prototypes: correct 12 asked  2 wrong  4
+ALL                    NEW correct 58 asked 16 wrong 7 | OLD correct 60 asked 10 wrong 11

@@ -1,0 +1,472 @@
+[
+ {
+  "q": "Why does my battery seem to be running out faster than it did last week?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_RANGE_HVAC",
+   "missing:R_RANGE_TIRE",
+   "headline:+13"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 4,
+  "words": 85,
+  "gen_ms": 5538.718399999198,
+  "verified": "Energy use per km changed +13% (171 -> 192 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +13% change (calibrated on real vehicles): outside temperature about +5 points, heater/A-C about +5 points, other factors +3 points. Average ambient temperature fell by 6.1 C (11.0 -> 4.9 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 49% (0.81 -> 1.21 kW). Tire pressure averaged 30.6 PSI (was 34.2 PSI). Low pressure increases energy use.",
+  "final": "The battery seems to be running out faster than it did last week because the average ambient temperature fell by 6.1°C (11.0°C to 4.9°C), which reduces the usable energy of the battery. Also from your data: Rough split of the +13% change (calibrated on real vehicles): outside temperature about +5 points, heater/A-C about +5 points, other factors +3 points. Tire pressure averaged 30.6 PSI (was 34.2 PSI). Energy use per km changed +13% (171 -> 192 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "I charged you fully this morning, so why is the range already dropping so much?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_RANGE_HVAC",
+   "missing:R_RANGE_TIRE",
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 4,
+  "words": 67,
+  "gen_ms": 4554.5184000220615,
+  "verified": "No readings are stored for 2026-10-12 00:00 to 08:00; this covers the last 14 days instead. Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The range is dropping because the battery is cold, which limits the amount of usable energy. Also from your data: Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Tire pressure averaged 32.5 PSI (was 36.0 PSI). No readings are stored for 2026-10-12 00:00 to 08:00; this covers the last 14 days instead."
+ },
+ {
+  "q": "Is the battery draining even when I'm not using the car?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 2,
+  "words": 34,
+  "gen_ms": 4055.712699977448,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "Yes, the battery is draining even when you're not using the car. Also from your data: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Why did my estimated driving range suddenly decrease?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_RANGE_TIRE"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 2,
+  "words": 43,
+  "gen_ms": 3447.766400000546,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The estimated driving range suddenly decreased because the average ambient temperature fell by 7.4°C (15.5°C to 8.0°C), which caused the average HVAC power to rise 77% (0.57 kW to 1.00 kW). Also from your data: Tire pressure averaged 32.5 PSI (was 36.0 PSI)."
+ },
+ {
+  "q": "That warning appeared again this morning. Can you tell me what it means?",
+  "used": true,
+  "fallback": true,
+  "repaired": false,
+  "issues": [
+   "missing:R_SEQ_BEFORE_WARNING:current",
+   "cause:thermal:belo comm fell warn"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": true,
+  "sentences": 6,
+  "words": 68,
+  "gen_ms": 4060.242500010645,
+  "verified": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+  "final": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input."
+ },
+ {
+  "q": "I saw a warning yesterday but didn't get a chance to check it. Is it still showing up in your records?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_SEQ_BEFORE_WARNING:coolant",
+   "missing:R_SEQ_BEFORE_WARNING:current"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 3,
+  "words": 42,
+  "gen_ms": 2598.7122999795247,
+  "verified": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+  "final": "The battery over-temperature warning is still showing up in your records. Also from your data: Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load)."
+ },
+ {
+  "q": "Can you tell me if the warning I saw last week has happened before?",
+  "used": true,
+  "fallback": true,
+  "repaired": false,
+  "issues": [
+   "missing:R_SEQ_BEFORE_WARNING:temperature",
+   "missing:R_SEQ_BEFORE_WARNING:coolant",
+   "missing:R_SEQ_BEFORE_WARNING:current",
+   "order:warning you saw last week has happened before"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": true,
+  "sentences": 6,
+  "words": 68,
+  "gen_ms": 2441.5241999959107,
+  "verified": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+  "final": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input."
+ },
+ {
+  "q": "Can you explain that warning in simple words instead of technical terms?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_SEQ_BEFORE_WARNING:temperature",
+   "missing:R_SEQ_BEFORE_WARNING:current"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 3,
+  "words": 38,
+  "gen_ms": 2610.1633999787737,
+  "verified": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+  "final": "The battery overheating warning occurred due to a reduced coolant flow or a cooling-system fault. Also from your data: Battery over-temperature warning logged at 2026-09-26 15:27:10. Average discharge current 77 A, average speed 98 km/h (highway, heavy load)."
+ },
+ {
+  "q": "Why does the car seem to need more energy on cold mornings?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_RANGE_HVAC",
+   "missing:R_RANGE_TIRE",
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 4,
+  "words": 80,
+  "gen_ms": 2958.917300013127,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The car seems to need more energy on cold mornings because the battery chemistry and internal resistance slow down while the pack is cold, reducing usable energy. Also from your data: Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Tire pressure averaged 32.5 PSI (was 36.0 PSI). Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Should I warm up the car before driving when it's this cold?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 2,
+  "words": 35,
+  "gen_ms": 2665.7237999897916,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "Yes, you should warm up the car before driving when it's this cold. Also from your data: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Will using the heater reduce how far I can travel?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 2,
+  "words": 32,
+  "gen_ms": 2428.563399997074,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "Using the heater will reduce how far you can travel. Also from your data: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Does using the air conditioner at full power make a big difference to my range?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 3,
+  "words": 57,
+  "gen_ms": 3518.5203999863006,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "Using the air conditioner at full power can make a big difference to your range. The cold weather typically costs roughly 10-30% of range, and the average HVAC power rose 77% (0.57 -> 1.00 kW). Also from your data: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Why does the car feel like it's working harder on my usual route?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_RANGE_HVAC",
+   "missing:R_RANGE_TIRE"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 4,
+  "words": 75,
+  "gen_ms": 3818.503399990732,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The car feels like it's working harder on your usual route because the average ambient temperature fell by 7.4°C (15.5°C to 8.0°C), which is about 10-30% of the range. This cold weather typically costs roughly 10-30% of the car's range. Also from your data: Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Tire pressure averaged 32.5 PSI (was 36.0 PSI)."
+ },
+ {
+  "q": "Why does the car feel less responsive when I accelerate?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_RANGE_HVAC",
+   "missing:R_RANGE_TIRE",
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 4,
+  "words": 74,
+  "gen_ms": 2734.8164999857545,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The car feels less responsive when accelerating because the battery chemistry and internal resistance decrease with cold temperatures, reducing usable energy. Also from your data: Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Tire pressure averaged 32.5 PSI (was 36.0 PSI). Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Should I stop somewhere and let the car cool down?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 2,
+  "words": 33,
+  "gen_ms": 2542.1970000024885,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "Yes, you should stop somewhere and let the car cool down. Also from your data: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Can you check whether the car has any outstanding warnings before we leave?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_SEQ_BEFORE_WARNING:temperature",
+   "missing:R_SEQ_BEFORE_WARNING:coolant",
+   "missing:R_SEQ_BEFORE_WARNING:current"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 4,
+  "words": 46,
+  "gen_ms": 2488.5930999880657,
+  "verified": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+  "final": "Yes, the car has a cooling system fault. Also from your data: Battery over-temperature warning logged at 2026-09-26 15:27:10. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load)."
+ },
+ {
+  "q": "What's my average energy consumption per 100 kilometers?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [
+   "100"
+  ],
+  "same": false,
+  "sentences": 2,
+  "words": 32,
+  "gen_ms": 2717.365600023186,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The average energy consumption per 100 kilometers is 181 Wh/km. Also from your data: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "How many kilometers are left before my next scheduled service?",
+  "used": true,
+  "fallback": true,
+  "repaired": false,
+  "issues": [],
+  "violations": [
+   "000"
+  ],
+  "invented": [],
+  "same": true,
+  "sentences": 7,
+  "words": 82,
+  "gen_ms": 2883.255399996415,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use."
+ },
+ {
+  "q": "Are the parking sensors working properly?",
+  "used": true,
+  "fallback": true,
+  "repaired": false,
+  "issues": [
+   "missing:R_SEQ_BEFORE_WARNING:temperature",
+   "missing:R_SEQ_BEFORE_WARNING:coolant",
+   "missing:R_SEQ_BEFORE_WARNING:current",
+   "reassure:working properly"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": true,
+  "sentences": 6,
+  "words": 68,
+  "gen_ms": 2395.1856999774463,
+  "verified": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+  "final": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input."
+ },
+ {
+  "q": "Why is the battery draining so fast in this cold?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_RANGE_HVAC",
+   "missing:R_RANGE_TIRE",
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 4,
+  "words": 78,
+  "gen_ms": 2919.017000007443,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The battery draining so fast in this cold is due to the cold slowing the battery chemistry and raising internal resistance, which reduces usable energy. Also from your data: Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Tire pressure averaged 32.5 PSI (was 36.0 PSI). Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Why did the coolant flow drop before the overheating alert?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "missing:R_SEQ_BEFORE_WARNING:temperature",
+   "missing:R_SEQ_BEFORE_WARNING:current"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 3,
+  "words": 29,
+  "gen_ms": 2385.734899988165,
+  "verified": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+  "final": "Reduced coolant flow or cooling-system fault. Also from your data: Battery over-temperature warning logged at 2026-09-26 15:27:10. Average discharge current 77 A, average speed 98 km/h (highway, heavy load)."
+ },
+ {
+  "q": "My EV used to get me to work and back on one charge, now I'm plugging in halfway through the week. What changed, and is it normal?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+18"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 4,
+  "words": 73,
+  "gen_ms": 4977.485100011108,
+  "verified": "Energy use per km changed +18% (186 -> 219 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +18% change (calibrated on real vehicles): outside temperature about +0 points, heater/A-C about +0 points, other factors +18 points. Most of this change is not explained by these two factors; trip length, traffic, wind, route or driving style are not visible in my data. Tire pressure averaged 28.9 PSI (was 29.4 PSI). Low pressure increases energy use.",
+  "final": "The change in energy use per km from 186 Wh/km to 219 Wh/km suggests a significant reduction in the vehicle's efficiency. This could be due to a combination of factors such as under-inflation, under-inflation, or a leak. The low pressure in the tires, averaging 28.9 PSI, is also a contributing factor. Also from your data: Energy use per km changed +18% (186 -> 219 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Is the battery cooling working properly?",
+  "used": true,
+  "fallback": true,
+  "repaired": false,
+  "issues": [
+   "missing:R_SEQ_BEFORE_WARNING:temperature",
+   "missing:R_SEQ_BEFORE_WARNING:coolant",
+   "missing:R_SEQ_BEFORE_WARNING:current",
+   "reassure:working properly"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": true,
+  "sentences": 6,
+  "words": 68,
+  "gen_ms": 2395.0647999881767,
+  "verified": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input.",
+  "final": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input."
+ },
+ {
+  "q": "Did the car get less efficient lately?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 2,
+  "words": 28,
+  "gen_ms": 3480.161500017857,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The car got less efficient lately. Also from your data: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "It snowed overnight and it's freezing. Does that hurt how far you can go?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+16"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 2,
+  "words": 34,
+  "gen_ms": 2592.314199981047,
+  "verified": "Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+  "final": "The cold weather is expected to hurt how far you can go. Also from your data: Energy use per km changed +16% (156 -> 181 Wh/km) between the previous and current window ending 2026-10-12."
+ },
+ {
+  "q": "Minus five outside right now. Will the car still get me to the office and back or should I charge more?",
+  "used": true,
+  "fallback": false,
+  "repaired": true,
+  "issues": [
+   "headline:+18"
+  ],
+  "violations": [],
+  "invented": [],
+  "same": false,
+  "sentences": 2,
+  "words": 38,
+  "gen_ms": 2738.5090999887325,
+  "verified": "Energy use per km changed +18% (186 -> 219 Wh/km) between the previous and current window ending 2026-10-12. Rough split of the +18% change (calibrated on real vehicles): outside temperature about +0 points, heater/A-C about +0 points, other factors +18 points. Most of this change is not explained by these two factors; trip length, traffic, wind, route or driving style are not visible in my data. Tire pressure averaged 28.9 PSI (was 29.4 PSI). Low pressure increases energy use.",
+  "final": "The car will still get you to the office and back, but you should charge more. Also from your data: Energy use per km changed +18% (186 -> 219 Wh/km) between the previous and current window ending 2026-10-12."
+ }
+]

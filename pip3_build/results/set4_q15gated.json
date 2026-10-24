@@ -1,0 +1,2135 @@
+[
+ {
+  "id": "Q-001",
+  "cat": "battery_range",
+  "text": "Why does my battery seem to be running out faster than it did last week?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 107.67759999725968
+ },
+ {
+  "id": "Q-002",
+  "cat": "battery_range",
+  "text": "I charged you fully this morning, so why is the range already dropping so much?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 83.69210000091698
+ },
+ {
+  "id": "Q-003",
+  "cat": "battery_range",
+  "text": "Can you compare today's battery usage with my usual daily usage?",
+  "gold": [
+   "range_drop",
+   "trip_summary"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "compare_city_hwy",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 16693.997400001535,
+  "ms": 16765.784499999427
+ },
+ {
+  "id": "Q-004",
+  "cat": "battery_range",
+  "text": "Will I have enough charge to get home without stopping anywhere?",
+  "gold": [
+   "signal_lookup",
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "range_drop",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3724.737099997583,
+  "ms": 3875.3913000000466
+ },
+ {
+  "id": "Q-005",
+  "cat": "battery_range",
+  "text": "How much range am I losing when I drive at higher speeds?",
+  "gold": [
+   "range_drop",
+   "compare_city_hwy"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 84.0654000021459
+ },
+ {
+  "id": "Q-006",
+  "cat": "battery_range",
+  "text": "Is the battery draining even when I'm not using the car?",
+  "gold": [
+   "no_data",
+   "range_drop",
+   "signal_lookup"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 102.13970000040717
+ },
+ {
+  "id": "Q-007",
+  "cat": "battery_range",
+  "text": "Why did my estimated driving range suddenly decrease?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 51.90930000026128
+ },
+ {
+  "id": "Q-008",
+  "cat": "battery_range",
+  "text": "Can you tell me whether my recent driving habits are affecting the battery?",
+  "gold": [
+   "range_drop",
+   "trip_summary"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "soh",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 87.84689999811235
+ },
+ {
+  "id": "Q-009",
+  "cat": "battery_range",
+  "text": "How much charge should I have before starting tomorrow's commute?",
+  "gold": [
+   "no_data",
+   "out_of_scope",
+   "signal_lookup"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3889.724299999216,
+  "ms": 3937.2103000023344
+ },
+ {
+  "id": "Q-010",
+  "cat": "battery_range",
+  "text": "Is it better to charge you now or wait until I reach home?",
+  "gold": [
+   "out_of_scope",
+   "no_data"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "range_drop",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3777.0625999983167,
+  "ms": 3959.3581999979506
+ },
+ {
+  "id": "Q-011",
+  "cat": "warnings",
+  "text": "That warning appeared again this morning. Can you tell me what it means?",
+  "gold": [
+   "before_warning",
+   "dtc_list",
+   "dtc_meaning",
+   "overview"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "before_warning",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 93.5170000011567
+ },
+ {
+  "id": "Q-012",
+  "cat": "warnings",
+  "text": "I saw a warning yesterday but didn't get a chance to check it. Is it still showing up in your records?",
+  "gold": [
+   "before_warning",
+   "dtc_list",
+   "overview"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "before_warning",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 111.09639999995125
+ },
+ {
+  "id": "Q-013",
+  "cat": "warnings",
+  "text": "Why did that warning disappear after I restarted the car?",
+  "gold": [
+   "before_warning",
+   "dtc_list",
+   "overview"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3658.812300000136,
+  "ms": 3737.651999999798
+ },
+ {
+  "id": "Q-014",
+  "cat": "warnings",
+  "text": "Have you noticed anything unusual in your systems over the last few days?",
+  "gold": [
+   "overview"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 92.98739999940153
+ },
+ {
+  "id": "Q-015",
+  "cat": "warnings",
+  "text": "Is this something I can keep an eye on, or do I need to visit a mechanic?",
+  "gold": [
+   "overview",
+   "dtc_list",
+   "before_warning",
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 23.54420000119717
+ },
+ {
+  "id": "Q-016",
+  "cat": "warnings",
+  "text": "Can you tell me if the warning I saw last week has happened before?",
+  "gold": [
+   "dtc_list",
+   "before_warning",
+   "overview"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "before_warning",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 67.87199999962468
+ },
+ {
+  "id": "Q-017",
+  "cat": "warnings",
+  "text": "Are there any problems you've detected that I might not have noticed yet?",
+  "gold": [
+   "overview",
+   "dtc_list"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3730.9155000002647,
+  "ms": 3826.9765000004554
+ },
+ {
+  "id": "Q-018",
+  "cat": "warnings",
+  "text": "Why does the dashboard sometimes show a message and then clear it?",
+  "gold": [
+   "before_warning",
+   "dtc_list",
+   "overview"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3700.7278999990376,
+  "ms": 3795.6428000034066
+ },
+ {
+  "id": "Q-019",
+  "cat": "warnings",
+  "text": "Can you explain that warning in simple words instead of technical terms?",
+  "gold": [
+   "dtc_meaning",
+   "before_warning",
+   "overview",
+   "dtc_list"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "before_warning",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 97.2475000016857
+ },
+ {
+  "id": "Q-020",
+  "cat": "warnings",
+  "text": "Is it safe to drive home with the warning that appeared today?",
+  "gold": [
+   "overview",
+   "before_warning",
+   "dtc_list",
+   "out_of_scope"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 96.43119999964256
+ },
+ {
+  "id": "Q-021",
+  "cat": "weather",
+  "text": "It's much colder than usual today. Should I expect the battery to drain faster?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 94.57859999747598
+ },
+ {
+  "id": "Q-022",
+  "cat": "weather",
+  "text": "Why does the car seem to need more energy on cold mornings?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 112.67379999844707
+ },
+ {
+  "id": "Q-023",
+  "cat": "weather",
+  "text": "Should I warm up the car before driving when it's this cold?",
+  "gold": [
+   "out_of_scope",
+   "range_drop",
+   "no_data"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 91.0526999978174
+ },
+ {
+  "id": "Q-024",
+  "cat": "weather",
+  "text": "Will using the heater reduce how far I can travel?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 83.33950000087498
+ },
+ {
+  "id": "Q-025",
+  "cat": "weather",
+  "text": "Does the hot weather affect your battery temperature?",
+  "gold": [
+   "battery_temp"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 51.030200000241166
+ },
+ {
+  "id": "Q-026",
+  "cat": "weather",
+  "text": "Why does the cabin take longer to cool down on some days?",
+  "gold": [
+   "no_data",
+   "out_of_scope",
+   "signal_lookup"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 80.93449999796576
+ },
+ {
+  "id": "Q-027",
+  "cat": "weather",
+  "text": "Is the battery temperature normal for today's weather?",
+  "gold": [
+   "battery_temp"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 110.6629999994766
+ },
+ {
+  "id": "Q-028",
+  "cat": "weather",
+  "text": "Will driving through heavy rain affect any of your systems?",
+  "gold": [
+   "out_of_scope",
+   "no_data"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3640.7892999995966,
+  "ms": 3719.380300000921
+ },
+ {
+  "id": "Q-029",
+  "cat": "weather",
+  "text": "Does using the air conditioner at full power make a big difference to my range?",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 87.61130000129924
+ },
+ {
+  "id": "Q-030",
+  "cat": "weather",
+  "text": "What should I check before driving in very hot weather?",
+  "gold": [
+   "overview",
+   "battery_temp",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3699.9120000000403,
+  "ms": 3781.060299999808
+ },
+ {
+  "id": "Q-031",
+  "cat": "habits",
+  "text": "How was my driving today compared with my usual driving?",
+  "gold": [
+   "trip_summary"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3692.4099999996542,
+  "ms": 3752.7475000024424
+ },
+ {
+  "id": "Q-032",
+  "cat": "habits",
+  "text": "Have I been accelerating too aggressively this week?",
+  "gold": [
+   "trip_summary",
+   "no_data"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 80.12369999778457
+ },
+ {
+  "id": "Q-033",
+  "cat": "habits",
+  "text": "Can you tell me if I've been braking harder than I normally do?",
+  "gold": [
+   "no_data",
+   "trip_summary"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 85.34289999806788
+ },
+ {
+  "id": "Q-034",
+  "cat": "habits",
+  "text": "Which day did I drive most efficiently this week?",
+  "gold": [
+   "trip_summary",
+   "drop_date"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 75.29119999890099
+ },
+ {
+  "id": "Q-035",
+  "cat": "habits",
+  "text": "Am I spending more time idling than I should?",
+  "gold": [
+   "no_data",
+   "trip_summary"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "range_drop",
+   "signal_lookup",
+   "overview"
+  ],
+  "slm_ms": 3898.870499997429,
+  "ms": 3986.19399999734
+ },
+ {
+  "id": "Q-036",
+  "cat": "habits",
+  "text": "Have I been driving faster than usual lately?",
+  "gold": [
+   "trip_summary",
+   "signal_lookup"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 80.32850000017788
+ },
+ {
+  "id": "Q-037",
+  "cat": "habits",
+  "text": "Can you show me how my energy consumption has changed over the past month?",
+  "gold": [
+   "range_drop",
+   "trip_summary",
+   "drop_date"
+  ],
+  "pip2": "drop_date",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "drop_date",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 89.3065000018396
+ },
+ {
+  "id": "Q-038",
+  "cat": "habits",
+  "text": "Do I tend to waste more battery during city driving or highway driving?",
+  "gold": [
+   "compare_city_hwy"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "compare_city_hwy",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 65.80599999870174
+ },
+ {
+  "id": "Q-039",
+  "cat": "habits",
+  "text": "What is one thing I could change to improve my driving?",
+  "gold": [
+   "trip_summary",
+   "out_of_scope"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "signal_lookup",
+   "trip_summary",
+   "overview"
+  ],
+  "slm_ms": 3718.0861000015284,
+  "ms": 3892.7541000011843
+ },
+ {
+  "id": "Q-040",
+  "cat": "habits",
+  "text": "Have my driving habits improved since last month?",
+  "gold": [
+   "trip_summary"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 79.60129999992205
+ },
+ {
+  "id": "Q-041",
+  "cat": "overheating",
+  "text": "Why does the car feel like it's working harder on my usual route?",
+  "gold": [
+   "range_drop",
+   "overview"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 105.61959999904502
+ },
+ {
+  "id": "Q-042",
+  "cat": "overheating",
+  "text": "Has your temperature been higher than normal during my recent drives?",
+  "gold": [
+   "battery_temp"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 81.65509999889764
+ },
+ {
+  "id": "Q-043",
+  "cat": "overheating",
+  "text": "Is there a reason the cooling fan seems to run more often lately?",
+  "gold": [
+   "battery_temp",
+   "no_data",
+   "before_warning"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 102.58309999699122
+ },
+ {
+  "id": "Q-044",
+  "cat": "overheating",
+  "text": "Why does the car feel less responsive when I accelerate?",
+  "gold": [
+   "overview",
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 81.21899999969173
+ },
+ {
+  "id": "Q-045",
+  "cat": "overheating",
+  "text": "Have you noticed any unusual temperature changes during the last few trips?",
+  "gold": [
+   "battery_temp"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "battery_temp",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4064.3816999981937,
+  "ms": 4184.395299998869
+ },
+ {
+  "id": "Q-046",
+  "cat": "overheating",
+  "text": "Is the battery getting hotter because of the way I've been driving?",
+  "gold": [
+   "battery_temp"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 73.91149999966729
+ },
+ {
+  "id": "Q-047",
+  "cat": "overheating",
+  "text": "Should I stop somewhere and let the car cool down?",
+  "gold": [
+   "battery_temp",
+   "overview",
+   "out_of_scope"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 75.8084000008239
+ },
+ {
+  "id": "Q-048",
+  "cat": "overheating",
+  "text": "Why does the air conditioner seem weaker than it was last week?",
+  "gold": [
+   "no_data",
+   "out_of_scope",
+   "signal_lookup"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "range_drop",
+   "overview",
+   "drop_date"
+  ],
+  "slm_ms": 3890.7749999998487,
+  "ms": 3989.871400000993
+ },
+ {
+  "id": "Q-049",
+  "cat": "overheating",
+  "text": "Can you check whether today's temperature readings are within the normal range?",
+  "gold": [
+   "battery_temp",
+   "signal_lookup"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "range_drop",
+   "signal_lookup",
+   "battery_temp"
+  ],
+  "slm_ms": 3834.886799999367,
+  "ms": 3936.430699999619
+ },
+ {
+  "id": "Q-050",
+  "cat": "overheating",
+  "text": "Is there anything unusual about how the car has been performing recently?",
+  "gold": [
+   "overview"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3918.1422000001476,
+  "ms": 4098.126599998068
+ },
+ {
+  "id": "Q-051",
+  "cat": "tires_maintenance",
+  "text": "One of the tires looks lower than the others. Can you check its pressure?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 72.51800000085495
+ },
+ {
+  "id": "Q-052",
+  "cat": "tires_maintenance",
+  "text": "Have any of my tires been losing pressure over the past few days?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 63.996300003054785
+ },
+ {
+  "id": "Q-053",
+  "cat": "tires_maintenance",
+  "text": "Do I need to get the tire pressure checked before driving on the highway?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 65.78260000242153
+ },
+ {
+  "id": "Q-054",
+  "cat": "tires_maintenance",
+  "text": "Can you tell me whether my tire pressure is suitable for a long journey?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 116.66970000078436
+ },
+ {
+  "id": "Q-055",
+  "cat": "tires_maintenance",
+  "text": "Have you detected anything unusual with the braking system?",
+  "gold": [
+   "no_data",
+   "overview"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "dtc_list"
+  ],
+  "slm_ms": 3769.364299998415,
+  "ms": 3855.016000001342
+ },
+ {
+  "id": "Q-056",
+  "cat": "tires_maintenance",
+  "text": "How long has it been since my last maintenance check?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3695.7736000003933,
+  "ms": 3773.8623000004736
+ },
+ {
+  "id": "Q-057",
+  "cat": "tires_maintenance",
+  "text": "Am I due for any routine servicing soon?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3641.297100002703,
+  "ms": 3765.084599999682
+ },
+ {
+  "id": "Q-058",
+  "cat": "tires_maintenance",
+  "text": "Can you remind me if there's any maintenance I've been putting off?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "Q-059",
+  "cat": "tires_maintenance",
+  "text": "Have my recent trips put more wear on the tires or brakes than usual?",
+  "gold": [
+   "no_data",
+   "tire",
+   "trip_summary"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 27.48099999735132
+ },
+ {
+  "id": "Q-060",
+  "cat": "tires_maintenance",
+  "text": "What should I get checked at the service center during my next visit?",
+  "gold": [
+   "overview",
+   "out_of_scope",
+   "no_data"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 88.1876999992528
+ },
+ {
+  "id": "Q-061",
+  "cat": "adas",
+  "text": "Why did cruise control stop working halfway through my drive?",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 86.25519999986864
+ },
+ {
+  "id": "Q-062",
+  "cat": "adas",
+  "text": "Did the lane assist switch off because it couldn't detect the road markings?",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 64.14520000180346
+ },
+ {
+  "id": "Q-063",
+  "cat": "adas",
+  "text": "Has the cruise control stopped working unexpectedly on previous trips?",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 61.89839999933611
+ },
+ {
+  "id": "Q-064",
+  "cat": "adas",
+  "text": "Can you tell me whether all the driver assistance features are available right now?",
+  "gold": [
+   "adas_events",
+   "overview"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 68.95900000017718
+ },
+ {
+  "id": "Q-065",
+  "cat": "adas",
+  "text": "Why did I get a message saying the front sensor was blocked?",
+  "gold": [
+   "adas_events",
+   "before_warning",
+   "overview"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 87.14860000327462
+ },
+ {
+  "id": "Q-066",
+  "cat": "adas",
+  "text": "Will heavy rain affect the lane detection system?",
+  "gold": [
+   "adas_events",
+   "out_of_scope",
+   "no_data"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 102.2339999981341
+ },
+ {
+  "id": "Q-067",
+  "cat": "adas",
+  "text": "Is there anything I should check before relying on cruise control for a long drive?",
+  "gold": [
+   "adas_events",
+   "overview"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3795.8523000015703,
+  "ms": 3861.1906000005547
+ },
+ {
+  "id": "Q-068",
+  "cat": "adas",
+  "text": "Why did the parking sensors start beeping when there was nothing obvious nearby?",
+  "gold": [
+   "no_data",
+   "adas_events",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "before_warning"
+  ],
+  "slm_ms": 3790.4836000016076,
+  "ms": 3889.4036000019696
+ },
+ {
+  "id": "Q-069",
+  "cat": "adas",
+  "text": "Can you explain why the driver assistance system gave me that alert?",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3824.454200002947,
+  "ms": 3887.6809000030335
+ },
+ {
+  "id": "Q-070",
+  "cat": "adas",
+  "text": "Is there a fault with the system, or was it just temporarily unavailable?",
+  "gold": [
+   "adas_events",
+   "dtc_list",
+   "overview"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "dtc_list",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3850.1301999967836,
+  "ms": 3931.6377000031935
+ },
+ {
+  "id": "Q-071",
+  "cat": "trips",
+  "text": "I'm driving to another city tomorrow. Is there anything I should check before leaving?",
+  "gold": [
+   "overview"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 57.66869999933988
+ },
+ {
+  "id": "Q-072",
+  "cat": "trips",
+  "text": "Can I reach my destination on the current charge, or should I plan a charging stop?",
+  "gold": [
+   "signal_lookup",
+   "no_data",
+   "out_of_scope",
+   "range_drop"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "range_drop",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3826.549099998374,
+  "ms": 3998.87519999902
+ },
+ {
+  "id": "Q-073",
+  "cat": "trips",
+  "text": "How many charging stops will I probably need for this journey?",
+  "gold": [
+   "out_of_scope",
+   "no_data"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 64.68790000144509
+ },
+ {
+  "id": "Q-074",
+  "cat": "trips",
+  "text": "Can you check whether the car has any outstanding warnings before we leave?",
+  "gold": [
+   "overview",
+   "dtc_list"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3770.2796000012313,
+  "ms": 3838.6797000021033
+ },
+ {
+  "id": "Q-075",
+  "cat": "trips",
+  "text": "Is the tire pressure okay for a fully loaded car?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 56.247000000439584
+ },
+ {
+  "id": "Q-076",
+  "cat": "trips",
+  "text": "How much battery should I keep in reserve for unexpected delays?",
+  "gold": [
+   "out_of_scope",
+   "no_data",
+   "signal_lookup"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "soh",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 81.6082000019378
+ },
+ {
+  "id": "Q-077",
+  "cat": "trips",
+  "text": "Would taking the highway use more energy than my alternative route?",
+  "gold": [
+   "compare_city_hwy",
+   "out_of_scope"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "compare_city_hwy",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 86.45550000073854
+ },
+ {
+  "id": "Q-078",
+  "cat": "trips",
+  "text": "Can you help me plan a route with convenient charging stops?",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3722.8249999971013,
+  "ms": 3893.544499998825
+ },
+ {
+  "id": "Q-079",
+  "cat": "trips",
+  "text": "Have I driven a similar distance recently, and how did the car perform?",
+  "gold": [
+   "trip_summary"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 88.67280000049504
+ },
+ {
+  "id": "Q-080",
+  "cat": "trips",
+  "text": "Based on your current condition, is there anything that needs attention before this trip?",
+  "gold": [
+   "overview"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 90.0154000009934
+ },
+ {
+  "id": "Q-081",
+  "cat": "numbers",
+  "text": "What's my exact battery percentage right now?",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "soh",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 74.42359999913606
+ },
+ {
+  "id": "Q-082",
+  "cat": "numbers",
+  "text": "How many kilometers have I driven this week?",
+  "gold": [
+   "trip_summary",
+   "signal_lookup"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 75.90639999762061
+ },
+ {
+  "id": "Q-083",
+  "cat": "numbers",
+  "text": "What's my average energy consumption per 100 kilometers?",
+  "gold": [
+   "trip_summary",
+   "signal_lookup",
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 80.60409999961848
+ },
+ {
+  "id": "Q-084",
+  "cat": "numbers",
+  "text": "What was the highest battery temperature recorded during my last trip?",
+  "gold": [
+   "battery_temp",
+   "signal_lookup"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 101.47199999846634
+ },
+ {
+  "id": "Q-085",
+  "cat": "numbers",
+  "text": "How many kilometers did I travel yesterday compared with the day before?",
+  "gold": [
+   "trip_summary",
+   "signal_lookup"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3794.732499998645,
+  "ms": 3856.9687999988673
+ },
+ {
+  "id": "Q-086",
+  "cat": "numbers",
+  "text": "What's my current average speed for this journey?",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 86.00179999848478
+ },
+ {
+  "id": "Q-087",
+  "cat": "numbers",
+  "text": "How much time have I spent driving this week?",
+  "gold": [
+   "trip_summary",
+   "no_data"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 43.68659999818192
+ },
+ {
+  "id": "Q-088",
+  "cat": "numbers",
+  "text": "How much battery did I use on my commute this morning?",
+  "gold": [
+   "trip_summary",
+   "signal_lookup",
+   "no_data"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "soh",
+   "signal_lookup",
+   "trip_summary"
+  ],
+  "slm_ms": 4008.1495999984327,
+  "ms": 4106.564199999411
+ },
+ {
+  "id": "Q-089",
+  "cat": "numbers",
+  "text": "What is the current tire pressure in each tire?",
+  "gold": [
+   "tire",
+   "signal_lookup"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 61.22020000111661
+ },
+ {
+  "id": "Q-090",
+  "cat": "numbers",
+  "text": "How many kilometers are left before my next scheduled service?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "range_drop",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3788.1699000026856,
+  "ms": 3869.689600000129
+ },
+ {
+  "id": "Q-091",
+  "cat": "everyday",
+  "text": "I'm running late. What's the quickest route to college right now?",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "signal_lookup",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 170.81300000063493
+ },
+ {
+  "id": "Q-092",
+  "cat": "everyday",
+  "text": "Can you take me to the nearest charging station with available chargers?",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "Q-093",
+  "cat": "everyday",
+  "text": "Find a decent coffee shop along my route where I won't have to make a big detour.",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "no_data",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "no_data",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 79.43819999854895
+ },
+ {
+  "id": "Q-094",
+  "cat": "everyday",
+  "text": "Play the songs I listened to most during my last few drives.",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "Q-095",
+  "cat": "everyday",
+  "text": "Can you lower the music a little? I need to concentrate on the road.",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ],
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 75.45919999756734
+ },
+ {
+  "id": "Q-096",
+  "cat": "everyday",
+  "text": "Call my friend and let me know when they're connected.",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ],
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [
+   "signal_lookup",
+   "trip_summary",
+   "overview"
+  ],
+  "slm_ms": 3784.8641999989923,
+  "ms": 3910.9176999991178
+ },
+ {
+  "id": "Q-097",
+  "cat": "everyday",
+  "text": "Navigate me home, but avoid roads with heavy traffic if possible.",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "Q-098",
+  "cat": "everyday",
+  "text": "I'm getting sleepy. Can you find a safe place nearby where I can stop and take a break?",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 193.2277999985672
+ },
+ {
+  "id": "Q-099",
+  "cat": "everyday",
+  "text": "Remind me when I reach home to plug in the car and check the tire pressure.",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 23.564499999338295
+ },
+ {
+  "id": "Q-100",
+  "cat": "everyday",
+  "text": "Before we finish this drive, can you give me a quick summary of today's trip and anything I should pay attention to tomorrow?",
+  "gold": [
+   "trip_summary",
+   "overview"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 59.04020000161836
+ }
+]

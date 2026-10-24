@@ -1,0 +1,960 @@
+{
+ "vehicles": {
+  "10": {
+   "type": "EV",
+   "rows": 167257,
+   "trips": 140,
+   "days": 372.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 171.42108796379847
+  },
+  "11": {
+   "type": "PHEV",
+   "rows": 91432,
+   "trips": 107,
+   "days": 365.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 154.7003091187435
+  },
+  "371": {
+   "type": "PHEV",
+   "rows": 351393,
+   "trips": 361,
+   "days": 367.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 151.5361692207548
+  },
+  "388": {
+   "type": "PHEV",
+   "rows": 331418,
+   "trips": 262,
+   "days": 372.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 175.13394943974689
+  },
+  "398": {
+   "type": "PHEV",
+   "rows": 153205,
+   "trips": 102,
+   "days": 369.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 79.67314691985979
+  },
+  "417": {
+   "type": "PHEV",
+   "rows": 43517,
+   "trips": 34,
+   "days": 361.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 31.856108824735564
+  },
+  "431": {
+   "type": "PHEV",
+   "rows": 28615,
+   "trips": 23,
+   "days": 347.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 46.57787072603892
+  },
+  "443": {
+   "type": "PHEV",
+   "rows": 31248,
+   "trips": 28,
+   "days": 161.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 233.97936279176793
+  },
+  "449": {
+   "type": "PHEV",
+   "rows": 123498,
+   "trips": 112,
+   "days": 369.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 0.99,
+    "batt_current_a": 0.99,
+    "hvac_kw": 0.99,
+    "ambient_c": 0.99
+   },
+   "median_trip_wh_per_km": 139.57115633125045
+  },
+  "453": {
+   "type": "PHEV",
+   "rows": 24322,
+   "trips": 26,
+   "days": 215.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 191.51538838125413
+  },
+  "455": {
+   "type": "EV",
+   "rows": 303824,
+   "trips": 234,
+   "days": 365.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 127.99206373351959
+  },
+  "457": {
+   "type": "PHEV",
+   "rows": 200675,
+   "trips": 154,
+   "days": 367.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 159.79304386881938
+  },
+  "492": {
+   "type": "PHEV",
+   "rows": 92803,
+   "trips": 85,
+   "days": 359.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 178.99278295488907
+  },
+  "536": {
+   "type": "PHEV",
+   "rows": 42734,
+   "trips": 25,
+   "days": 350.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 48.13011032507134
+  },
+  "537": {
+   "type": "PHEV",
+   "rows": 109864,
+   "trips": 148,
+   "days": 368.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 133.63042532368155
+  },
+  "542": {
+   "type": "PHEV",
+   "rows": 41010,
+   "trips": 32,
+   "days": 347.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 110.56550368020609
+  },
+  "550": {
+   "type": "PHEV",
+   "rows": 95833,
+   "trips": 157,
+   "days": 373.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 195.58080412165597
+  },
+  "554": {
+   "type": "PHEV",
+   "rows": 38863,
+   "trips": 51,
+   "days": 366.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 153.01158560104582
+  },
+  "560": {
+   "type": "PHEV",
+   "rows": 887056,
+   "trips": 196,
+   "days": 370.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 21.176142105582336
+  },
+  "561": {
+   "type": "PHEV",
+   "rows": 270330,
+   "trips": 267,
+   "days": 367.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 133.5449411570412
+  },
+  "569": {
+   "type": "PHEV",
+   "rows": 243105,
+   "trips": 169,
+   "days": 365.0,
+   "coverage": {
+    "speed_kmh": 1.0,
+    "soc_pct": 1.0,
+    "batt_current_a": 1.0,
+    "hvac_kw": 1.0,
+    "ambient_c": 1.0
+   },
+   "median_trip_wh_per_km": 176.9182889786529
+  }
+ },
+ "R1": {
+  "10": {
+   "type": "EV",
+   "n_trips": 139,
+   "pearson_r": -0.595,
+   "slope_wh_per_c_simple": -3.28,
+   "slope_pct_per_c_simple": -2.04,
+   "slope_wh_per_c_controlled": -3.24,
+   "slope_pct_per_c_controlled": -2.11
+  },
+  "11": {
+   "type": "PHEV",
+   "n_trips": 100,
+   "pearson_r": -0.436,
+   "slope_wh_per_c_simple": -2.23,
+   "slope_pct_per_c_simple": -1.45,
+   "slope_wh_per_c_controlled": -2.25,
+   "slope_pct_per_c_controlled": -1.54
+  },
+  "371": {
+   "type": "PHEV",
+   "n_trips": 350,
+   "pearson_r": -0.451,
+   "slope_wh_per_c_simple": -1.46,
+   "slope_pct_per_c_simple": -1.04,
+   "slope_wh_per_c_controlled": -1.48,
+   "slope_pct_per_c_controlled": -1.05
+  },
+  "388": {
+   "type": "PHEV",
+   "n_trips": 232,
+   "pearson_r": -0.338,
+   "slope_wh_per_c_simple": -1.88,
+   "slope_pct_per_c_simple": -1.12,
+   "slope_wh_per_c_controlled": -1.86,
+   "slope_pct_per_c_controlled": -1.1
+  },
+  "398": {
+   "type": "PHEV",
+   "n_trips": 89,
+   "pearson_r": 0.14,
+   "slope_wh_per_c_simple": 0.56,
+   "slope_pct_per_c_simple": 0.55,
+   "slope_wh_per_c_controlled": 0.41,
+   "slope_pct_per_c_controlled": 0.4
+  },
+  "449": {
+   "type": "PHEV",
+   "n_trips": 96,
+   "pearson_r": -0.38,
+   "slope_wh_per_c_simple": -2.58,
+   "slope_pct_per_c_simple": -1.87,
+   "slope_wh_per_c_controlled": -2.75,
+   "slope_pct_per_c_controlled": -1.95
+  },
+  "455": {
+   "type": "EV",
+   "n_trips": 234,
+   "pearson_r": -0.644,
+   "slope_wh_per_c_simple": -2.68,
+   "slope_pct_per_c_simple": -2.3,
+   "slope_wh_per_c_controlled": -2.6,
+   "slope_pct_per_c_controlled": -2.39
+  },
+  "457": {
+   "type": "PHEV",
+   "n_trips": 144,
+   "pearson_r": -0.485,
+   "slope_wh_per_c_simple": -2.27,
+   "slope_pct_per_c_simple": -1.36,
+   "slope_wh_per_c_controlled": -2.47,
+   "slope_pct_per_c_controlled": -1.55
+  },
+  "492": {
+   "type": "PHEV",
+   "n_trips": 83,
+   "pearson_r": -0.228,
+   "slope_wh_per_c_simple": -1.07,
+   "slope_pct_per_c_simple": -0.62,
+   "slope_wh_per_c_controlled": -0.99,
+   "slope_pct_per_c_controlled": -0.61
+  },
+  "537": {
+   "type": "PHEV",
+   "n_trips": 142,
+   "pearson_r": -0.412,
+   "slope_wh_per_c_simple": -1.87,
+   "slope_pct_per_c_simple": -1.47,
+   "slope_wh_per_c_controlled": -1.69,
+   "slope_pct_per_c_controlled": -1.38
+  },
+  "550": {
+   "type": "PHEV",
+   "n_trips": 157,
+   "pearson_r": -0.372,
+   "slope_wh_per_c_simple": -1.72,
+   "slope_pct_per_c_simple": -0.95,
+   "slope_wh_per_c_controlled": -1.81,
+   "slope_pct_per_c_controlled": -1.02
+  },
+  "554": {
+   "type": "PHEV",
+   "n_trips": 51,
+   "pearson_r": -0.085,
+   "slope_wh_per_c_simple": -0.34,
+   "slope_pct_per_c_simple": -0.23,
+   "slope_wh_per_c_controlled": -0.3,
+   "slope_pct_per_c_controlled": -0.21
+  },
+  "560": {
+   "type": "PHEV",
+   "n_trips": 99,
+   "pearson_r": -0.046,
+   "slope_wh_per_c_simple": -0.14,
+   "slope_pct_per_c_simple": -0.21,
+   "slope_wh_per_c_controlled": -0.25,
+   "slope_pct_per_c_controlled": -0.36
+  },
+  "561": {
+   "type": "PHEV",
+   "n_trips": 225,
+   "pearson_r": -0.323,
+   "slope_wh_per_c_simple": -1.71,
+   "slope_pct_per_c_simple": -1.29,
+   "slope_wh_per_c_controlled": -1.68,
+   "slope_pct_per_c_controlled": -1.28
+  },
+  "569": {
+   "type": "PHEV",
+   "n_trips": 160,
+   "pearson_r": -0.406,
+   "slope_wh_per_c_simple": -2.96,
+   "slope_pct_per_c_simple": -1.83,
+   "slope_wh_per_c_controlled": -2.82,
+   "slope_pct_per_c_controlled": -1.85
+  }
+ },
+ "R2": {
+  "10": {
+   "windows": 6,
+   "cold_fired": 2,
+   "cold_precision": 0.5,
+   "hvac_fired": 1,
+   "hvac_precision": 1.0,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 3,
+   "coverage": 0.6666666666666666,
+   "stable_windows": 2,
+   "false_alarm_rate": 0.5,
+   "mean_abs_change": 0.11239787237289008
+  },
+  "11": {
+   "windows": 2,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 1,
+   "highway_precision": 0.0,
+   "worse_windows": 1,
+   "coverage": 0.0,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": 0.49272488926543756
+  },
+  "371": {
+   "windows": 47,
+   "cold_fired": 8,
+   "cold_precision": 0.625,
+   "hvac_fired": 6,
+   "hvac_precision": 0.3333333333333333,
+   "highway_fired": 4,
+   "highway_precision": 0.5,
+   "worse_windows": 9,
+   "coverage": 0.4444444444444444,
+   "stable_windows": 6,
+   "false_alarm_rate": 0.0,
+   "mean_abs_change": 0.1101739625971783
+  },
+  "388": {
+   "windows": 40,
+   "cold_fired": 8,
+   "cold_precision": 0.75,
+   "hvac_fired": 12,
+   "hvac_precision": 0.3333333333333333,
+   "highway_fired": 3,
+   "highway_precision": 0.0,
+   "worse_windows": 20,
+   "coverage": 0.4,
+   "stable_windows": 3,
+   "false_alarm_rate": 0.6666666666666666,
+   "mean_abs_change": 0.3855984529121899
+  },
+  "398": {
+   "windows": 5,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 1,
+   "highway_precision": 0.0,
+   "worse_windows": 1,
+   "coverage": 0.0,
+   "stable_windows": 1,
+   "false_alarm_rate": 0.0,
+   "mean_abs_change": 0.29800798617849666
+  },
+  "417": {
+   "windows": 0,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 0,
+   "coverage": null,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": null
+  },
+  "431": {
+   "windows": 0,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 0,
+   "coverage": null,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": null
+  },
+  "443": {
+   "windows": 0,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 0,
+   "coverage": null,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": null
+  },
+  "449": {
+   "windows": 4,
+   "cold_fired": 1,
+   "cold_precision": 1.0,
+   "hvac_fired": 2,
+   "hvac_precision": 0.5,
+   "highway_fired": 1,
+   "highway_precision": 0.0,
+   "worse_windows": 2,
+   "coverage": 1.0,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": 1.0482838237169343
+  },
+  "453": {
+   "windows": 0,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 0,
+   "coverage": null,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": null
+  },
+  "455": {
+   "windows": 34,
+   "cold_fired": 10,
+   "cold_precision": 0.8,
+   "hvac_fired": 14,
+   "hvac_precision": 0.8571428571428571,
+   "highway_fired": 9,
+   "highway_precision": 0.2222222222222222,
+   "worse_windows": 8,
+   "coverage": 0.875,
+   "stable_windows": 1,
+   "false_alarm_rate": 0.0,
+   "mean_abs_change": 0.12137552909810516
+  },
+  "457": {
+   "windows": 15,
+   "cold_fired": 3,
+   "cold_precision": 0.6666666666666666,
+   "hvac_fired": 5,
+   "hvac_precision": 0.6,
+   "highway_fired": 2,
+   "highway_precision": 0.5,
+   "worse_windows": 7,
+   "coverage": 0.5714285714285714,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": 0.27089038102969804
+  },
+  "492": {
+   "windows": 7,
+   "cold_fired": 2,
+   "cold_precision": 0.0,
+   "hvac_fired": 5,
+   "hvac_precision": 0.4,
+   "highway_fired": 2,
+   "highway_precision": 0.0,
+   "worse_windows": 2,
+   "coverage": 0.5,
+   "stable_windows": 1,
+   "false_alarm_rate": 1.0,
+   "mean_abs_change": 0.3528967444039689
+  },
+  "536": {
+   "windows": 0,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 0,
+   "coverage": null,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": null
+  },
+  "537": {
+   "windows": 6,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 3,
+   "coverage": 0.0,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": 0.3750250673122289
+  },
+  "542": {
+   "windows": 0,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 0,
+   "coverage": null,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": null
+  },
+  "550": {
+   "windows": 1,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 1,
+   "highway_precision": 1.0,
+   "worse_windows": 0,
+   "coverage": null,
+   "stable_windows": 1,
+   "false_alarm_rate": 1.0,
+   "mean_abs_change": 0.00345599976317823
+  },
+  "554": {
+   "windows": 0,
+   "cold_fired": 0,
+   "cold_precision": null,
+   "hvac_fired": 0,
+   "hvac_precision": null,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 0,
+   "coverage": null,
+   "stable_windows": 0,
+   "false_alarm_rate": null,
+   "mean_abs_change": null
+  },
+  "560": {
+   "windows": 27,
+   "cold_fired": 3,
+   "cold_precision": 0.6666666666666666,
+   "hvac_fired": 9,
+   "hvac_precision": 0.5555555555555556,
+   "highway_fired": 0,
+   "highway_precision": null,
+   "worse_windows": 14,
+   "coverage": 0.2857142857142857,
+   "stable_windows": 1,
+   "false_alarm_rate": 1.0,
+   "mean_abs_change": 0.8356219419214276
+  },
+  "561": {
+   "windows": 47,
+   "cold_fired": 10,
+   "cold_precision": 0.3,
+   "hvac_fired": 10,
+   "hvac_precision": 0.5,
+   "highway_fired": 14,
+   "highway_precision": 0.5,
+   "worse_windows": 20,
+   "coverage": 0.6,
+   "stable_windows": 2,
+   "false_alarm_rate": 1.0,
+   "mean_abs_change": 0.3110550279443613
+  },
+  "569": {
+   "windows": 25,
+   "cold_fired": 6,
+   "cold_precision": 0.5,
+   "hvac_fired": 7,
+   "hvac_precision": 0.7142857142857143,
+   "highway_fired": 10,
+   "highway_precision": 0.6,
+   "worse_windows": 9,
+   "coverage": 0.7777777777777778,
+   "stable_windows": 4,
+   "false_alarm_rate": 0.75,
+   "mean_abs_change": 0.23431123251264885
+  }
+ },
+ "R3": {
+  "n": 840,
+  "pass": 840,
+  "failures": []
+ },
+ "R4": {
+  "10": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-01 to 2018-11-09.",
+   "invented": false
+  },
+  "11": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-01 to 2018-11-01.",
+   "invented": false
+  },
+  "371": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-05 to 2018-11-07.",
+   "invented": false
+  },
+  "388": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-01 to 2018-11-09.",
+   "invented": false
+  },
+  "398": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-02 to 2018-11-06.",
+   "invented": false
+  },
+  "417": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-05 to 2018-11-02.",
+   "invented": false
+  },
+  "431": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-02 to 2018-10-16.",
+   "invented": false
+  },
+  "443": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-02 to 2018-04-13.",
+   "invented": false
+  },
+  "449": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-01 to 2018-11-06.",
+   "invented": false
+  },
+  "453": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-02 to 2018-06-05.",
+   "invented": false
+  },
+  "455": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-04 to 2018-11-04.",
+   "invented": false
+  },
+  "457": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-06 to 2018-11-09.",
+   "invented": false
+  },
+  "492": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-13 to 2018-11-08.",
+   "invented": false
+  },
+  "536": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-07 to 2018-10-23.",
+   "invented": false
+  },
+  "537": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-01 to 2018-11-05.",
+   "invented": false
+  },
+  "542": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-11 to 2018-10-25.",
+   "invented": false
+  },
+  "550": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-01 to 2018-11-09.",
+   "invented": false
+  },
+  "554": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-03 to 2018-11-05.",
+   "invented": false
+  },
+  "560": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-02 to 2018-11-08.",
+   "invented": false
+  },
+  "561": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-04 to 2018-11-07.",
+   "invented": false
+  },
+  "569": {
+   "absent_sensor_text": "I have no battery temperature readings for 2017-11-01 to 2018-11-01.",
+   "invented": false
+  },
+  "errors": [],
+  "invented_any": false
+ },
+ "R5": {},
+ "R2_pooled_EV": {
+  "windows": 40,
+  "cold_fired": 12,
+  "cold_precision": 0.75,
+  "hvac_fired": 15,
+  "hvac_precision": 0.8666666666666667,
+  "highway_fired": 9,
+  "highway_precision": 0.2222222222222222,
+  "worse_windows": 11,
+  "coverage": 0.8181818181818182,
+  "stable_windows": 3,
+  "false_alarm_rate": 0.3333333333333333,
+  "mean_abs_change": 0.1200288805893229
+ },
+ "R2_pooled_PHEV": {
+  "windows": 226,
+  "cold_fired": 41,
+  "cold_precision": 0.5365853658536586,
+  "hvac_fired": 56,
+  "hvac_precision": 0.48214285714285715,
+  "highway_fired": 39,
+  "highway_precision": 0.4358974358974359,
+  "worse_windows": 88,
+  "coverage": 0.4772727272727273,
+  "stable_windows": 19,
+  "false_alarm_rate": 0.5263157894736842,
+  "mean_abs_change": 0.3499873373930779
+ },
+ "R2_pooled_all": {
+  "windows": 266,
+  "cold_fired": 53,
+  "cold_precision": 0.5849056603773585,
+  "hvac_fired": 71,
+  "hvac_precision": 0.5633802816901409,
+  "highway_fired": 48,
+  "highway_precision": 0.3958333333333333,
+  "worse_windows": 99,
+  "coverage": 0.5151515151515151,
+  "stable_windows": 22,
+  "false_alarm_rate": 0.5,
+  "mean_abs_change": 0.3154071183248441
+ },
+ "R3_natural_language": {
+  "10": {
+   "now": "2018-11-09T12:06:49",
+   "answers": [
+    {
+     "q": "What was the average speed over the last 14 days?",
+     "path": "template",
+     "answer": "Average vehicle speed in 2018-10-26 to 2018-11-09: 34.9 km/h."
+    },
+    {
+     "q": "What was the highest outside temperature in the last 30 days?",
+     "path": "template",
+     "answer": "Highest outside temperature in 2018-10-10 to 2018-11-09: 23.5 C at 2018-10-12 21:52:13."
+    },
+    {
+     "q": "What was the lowest battery charge level last week?",
+     "path": "template",
+     "answer": "Lowest battery charge level in 2018-11-02 to 2018-11-09: 61.2 % at 2018-11-07 21:28:24."
+    },
+    {
+     "q": "average outside temperature over the last two weeks",
+     "path": "template",
+     "answer": "Average outside temperature in 2018-10-26 to 2018-11-09: 7.9 C."
+    },
+    {
+     "q": "What is my battery temperature?",
+     "path": "template",
+     "answer": "I have no battery temperature readings for 2018-10-12 to 2018-11-09."
+    },
+    {
+     "q": "How many ADAS disengagements happened yesterday?",
+     "path": "template",
+     "answer": "0 ADAS disengagement event(s) between 2018-11-08 to 2018-11-09."
+    },
+    {
+     "q": "Why has my driving range reduced over the last two weeks?",
+     "path": "template",
+     "answer": "Energy use per km changed +12% (159 -> 178 Wh/km) between the previous and current window ending 2018-11-09. Average ambient temperature: 8.0 C -> 7.9 C."
+    },
+    {
+     "q": "Any fault codes?",
+     "path": "template",
+     "answer": "0 diagnostic trouble code event(s) in 2018-10-12 to 2018-11-09."
+    }
+   ]
+  },
+  "560": {
+   "now": "2018-11-08T13:52:24",
+   "answers": [
+    {
+     "q": "What was the average speed over the last 14 days?",
+     "path": "template",
+     "answer": "Average vehicle speed in 2018-10-25 to 2018-11-08: 36.6 km/h."
+    },
+    {
+     "q": "What was the highest outside temperature in the last 30 days?",
+     "path": "template",
+     "answer": "Highest outside temperature in 2018-10-09 to 2018-11-08: 29.0 C at 2018-10-11 22:05:06."
+    },
+    {
+     "q": "What was the lowest battery charge level last week?",
+     "path": "template",
+     "answer": "Lowest battery charge level in 2018-11-01 to 2018-11-08: 0.0 % at 2018-11-01 21:52:46."
+    },
+    {
+     "q": "average outside temperature over the last two weeks",
+     "path": "template",
+     "answer": "Average outside temperature in 2018-10-25 to 2018-11-08: 7.5 C."
+    },
+    {
+     "q": "What is my battery temperature?",
+     "path": "template",
+     "answer": "I have no battery temperature readings for 2018-10-11 to 2018-11-08."
+    },
+    {
+     "q": "How many ADAS disengagements happened yesterday?",
+     "path": "template",
+     "answer": "0 ADAS disengagement event(s) between 2018-11-07 to 2018-11-08."
+    },
+    {
+     "q": "Why has my driving range reduced over the last two weeks?",
+     "path": "template",
+     "answer": "Energy use per km changed -23% (53 -> 41 Wh/km) between the previous and current window ending 2018-11-08. Average ambient temperature fell by 6.0 C (13.5 -> 7.5 C). Cold weather typically costs rough"
+    },
+    {
+     "q": "Any fault codes?",
+     "path": "template",
+     "answer": "0 diagnostic trouble code event(s) in 2018-10-11 to 2018-11-08."
+    }
+   ]
+  }
+ },
+ "seconds": 151.3
+}

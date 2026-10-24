@@ -1,0 +1,32 @@
+# secrets: never upload
+private_do_not_share/
+*.pem
+*.key
+.env
+
+# large models and data (kept on the laptop; rebuild or re-download with the scripts)
+pip3_build/models/
+pip2_build/data/ved/
+*.gguf
+*.safetensors
+*.pt
+*.7z
+*.gz
+*.db
+*.sqlite
+
+# not part of the code repo (kept locally)
+research/
+archive/
+share/
+chat_history/
+case_study/*.zip
+
+# python and editor junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
+*.log
+pip3_build/tools/llama.cpp/

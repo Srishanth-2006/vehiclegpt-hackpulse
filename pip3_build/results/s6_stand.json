@@ -1,0 +1,1981 @@
+[
+ {
+  "id": "P1-01",
+  "cat": "role_A",
+  "text": "wats my battery at rn",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "unclear",
+    "ask+cue"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "signal_lookup",
+   "battery_temp",
+   "soh"
+  ],
+  "slm_ms": 0.0,
+  "ms": 156.38359999866225
+ },
+ {
+  "id": "P1-02",
+  "cat": "role_A",
+  "text": "how was the car yesterday",
+  "gold": [
+   "trip_summary",
+   "overview"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 128.47789999796078
+ },
+ {
+  "id": "P1-03",
+  "cat": "role_A",
+  "text": "whats the highest temp the battery reached this week",
+  "gold": [
+   "battery_temp",
+   "signal_lookup"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 125.59999999939464
+ },
+ {
+  "id": "P1-04",
+  "cat": "role_A",
+  "text": "compare my energy usage this week with last week",
+  "gold": [
+   "range_drop",
+   "trip_summary"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "compare_city_hwy",
+   "drop_date",
+   "trip_summary",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 3132.735000021057,
+  "ms": 3252.435100002913
+ },
+ {
+  "id": "P1-05",
+  "cat": "role_A",
+  "text": "that warning came yesterday and went away, what was it",
+  "gold": [
+   "before_warning",
+   "dtc_list",
+   "overview"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "before_warning",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 134.7562000155449
+ },
+ {
+  "id": "P1-06",
+  "cat": "role_A",
+  "text": "check battery temp and tyre pressure both",
+  "gold": [
+   "battery_temp",
+   "tire",
+   "signal_lookup",
+   "overview"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "sensors"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P1-07",
+  "cat": "role_A",
+  "text": "how was my battery today",
+  "gold": [
+   "signal_lookup",
+   "battery_temp",
+   "soh",
+   "range_drop",
+   "overview",
+   "trip_summary"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask+cue"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "signal_lookup",
+   "battery_temp",
+   "soh"
+  ],
+  "slm_ms": 2972.658099984983,
+  "ms": 3078.9726999937557
+ },
+ {
+  "id": "P1-10",
+  "cat": "role_A",
+  "text": "play some music",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P1-11",
+  "cat": "role_A",
+  "text": "any weird messages in the logs lately",
+  "gold": [
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 115.95129998750053
+ },
+ {
+  "id": "P2-01",
+  "cat": "role_B",
+  "text": "pull up the latest fault codes",
+  "gold": [
+   "dtc_list"
+  ],
+  "pip2": "dtc_list",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "dtc_list",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3105.6561000004876,
+  "ms": 3192.5290999934077
+ },
+ {
+  "id": "P2-02",
+  "cat": "role_B",
+  "text": "show cooling activity from the last 3 days",
+  "gold": [
+   "signal_lookup",
+   "battery_temp",
+   "no_data",
+   "overview"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "before_warning",
+   "battery_temp",
+   "drop_date",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 3455.735299998196,
+  "ms": 3615.5374000081792
+ },
+ {
+  "id": "P2-03",
+  "cat": "role_B",
+  "text": "max battery temp recorded this month?",
+  "gold": [
+   "battery_temp",
+   "signal_lookup"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 106.25260000233538
+ },
+ {
+  "id": "P2-04",
+  "cat": "role_B",
+  "text": "compare 12v battery readings from monday and friday",
+  "gold": [
+   "low_voltage",
+   "signal_lookup"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "low_voltage",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3121.451299986802,
+  "ms": 3235.918899998069
+ },
+ {
+  "id": "P2-05",
+  "cat": "role_B",
+  "text": "any P0A80 code in the logs",
+  "gold": [
+   "dtc_list",
+   "dtc_meaning"
+  ],
+  "pip2": "dtc_list",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "dtc_list",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 141.27689998713322
+ },
+ {
+  "id": "P2-06",
+  "cat": "role_B",
+  "text": "give me battery temp, cooling activity and energy consumption for that event",
+  "gold": [
+   "before_warning",
+   "battery_temp",
+   "signal_lookup",
+   "overview",
+   "range_drop"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3271.5556000184733,
+  "ms": 3383.6037000000942
+ },
+ {
+  "id": "P2-07",
+  "cat": "role_B",
+  "text": "when did the system last report a fault",
+  "gold": [
+   "dtc_list",
+   "before_warning",
+   "overview",
+   "adas_events"
+  ],
+  "pip2": "dtc_list",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "dtc_list",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 130.79259998630732
+ },
+ {
+  "id": "P2-10",
+  "cat": "role_B",
+  "text": "when was the last brake service",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "no-data-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 198.03489997866563
+ },
+ {
+  "id": "P2-11",
+  "cat": "role_B",
+  "text": "show messages around the last software update",
+  "gold": [
+   "overview",
+   "dtc_list",
+   "before_warning",
+   "no_data"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3107.8712999878917,
+  "ms": 3357.5190999836195
+ },
+ {
+  "id": "P3-01",
+  "cat": "role_C",
+  "text": "how many km did this car do yesterday",
+  "gold": [
+   "trip_summary",
+   "signal_lookup"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 125.90690000797622
+ },
+ {
+  "id": "P3-02",
+  "cat": "role_C",
+  "text": "give me distance travelled since monday",
+  "gold": [
+   "trip_summary",
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 84.46770001319237
+ },
+ {
+  "id": "P3-03",
+  "cat": "role_C",
+  "text": "average energy consumption this week?",
+  "gold": [
+   "trip_summary",
+   "range_drop",
+   "signal_lookup"
+  ],
+  "pip2": "drop_date",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "drop_date",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 127.59319998440333
+ },
+ {
+  "id": "P3-04",
+  "cat": "role_C",
+  "text": "compare battery usage this week vs last week",
+  "gold": [
+   "range_drop",
+   "trip_summary"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "compare_city_hwy",
+   "soh",
+   "battery_temp",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 3299.216100014746,
+  "ms": 3430.742399999872
+ },
+ {
+  "id": "P3-05",
+  "cat": "role_C",
+  "text": "did any warning lights come up this week",
+  "gold": [
+   "dtc_list",
+   "overview",
+   "before_warning"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 167.23869999987073
+ },
+ {
+  "id": "P3-06",
+  "cat": "role_C",
+  "text": "check battery health and tyre pressure before assigning it",
+  "gold": [
+   "soh",
+   "tire",
+   "overview"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "sensors"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P3-07",
+  "cat": "role_C",
+  "text": "how much battery charge is left now",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "signal_lookup",
+    "views+cue"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 167.54840000066906
+ },
+ {
+  "id": "P3-10",
+  "cat": "role_C",
+  "text": "how much did we spend charging this car",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 107.73240000708029
+ },
+ {
+  "id": "P3-11",
+  "cat": "role_C",
+  "text": "show any unusual system messages from this month",
+  "gold": [
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3189.5065999997314,
+  "ms": 3445.5261999974027
+ },
+ {
+  "id": "P4-01",
+  "cat": "role_D",
+  "text": "return current speed and battery SOC",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "signal_lookup",
+    "views+cue"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 157.7034999791067
+ },
+ {
+  "id": "P4-02",
+  "cat": "role_D",
+  "text": "show all driver assist events since friday",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 101.54500001226552
+ },
+ {
+  "id": "P4-03",
+  "cat": "role_D",
+  "text": "lowest battery charge level recorded this week?",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 104.24819999025203
+ },
+ {
+  "id": "P4-04",
+  "cat": "role_D",
+  "text": "compare outside temp with battery temp for the same trips",
+  "gold": [
+   "battery_temp",
+   "signal_lookup",
+   "range_drop"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "battery_temp",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3100.80710001057,
+  "ms": 3204.465999995591
+ },
+ {
+  "id": "P4-05",
+  "cat": "role_D",
+  "text": "was a fault code generated when cruise assist switched off",
+  "gold": [
+   "adas_events",
+   "dtc_list"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 110.74840000947006
+ },
+ {
+  "id": "P4-06",
+  "cat": "role_D",
+  "text": "correlate battery temp, cooling and energy use around that time",
+  "gold": [
+   "before_warning",
+   "battery_temp",
+   "range_drop",
+   "overview",
+   "signal_lookup"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3188.3407999994233,
+  "ms": 3308.9477000175975
+ },
+ {
+  "id": "P4-07",
+  "cat": "role_D",
+  "text": "what was the battery health reading today",
+  "gold": [
+   "soh"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "soh",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 109.26669999025762
+ },
+ {
+  "id": "P4-10",
+  "cat": "role_D",
+  "text": "take me to the nearest test track",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P4-11",
+  "cat": "role_D",
+  "text": "give me the raw logs around the last system restart",
+  "gold": [
+   "overview",
+   "no_data",
+   "out_of_scope",
+   "dtc_list"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "trip_summary",
+   "dtc_list",
+   "overview",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 3042.7779000019655,
+  "ms": 3192.963100009365
+ },
+ {
+  "id": "P5-01",
+  "cat": "role_A",
+  "text": "how much charge left bro",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "range_drop",
+   "signal_lookup",
+   "soh",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 2891.0640999965835,
+  "ms": 2996.061699988786
+ },
+ {
+  "id": "P5-02",
+  "cat": "role_A",
+  "text": "what happened on my drive last night",
+  "gold": [
+   "trip_summary",
+   "overview"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 70.81010000547394
+ },
+ {
+  "id": "P5-03",
+  "cat": "role_A",
+  "text": "whats the lowest tyre pressure u saw this week",
+  "gold": [
+   "tire",
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 36.178500013193116
+ },
+ {
+  "id": "P5-04",
+  "cat": "role_A",
+  "text": "is this week worse than the last one for battery usage",
+  "gold": [
+   "range_drop",
+   "trip_summary"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "range_drop",
+    "views+cue"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 73.75819998560473
+ },
+ {
+  "id": "P5-05",
+  "cat": "role_A",
+  "text": "why did cruise control turn off by itself again",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 53.64189998363145
+ },
+ {
+  "id": "P5-06",
+  "cat": "role_A",
+  "text": "check tyre pressure battery temp and charge pls",
+  "gold": [
+   "tire",
+   "battery_temp",
+   "signal_lookup",
+   "overview"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "sensors"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P5-07",
+  "cat": "role_A",
+  "text": "how hot was the battery today",
+  "gold": [
+   "battery_temp",
+   "signal_lookup"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 48.432799987494946
+ },
+ {
+  "id": "P5-10",
+  "cat": "role_A",
+  "text": "find me a cheap charging station",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P5-11",
+  "cat": "role_A",
+  "text": "any error messages after the last update",
+  "gold": [
+   "overview",
+   "dtc_list",
+   "before_warning",
+   "no_data"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 109.48980000102893
+ },
+ {
+  "id": "P6-01",
+  "cat": "role_B",
+  "text": "show me the last 20 system messages",
+  "gold": [
+   "overview",
+   "dtc_list",
+   "no_data"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "trip_summary",
+   "overview",
+   "dtc_list",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 2828.8376000127755,
+  "ms": 2987.215200002538
+ },
+ {
+  "id": "P6-02",
+  "cat": "role_B",
+  "text": "pull data from the last 48 hours",
+  "gold": [
+   "overview",
+   "trip_summary",
+   "no_data"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 93.76419999171048
+ },
+ {
+  "id": "P6-03",
+  "cat": "role_B",
+  "text": "average battery temperature under load?",
+  "gold": [
+   "battery_temp",
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 27.472599991597235
+ },
+ {
+  "id": "P6-04",
+  "cat": "role_B",
+  "text": "compare cooling activity on hot days and cold days",
+  "gold": [
+   "battery_temp",
+   "signal_lookup",
+   "no_data",
+   "overview"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "compare_city_hwy",
+   "battery_temp",
+   "range_drop",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 2917.925900022965,
+  "ms": 2987.7654000010807
+ },
+ {
+  "id": "P6-05",
+  "cat": "role_B",
+  "text": "any fault codes linked to battery cooling",
+  "gold": [
+   "dtc_list",
+   "before_warning",
+   "battery_temp"
+  ],
+  "pip2": "dtc_list",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2915.448000014294,
+  "ms": 2965.6704000080936
+ },
+ {
+  "id": "P6-06",
+  "cat": "role_B",
+  "text": "show 12v battery voltage with the system warnings",
+  "gold": [
+   "low_voltage",
+   "signal_lookup",
+   "overview"
+  ],
+  "pip2": "low_voltage",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "low_voltage",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 53.32289999932982
+ },
+ {
+  "id": "P6-07",
+  "cat": "role_B",
+  "text": "what happened right before the fault appeared",
+  "gold": [
+   "before_warning",
+   "dtc_list",
+   "overview"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "before_warning",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 46.32110000238754
+ },
+ {
+  "id": "P6-10",
+  "cat": "role_B",
+  "text": "tell me how much the repair will cost",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 44.06240000389516
+ },
+ {
+  "id": "P6-11",
+  "cat": "role_B",
+  "text": "list all messages around the cooling event",
+  "gold": [
+   "before_warning",
+   "overview",
+   "dtc_list"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 2850.0631999922916,
+  "ms": 2948.4895000059623
+ },
+ {
+  "id": "P7-01",
+  "cat": "role_C",
+  "text": "is this car ready for its next shift based on the data",
+  "gold": [
+   "overview"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2870.364000002155,
+  "ms": 2946.9098999979906
+ },
+ {
+  "id": "P7-02",
+  "cat": "role_C",
+  "text": "how far did it travel from friday till sunday",
+  "gold": [
+   "trip_summary",
+   "signal_lookup"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 48.76269999658689
+ },
+ {
+  "id": "P7-03",
+  "cat": "role_C",
+  "text": "how many times did lane assist switch off this month",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 49.23079998116009
+ },
+ {
+  "id": "P7-04",
+  "cat": "role_C",
+  "text": "compare daily distance for this week and last week",
+  "gold": [
+   "trip_summary"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 34.06760000507347
+ },
+ {
+  "id": "P7-05",
+  "cat": "role_C",
+  "text": "any system faults after the software update",
+  "gold": [
+   "dtc_list",
+   "overview",
+   "before_warning"
+  ],
+  "pip2": "dtc_list",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "dtc_list",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 55.32029998721555
+ },
+ {
+  "id": "P7-06",
+  "cat": "role_C",
+  "text": "check charge level, tyre pressure and battery health together",
+  "gold": [
+   "signal_lookup",
+   "tire",
+   "soh",
+   "overview"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "sensors"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P7-07",
+  "cat": "role_C",
+  "text": "what was the battery level at the end of yesterday's shift",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "signal_lookup",
+    "mentor+cue"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2822.881400003098,
+  "ms": 2885.6242999900132
+ },
+ {
+  "id": "P7-10",
+  "cat": "role_C",
+  "text": "can you tell me which driver was using it",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 61.296400002902374
+ },
+ {
+  "id": "P7-11",
+  "cat": "role_C",
+  "text": "give me a report of all abnormal readings",
+  "gold": [
+   "overview",
+   "dtc_list"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 77.24000001326203
+ },
+ {
+  "id": "P8-01",
+  "cat": "role_D",
+  "text": "what was the lowest SOC during the last 10 drives",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 43.807200010633096
+ },
+ {
+  "id": "P8-02",
+  "cat": "role_D",
+  "text": "list events from yesterday between 9 and 11",
+  "gold": [
+   "overview",
+   "adas_events",
+   "dtc_list",
+   "no_data"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "domain-gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 39.931700011948124
+ },
+ {
+  "id": "P8-03",
+  "cat": "role_D",
+  "text": "maximum outside temperature recorded this month",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 42.08929999731481
+ },
+ {
+  "id": "P8-04",
+  "cat": "role_D",
+  "text": "compare energy use at low outside temps vs high outside temps",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "compare_city_hwy",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 45.1061999774538
+ },
+ {
+  "id": "P8-05",
+  "cat": "role_D",
+  "text": "was lane assist disabled by the driver or did the system switch it off",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 50.4961000115145
+ },
+ {
+  "id": "P8-06",
+  "cat": "role_D",
+  "text": "line up speed battery temp and range for the last trip",
+  "gold": [
+   "signal_lookup",
+   "battery_temp",
+   "trip_summary",
+   "overview"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2863.8015000033192,
+  "ms": 2908.157099998789
+ },
+ {
+  "id": "P8-07",
+  "cat": "role_D",
+  "text": "did battery health change over the past 2 weeks",
+  "gold": [
+   "soh"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "soh",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 46.62259999895468
+ },
+ {
+  "id": "P8-10",
+  "cat": "role_D",
+  "text": "show the car's service history",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "no-data-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 67.81529998988844
+ },
+ {
+  "id": "P8-11",
+  "cat": "role_D",
+  "text": "export the logs around the warning event",
+  "gold": [
+   "before_warning",
+   "overview",
+   "no_data",
+   "out_of_scope"
+  ],
+  "pip2": "dtc_list",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "dtc_list",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 55.13630001223646
+ },
+ {
+  "id": "P9-01",
+  "cat": "role_A",
+  "text": "eh why is my range suddenly so low",
+  "gold": [
+   "range_drop"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "range_drop",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2808.4433999902103,
+  "ms": 2847.2110999864526
+ },
+ {
+  "id": "P9-02",
+  "cat": "role_A",
+  "text": "what was going on with the car on sunday",
+  "gold": [
+   "trip_summary",
+   "overview"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 83.88869999907911
+ },
+ {
+  "id": "P9-03",
+  "cat": "role_A",
+  "text": "highest speed i hit this week?",
+  "gold": [
+   "signal_lookup"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "value-rule"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 44.49080000631511
+ },
+ {
+  "id": "P9-04",
+  "cat": "role_A",
+  "text": "does highway driving use more battery than city driving for me",
+  "gold": [
+   "compare_city_hwy"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "compare_city_hwy",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 49.95089999283664
+ },
+ {
+  "id": "P9-05",
+  "cat": "role_A",
+  "text": "that lane warning popped up twice, can u check",
+  "gold": [
+   "adas_events"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 64.53309999778867
+ },
+ {
+  "id": "P9-06",
+  "cat": "role_A",
+  "text": "tell me charge level and battery health and temp",
+  "gold": [
+   "signal_lookup",
+   "soh",
+   "battery_temp",
+   "overview"
+  ],
+  "pip2": "soh",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "signal_lookup",
+    "sensors"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P9-07",
+  "cat": "role_A",
+  "text": "how was the battery this morning",
+  "gold": [
+   "signal_lookup",
+   "battery_temp",
+   "soh",
+   "range_drop",
+   "overview",
+   "trip_summary"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask+cue"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "signal_lookup",
+   "battery_temp",
+   "soh"
+  ],
+  "slm_ms": 2799.8958000098355,
+  "ms": 2865.9169000166003
+ },
+ {
+  "id": "P9-10",
+  "cat": "role_A",
+  "text": "call a mechanic for me",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "P9-11",
+  "cat": "role_A",
+  "text": "did the car show anything strange while i was driving home",
+  "gold": [
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "trip_summary",
+   "dtc_list",
+   "no_data",
+   "out_of_scope"
+  ],
+  "slm_ms": 2886.844499997096,
+  "ms": 3061.8317000044044
+ },
+ {
+  "id": "P10-01",
+  "cat": "role_B",
+  "text": "retrieve all active and historical faults",
+  "gold": [
+   "dtc_list"
+  ],
+  "pip2": "dtc_list",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "dtc_list",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 118.03370001143776
+ },
+ {
+  "id": "P10-02",
+  "cat": "role_B",
+  "text": "show system activity since the last restart",
+  "gold": [
+   "overview",
+   "no_data"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2979.3120000103954,
+  "ms": 3064.9886000028346
+ },
+ {
+  "id": "P10-03",
+  "cat": "role_B",
+  "text": "whats the highest cooling power recorded yesterday",
+  "gold": [
+   "signal_lookup",
+   "no_data",
+   "battery_temp"
+  ],
+  "pip2": "battery_temp",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "battery_temp",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 103.69580000406131
+ },
+ {
+  "id": "P10-04",
+  "cat": "role_B",
+  "text": "compare battery health at the start and end of this month",
+  "gold": [
+   "soh"
+  ],
+  "pip2": "compare_city_hwy",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "soh",
+    "mentor+cue"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3030.735400010599,
+  "ms": 3091.8412000173703
+ },
+ {
+  "id": "P10-05",
+  "cat": "role_B",
+  "text": "any errors when cruise assist disengaged last time",
+  "gold": [
+   "adas_events",
+   "dtc_list"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 72.15150000411086
+ },
+ {
+  "id": "P10-06",
+  "cat": "role_B",
+  "text": "give me the temperature pressure and cooling records for that trip",
+  "gold": [
+   "battery_temp",
+   "tire",
+   "signal_lookup",
+   "overview"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 90.79930000007153
+ },
+ {
+  "id": "P10-07",
+  "cat": "role_B",
+  "text": "when was the last recorded software update",
+  "gold": [
+   "overview",
+   "no_data",
+   "dtc_list"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 2868.6731999914628,
+  "ms": 2994.8035000124946
+ },
+ {
+  "id": "P10-10",
+  "cat": "role_B",
+  "text": "what is the current brake pad thickness",
+  "gold": [
+   "no_data"
+  ],
+  "pip2": "no_data",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "no_data",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 70.84460000623949
+ },
+ {
+  "id": "P10-11",
+  "cat": "role_B",
+  "text": "give me the sequence of events before and after the fault code",
+  "gold": [
+   "before_warning"
+  ],
+  "pip2": "before_warning",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "before_warning",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 69.79629999841563
+ }
+]

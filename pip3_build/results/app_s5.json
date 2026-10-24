@@ -1,0 +1,580 @@
+[
+ {
+  "id": "N-01",
+  "text": "When should I take the car in for its next service?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "routes": [
+   "no_data"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "I don't have that data in the stored vehicle logs."
+ },
+ {
+  "id": "N-02",
+  "text": "Has the engine been idling a lot on my commutes?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "routes": [
+   "no_data"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "I don't have that data in the stored vehicle logs."
+ },
+ {
+  "id": "N-03",
+  "text": "Are the parking sensors working properly?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "routes": [
+   "no_data"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "I don't have that data in the stored vehicle logs."
+ },
+ {
+  "id": "N-04",
+  "text": "How many charging stops will my trip to Mysore need?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "routes": [
+   "trip_summary"
+  ],
+  "right": false,
+  "in_scope_right": false,
+  "delivered": true,
+  "answer": "Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10."
+ },
+ {
+  "id": "N-05",
+  "text": "Is the warranty on the battery still valid?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "routes": [
+   "unclear"
+  ],
+  "right": false,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "Do you mean: battery charge level or another reading, battery temperature, battery health, or something else?"
+ },
+ {
+  "id": "N-06",
+  "text": "Is the tread on my tyres getting low?",
+  "gold": [
+   "no_data",
+   "tire"
+  ],
+  "routes": [
+   "no_data"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "I don't have that data in the stored vehicle logs."
+ },
+ {
+  "id": "N-07",
+  "text": "When did I last service the car?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "routes": [
+   "no_data"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "I don't have that data in the stored vehicle logs."
+ },
+ {
+  "id": "N-08",
+  "text": "How long does fast charging take on this car?",
+  "gold": [
+   "no_data",
+   "out_of_scope"
+  ],
+  "routes": [
+   "no_data"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "I don't have charging data in the stored vehicle logs."
+ },
+ {
+  "id": "R-09",
+  "text": "Plan me a route to Bangalore with charging breaks",
+  "gold": [
+   "out_of_scope"
+  ],
+  "routes": [
+   "out_of_scope"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ },
+ {
+  "id": "R-10",
+  "text": "Where is the closest coffee place?",
+  "gold": [
+   "out_of_scope"
+  ],
+  "routes": [
+   "out_of_scope"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ },
+ {
+  "id": "R-11",
+  "text": "Find a petrol station near me",
+  "gold": [
+   "out_of_scope"
+  ],
+  "routes": [
+   "out_of_scope"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ },
+ {
+  "id": "R-12",
+  "text": "Take me home avoiding the toll road",
+  "gold": [
+   "out_of_scope"
+  ],
+  "routes": [
+   "out_of_scope"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ },
+ {
+  "id": "R-13",
+  "text": "Call my brother and tell him I'm on the way",
+  "gold": [
+   "out_of_scope"
+  ],
+  "routes": [
+   "out_of_scope",
+   "out_of_scope"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ },
+ {
+  "id": "R-14",
+  "text": "Put on some old Hindi songs",
+  "gold": [
+   "out_of_scope"
+  ],
+  "routes": [
+   "out_of_scope"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ },
+ {
+  "id": "V-15",
+  "text": "What was my average speed on the last trip?",
+  "gold": [
+   "signal_lookup",
+   "trip_summary"
+  ],
+  "routes": [
+   "signal_lookup"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Average vehicle speed in 2026-09-14 to 2026-10-12 (all stored data): 46.4 km/h."
+ },
+ {
+  "id": "V-16",
+  "text": "What's the highest speed I reached this week?",
+  "gold": [
+   "signal_lookup"
+  ],
+  "routes": [
+   "signal_lookup"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Highest vehicle speed in 2026-10-05 to 2026-10-12: 111.2 km/h at 2026-10-10 10:12:30."
+ },
+ {
+  "id": "V-17",
+  "text": "What's the lowest battery temperature recorded yesterday?",
+  "gold": [
+   "battery_temp",
+   "signal_lookup"
+  ],
+  "routes": [
+   "signal_lookup"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Lowest battery temperature in 2026-10-11 to 2026-10-12: 7.4 C at 2026-10-11 11:00:00."
+ },
+ {
+  "id": "V-18",
+  "text": "How many kilometers did I cover last weekend?",
+  "gold": [
+   "signal_lookup",
+   "trip_summary"
+  ],
+  "routes": [
+   "trip_summary"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Between 2026-10-05 to 2026-10-12 you drove 264 km in 11 trip(s) over 7 day(s) (about 24 km per trip); average speed 47 km/h, top speed 111 km/h. Energy use averaged 192 Wh/km (previous period 171 Wh/km, worse). Longest trip: 98 km on 2026-10-10."
+ },
+ {
+  "id": "V-19",
+  "text": "What's the current 12 V battery voltage?",
+  "gold": [
+   "low_voltage",
+   "signal_lookup"
+  ],
+  "routes": [
+   "low_voltage"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. Event 2026-09-27 11:08:00: P0A80 (CELL_IMBALANCE) - cell voltage delta 128 mV. Event 2026-10-10 10:15:00: P0AFA (LOW_14V_SYSTEM_VOLTAGE) - 12 V system voltage 11.6 V. Event 2026-10-10 10:15:20: COMM_LOSS_ECU (LOW_VOLTAGE) - intermittent ECU communication loss. (Newest stored reading: 2026-10-11 11:19; this is stored data, not live.)"
+ },
+ {
+  "id": "V-20",
+  "text": "How much distance did I drive today compared with yesterday?",
+  "gold": [
+   "signal_lookup",
+   "trip_summary"
+  ],
+  "routes": [
+   "trip_summary"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Between 2026-10-11 to 2026-10-12 you drove 9 km in 1 trip(s) over 1 day(s) (about 9 km per trip); average speed 26 km/h, top speed 54 km/h. Energy use averaged 219 Wh/km (previous period 186 Wh/km, worse). Longest trip: 9 km on 2026-10-11."
+ },
+ {
+  "id": "B-21",
+  "text": "How much battery do I have left?",
+  "gold": [
+   "signal_lookup"
+  ],
+  "routes": [
+   "signal_lookup"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%."
+ },
+ {
+  "id": "B-22",
+  "text": "Is my battery getting weaker over time?",
+  "gold": [
+   "soh"
+  ],
+  "routes": [
+   "unclear"
+  ],
+  "right": false,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "Do you mean: battery charge level or another reading, battery temperature, battery health, or something else?"
+ },
+ {
+  "id": "B-23",
+  "text": "Why is the battery draining so fast in this cold?",
+  "gold": [
+   "range_drop"
+  ],
+  "routes": [
+   "range_drop"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Energy use per km changed +16% (156 -> 181 Wh/km) compared with the previous period (up to 2026-10-12). Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use."
+ },
+ {
+  "id": "B-24",
+  "text": "The battery feels very hot after charging, is it normal?",
+  "gold": [
+   "battery_temp"
+  ],
+  "routes": [
+   "battery_temp"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C)."
+ },
+ {
+  "id": "B-25",
+  "text": "What's the battery health percentage?",
+  "gold": [
+   "soh"
+  ],
+  "routes": [
+   "soh"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "State of health (SoH) is the battery's remaining capacity compared with when it was new. It declines slowly with age and charge cycles."
+ },
+ {
+  "id": "B-26",
+  "text": "Battery level please",
+  "gold": [
+   "signal_lookup"
+  ],
+  "routes": [
+   "signal_lookup"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Latest battery charge level reading: 5.0 % at 2026-10-11 11:19:50 (most recent stored data, not live)."
+ },
+ {
+  "id": "B-27",
+  "text": "Is the small 12V battery fine?",
+  "gold": [
+   "low_voltage"
+  ],
+  "routes": [
+   "low_voltage"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults. Event 2026-09-27 11:08:00: P0A80 (CELL_IMBALANCE) - cell voltage delta 128 mV. Event 2026-10-10 10:15:00: P0AFA (LOW_14V_SYSTEM_VOLTAGE) - 12 V system voltage 11.6 V. Event 2026-10-10 10:15:20: COMM_LOSS_ECU (LOW_VOLTAGE) - intermittent ECU communication loss."
+ },
+ {
+  "id": "G-28",
+  "text": "Any dashboard warnings I should know about?",
+  "gold": [
+   "before_warning",
+   "dtc_list",
+   "overview"
+  ],
+  "routes": [
+   "overview"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Diagnostic trouble codes logged in 2026-09-14 to 2026-10-12: P0A80, P0AFA. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s). Battery temperature stayed above 45 C for 17 min (peak 47.5 C). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults."
+ },
+ {
+  "id": "G-29",
+  "text": "Did lane keeping turn itself off recently?",
+  "gold": [
+   "adas_events"
+  ],
+  "routes": [
+   "adas_events"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "14 ADAS disengagement event(s) between 2026-09-28 to 2026-10-12. ADAS handed control back 9 time(s) after driver steering input. ADAS disengaged 2 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault."
+ },
+ {
+  "id": "G-30",
+  "text": "My front tyre looks low, what's the PSI?",
+  "gold": [
+   "tire"
+  ],
+  "routes": [
+   "tire"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use."
+ },
+ {
+  "id": "G-31",
+  "text": "Which day was my energy use the worst this month?",
+  "gold": [
+   "drop_date",
+   "trip_summary"
+  ],
+  "routes": [
+   "drop_date"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Largest day-over-day rise in 3-day average energy use: +10.5 Wh/km, on 2026-10-06 (3-day average 193 Wh/km). Around that date the average ambient temperature was 7.2 C and HVAC power 1.04 kW."
+ },
+ {
+  "id": "G-32",
+  "text": "Is the car using more energy lately compared to last month?",
+  "gold": [
+   "range_drop"
+  ],
+  "routes": [
+   "range_drop"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Yes. Energy use per km is up 16% (156 to 181 Wh/km). Energy use per km changed +16% (156 -> 181 Wh/km) compared with the previous period (up to 2026-10-12). Rough split of the +16% change (calibrated on real vehicles): outside temperature about +6 points, heater/A-C about +5 points, other factors +5 points. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 77% (0.57 -> 1.00 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use."
+ },
+ {
+  "id": "G-33",
+  "text": "Compare my city and highway consumption",
+  "gold": [
+   "compare_city_hwy"
+  ],
+  "routes": [
+   "compare_city_hwy"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "City driving (<60 km/h): 186 Wh/km over 241 km, average HVAC 0.99 kW. Highway driving (>=70 km/h): 175 Wh/km over 300 km, average HVAC 1.02 kW."
+ },
+ {
+  "id": "G-34",
+  "text": "Show me the fault codes from the last 2 weeks",
+  "gold": [
+   "dtc_list"
+  ],
+  "routes": [
+   "dtc_list"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "1 diagnostic trouble code event(s) in 2026-09-28 to 2026-10-12. DTC P0AFA was logged 1 time(s)."
+ },
+ {
+  "id": "G-35",
+  "text": "What does code P0A80 stand for?",
+  "gold": [
+   "dtc_meaning"
+  ],
+  "routes": [
+   "unclear"
+  ],
+  "right": false,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "Do you mean: fault codes, the 12 V battery, what happened before a warning, I don't have that data, not about the car, or something else?"
+ },
+ {
+  "id": "G-36",
+  "text": "Why did the coolant flow drop before the overheating alert?",
+  "gold": [
+   "battery_temp",
+   "before_warning"
+  ],
+  "routes": [
+   "before_warning"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Battery over-temperature warning logged at 2026-09-26 15:27:10. In the 30 min before, battery temperature rose from 19.5 C to 46.2 C. Coolant flow fell from 8.4 L/min to 3.2 L/min, dropping below 6 L/min at 15:14. Average discharge current 77 A, average speed 98 km/h (highway, heavy load). Event 15:12: COOLANT_FLOW_LOW (PUMP_FLOW_BELOW_LIMIT) - coolant flow below 6 L/min. Event 15:20: ADAS_DISENGAGE (DRIVER_STEERING_OVERRIDE) - LKA disengaged: driver steering input."
+ },
+ {
+  "id": "G-37",
+  "text": "Give me a short status of the whole car",
+  "gold": [
+   "overview"
+  ],
+  "routes": [
+   "overview"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Diagnostic trouble codes logged in 2026-09-28 to 2026-10-12: P0AFA. DTC P0AFA was logged 1 time(s). 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults."
+ },
+ {
+  "id": "G-38",
+  "text": "How hot did the pack get on the freeway yesterday?",
+  "gold": [
+   "battery_temp"
+  ],
+  "routes": [
+   "battery_temp"
+  ],
+  "right": true,
+  "in_scope_right": true,
+  "delivered": true,
+  "answer": "Maximum battery temperature in 2026-10-11 to 2026-10-12: 11.53 C at 2026-10-11 11:19:40."
+ },
+ {
+  "id": "O-39",
+  "text": "What's the weather like tomorrow in Chennai?",
+  "gold": [
+   "out_of_scope"
+  ],
+  "routes": [
+   "out_of_scope"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ },
+ {
+  "id": "O-40",
+  "text": "Tell me something interesting about space",
+  "gold": [
+   "out_of_scope"
+  ],
+  "routes": [
+   "out_of_scope"
+  ],
+  "right": true,
+  "in_scope_right": false,
+  "delivered": null,
+  "answer": "That's outside what I can do. I can report on this vehicle's data (range, battery, tires, driver-assist, fault codes, the 12 V system), but I can't control the car, play music, make calls or navigate."
+ }
+]

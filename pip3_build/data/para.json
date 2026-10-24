@@ -1,0 +1,2882 @@
+[
+{
+"src": "why does my car go less far on a full charge than it used to",
+"text": "Why do I seem to go less far on a full charge now compared to before?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "the range has dropped a lot lately, what changed",
+"text": "The range has shrunk a lil, what happened?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "I'm getting way fewer kilometers per charge these days",
+"text": "I’m goin' downhill quick on the gas gauge, bro.",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "is the cold weather killing my range",
+"text": "Is the freezing frosty weather taking all my juice?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "does using the heater drain the battery faster",
+"text": "Hey car friend, the heater is sapping the battery faster. I think I’m gonna need to use the 100-dollar fix instead.",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "does using the heater drain the battery faster",
+"text": "Yeah, using the heater can actually drain the battery a bit faster, but don't worry too much about it. Just make sure to turn it off when you're not using it to keep the battery as healthy as possible.",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "my EV seems to burn through energy quicker than last month",
+"text": "my EV burns way past energy than it used to",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "efficiency got worse recently, can you tell me why",
+"text": "Efficiency's been getting worse, can u tell me why?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "efficiency got worse recently, can you tell me why",
+"text": "I've been noticing that our efficiency has been decreasing recently. Any thoughts or ideas on what might be causing it? I'd appreciate it if you could shed some light on this.",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "why is the mileage so poor lately",
+"text": "Why is the mileage so bad lately? I ain't sure. Maybe it's time for a tune-up.",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "why is the mileage so poor lately",
+"text": "Why, the miles just aren't adding up lately. I've been driving the same routes, the same distance, but the numbers are down and I can't figure out why. Any tips or insights?",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "battery empties much faster than before, any idea why",
+"text": "Battery gets empty way quicker than before, any thoughts?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "battery empties much faster than before, any idea why",
+"text": "Ah, the joys of old age driving. I suppose it's just a natural part of the process. So, any ideas why the battery empties much faster than before? It's a bit of a concern, don't you think?",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "what is making my consumption go up",
+"text": "whatchu, bro? watz up, man? watz causin my consumption to spike, man?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "used to get 300 km, now barely 220. what happened?",
+"text": "You used to be able to drive 300 km, but now it's barely 220. What happened?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "used to get 300 km, now barely 220. what happened?",
+"text": "I guess we've really hit the speed bump a bit more frequently, haven't we? Let me know if you need any help adjusting the settings to keep those numbers in check.",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "is winter the reason my range is shorter",
+"text": "Is winter the blame for my car's runniness?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "why am I using more Wh per km",
+"text": "Why are you using so much Wh per km?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "why am I using more Wh per km",
+"text": "Why, exactly, is it that I'm using so much Wh (watts-hour) of electricity per kilometer these days? It's like my car has become a little more power-hungry. Any tips on how to improve that?",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "the car doesn't go as far anymore, figure out the cause",
+"text": "Figurin' out whatcha thinkin' 'bout, cause the car ain't drivin' as far as it used t' drivin'.",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "the car doesn't go as far anymore, figure out the cause",
+"text": "Honey, I'm feeling a bit out of gas myself today. Just checking in, wondering if you could help figure out why the car isn't zooming off as fast as it used to. Maybe a refuel or a quick service?",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "compare my energy use now with the weeks before and tell me what is behind the increase",
+"text": "Hey car, can you compare my energy usage with the weeks before and tell me what's behind the rise? Man, I'm feeling a bit sluggish this week.",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "compare my energy use now with the weeks before and tell me what is behind the increase",
+"text": "Hey there, I just thought I'd check in and see if I've been any more energy-intensive lately. Any ideas what's causing the slight rise?",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "my battery drains like crazy in this weather",
+"text": "Man, my battery runs out like clockwork in this crap weather. Tired as hell, gotta find a quick fix or get a new one.",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "my battery drains like crazy in this weather",
+"text": "Oh no! That's such a frustrating problem. How can I help you today?",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "range anxiety is real, it drops so fast now. why",
+"text": "Range anxiety is legit, it drops like a hot potato now. Why?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "has the A/C or heater been eating my range",
+"text": "Hey there! The A/C or heater has been leaving a little to me, I guess? 😅",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "has the A/C or heater been eating my range",
+"text": "Oh, dear friend. I can imagine how that must feel. Did you try checking if either the A/C or the heater is properly working? Sometimes, a simple check can make a big difference.",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "how come I'm losing distance per charge",
+"text": "Whyz I havin' to drivezzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "energy consumption looks higher than normal, explain",
+"text": "Energy levels are higher than usual, explain",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "will freezing temperatures reduce how far I can drive",
+"text": "Is freezing temps gonna make me cover shorter distances?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "it's cold out, will I still get my usual range",
+"text": "It's chilly out, will I still have my usual range?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "it's cold out, will I still get my usual range",
+"text": "Great question! I'm actually quite comfortable in the weather conditions, so don't worry about that. Just keep me warm and cozy. How about we chat for a bit more and then get back to the driving part?",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "is something wrong with efficiency, it feels off compared to summer",
+"text": "Is something wrong with the drive, it feels slow compared to the summer?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "why do I get less distance from each charge nowadays",
+"text": "Why do I seem to get less range from each charge now?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "why do I get less distance from each charge nowadays",
+"text": "Oh dear, I'm just noticing that I'm getting less distance for each charge now. It's starting to feel a bit worrying, isn't it? I mean, I guess I'll have to put a stop to it.",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "tell me what has been hurting my driving range recently",
+"text": "Could u tell me what's been trippin' with my driving lately?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "tell me what has been hurting my driving range recently",
+"text": "Hey car, I just noticed a slight dip in my driving performance lately. Any clues as to what's been bugging me?",
+"topic": "range_drop",
+"style": "longer"
+},
+{
+"src": "my car is draining faster than normal, what's causing the difference",
+"text": "Ugh, my car's running low on juice, seems like it's losing steam a bit more than usual. Any idea what might be going on?",
+"topic": "range_drop",
+"style": "casual"
+},
+{
+"src": "is everything okay with the car",
+"text": "Is everything okay with the car? How’s it been treating ya, huh?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "is everything okay with the car",
+"text": "Is everything okay with the car, I hope? I’m just a bit concerned, you know. It’s been going through some changes recently, and I just wanted to make sure everything’s still running smoothly.",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "give me a quick health check of the vehicle",
+"text": "Hey car, let's do a quick health check'll.",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "anything wrong I should know about",
+"text": "anything wrong? I should know abt it, bro?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "anything wrong I should know about",
+"text": "Sorry, I'm just getting used to being in the car. Any tips on what to expect around here?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "how is the car doing overall",
+"text": "What's the car doing, bro? How’s it lookin’ from a mile up?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "how is the car doing overall",
+"text": "Oh, hey there! Just checking in to see if everything is going according to plan in the car world. How's the journey been treating us? Need any adjustments or just a gentle reminder to switch the music on?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "are there any warnings or problems right now",
+"text": "Haven't had nothin' bad goin' on. Everything's good out there.",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "are there any warnings or problems right now",
+"text": "Oh, I've been feeling a bit on edge lately, haven't I? Is everything okay out there in the world of driving? Just checking if there's anything I should be aware of.",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "run a general check before we go",
+"text": "Run a general check befor we go, bro.",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "is the vehicle fine to take on a long drive",
+"text": "Is the car good for a long trip?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "is the vehicle fine to take on a long drive",
+"text": "Is the vehicle fine to take on a long drive? I'm not sure if the sunroof is fully locked, or if it's just not being used. I'm a little worried about it, but I also know you can't be wrong. I just want to be safe.",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "check everything and tell me if something needs attention",
+"text": "Double check everything, and tell me if anything's afoot.",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "status report please",
+"text": "Heya, could you just tell me what’s goin’ on with the car? Like, how’s it holdin’ up under the pressure?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "did anything unusual happen recently",
+"text": "anything wacky or weird happen recently?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "how are you feeling today, any issues",
+"text": "hey, how you feeling? any probs today?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "how are you feeling today, any issues",
+"text": "How are you, I wonder? It’s been a little slow, but nothing too major. Just a bit of traffic here and there, not sure if you’ve noticed. Do you think I might need to take it easy today?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "is the car ready for a road trip this weekend",
+"text": "Is the car ready for a road trip this weekend, bro?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "is the car ready for a road trip this weekend",
+"text": "Is the car ready for our road trip this weekend? Have you checked on it? Because we're all excited to hit the open road together this weekend!",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "give me a summary of the car's condition",
+"text": "How are you treating the car today, huh? Need a little TLC on the inside and out? Just let me know what's good with the whole package.",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "any problems with the car lately",
+"text": "Yea, have y'all been having any probs with the car lately? Y'all don't need me telling you 'cause I can't keep a secret!",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "any problems with the car lately",
+"text": "Hey there! Yeah, I've been checking the car and it's all good. I'm just wondering if you've had any issues with it lately, because I've been getting a bit antsy about it.",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "could you look over the whole vehicle for me",
+"text": "Could you check out the whole truck for me, bro?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "could you look over the whole vehicle for me",
+"text": "Of course, sweetie. Before I leave, I'd love it if you could check the whole vehicle over for me. Make sure everything is running smoothly and that everything is as it should be. Let me know if you need any help.",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "the car feels a bit odd, can you check it",
+"text": "The car feels a bit odd, can you check it?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "what's the overall state of the car",
+"text": "whats da overall state of thaaat car?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "what's the overall state of the car",
+"text": "Hey there! I'm just checking in to make sure everything is just right. How's the car feeling?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "before we leave for a long trip, anything I should fix",
+"text": "before we head off on our big trip, yea, any last-minute fixes ya need ta do?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "before we leave for a long trip, anything I should fix",
+"text": "Before we set off on our long journey, is there anything specific I should check or fix so that everything runs smoothly?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "let me know if anything is off with the vehicle",
+"text": "Just let me know if anything's off w/ the car.",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "let me know if anything is off with the vehicle",
+"text": "Hey there! I just wanted to make sure everything's running smoothly in here. Everything okay?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "are you in good shape for tomorrow's drive",
+"text": "Are you ready for tomorrow's drive? 😛",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "are you in good shape for tomorrow's drive",
+"text": "Oh, you're asking me if I'm up to snuff for tomorrow's drive, are you? I don't know if you realize it, but I'm like, literally, on call for tomorrow's drive. So yeah, you know, just to make sure I'm good as gold for",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "anything I need to worry about on this car",
+"text": "What's all the worryin' bout, baby? Everything from this car to the traffic lightin' is outta your purty hands. Just hop in, hit the gas, and let's go!",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "anything I need to worry about on this car",
+"text": "Any other concerns or stuff I should be mindful of while driving this little machine?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "is it safe to start a long journey, check what you can",
+"text": "Is it safe to begin a long drive, double check what you've packed?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "is it safe to start a long journey, check what you can",
+"text": "Absolutely, I'm just checking your fuel levels and tire pressure before we hit the road. What's the weather like for the journey we're planning?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "what's new with the car this week, any alerts",
+"text": "Hey car helper, any alerts this week? What's new with ya?",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "what's new with the car this week, any alerts",
+"text": "I was just checking in to make sure everything was going smoothly with the car this week. Any alerts or updates I should be aware of?",
+"topic": "overview",
+"style": "longer"
+},
+{
+"src": "scan the car and report anything strange",
+"text": "Scan the car and tell me if there's anything unusual.",
+"topic": "overview",
+"style": "casual"
+},
+{
+"src": "how did my driving go this week",
+"text": "Oh man, how you been steamin' the past few days? How did my driving bein' over this week, huh?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "summarize my trips for the last few days",
+"text": "Summarize my trips for da last fwoor days?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "how far did I drive last week",
+"text": "Hey, what's up? How far did I ramble off the road last week?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "how far did I drive last week",
+"text": "Can you tell me how many miles I traveled last week? It would be nice to know so I can plan my weekend accordingly.",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "give me a recap of my journeys",
+"text": "Give me a quick rundown of all the stops I've made, bro",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "give me a recap of my journeys",
+"text": "Ah, I'm just trying to get a bit of a refresher on all the places I've been driving to lately. Can you give me a quick rundown of all the cities I've been visiting in the past few weeks?",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "how many trips did I take this month",
+"text": "Whatchu mean? How many times did I go on a trip this month?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "how many trips did I take this month",
+"text": "Oh, I'm just checking in to make sure I've covered all my bases. This is our second month of operations, and I wanted to do a quick heads up and ask: how many trips have I been on?",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "what was my average trip length",
+"text": "whassup, car bot? yea, so i'm like, wondering what my average trip length was today.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "what was my average trip length",
+"text": "Oh, hi there! Just wondering, how long did my last few trips take in total? I'd love to see if I'm improving over time, you know, to make my driving a bit more efficient.",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "how efficient was my driving over the past seven days",
+"text": "Howz it going? Didn't you just want to know how eff'ing efficient my driving was over the past seven days?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "tell me about my drives yesterday",
+"text": "Y'all, man, what y'all been doin' without me last week? Y'know, the drives, yeah? Tell me 'bout how it went.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "show me my commute summary",
+"text": "Hey, show me what my trip's been doing.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "was I easy on the energy this week",
+"text": "Was I a bit weak this week, huh?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "total distance I covered recently",
+"text": "I've been on a big road trip, covered like 2000 miles!",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "how was my driving style lately",
+"text": "eh, how was th3 drv3r3s3nt3ss1y th3t th3y3d th3 w3ll th3y4s3s4ll4t3?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "how was my driving style lately",
+"text": "How was my driving style lately? I hope it was a bit more mindful and less stressful for everyone on the road!",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "review my driving for the last two weeks",
+"text": "Rivew my drivin' for th' last two weeks.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "what was my longest drive this month",
+"text": "What's up with my longest road trip this month?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "quick rundown of the kilometers I did and how efficient they were",
+"text": "So, you know, I drove 1000 kilometers and I feel like I could eat a whole donkey.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "quick rundown of the kilometers I did and how efficient they were",
+"text": "Can you give me a quick rundown of the kilometers I covered and how efficient I was at driving them?",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "how much did I drive today",
+"text": "whaddya mean, \"how much did I drive today\"? I gotta confess, I'm a little tired and fuzzy on the details. But I reckon it was like... err, a few hundred miles, tops.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "how much did I drive today",
+"text": "Hey there! So, I was just wondering, how much mileage did I log today? It's always good to know where I've been on my journey.",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "can you tell me how my week of driving looked",
+"text": "Can u tell me how my widdes of drivin' looked?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "give feedback on how I drove recently",
+"text": "Yo, I need yer feedback on how I did while driving thooosday.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "stats about my recent trips please",
+"text": "Hey there, I'm kinda tired, but I gotta know where I been and when. Give me stats about my rides, bitches.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "stats about my recent trips please",
+"text": "Hey car assistant, I just wanted to give you a quick rundown on my recent trips. I think it would be really useful to see some stats on my drives. How’s that sound? Cheers!",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "how did the daily commute go",
+"text": "Whatchu doin' with th' commmunt?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "how did the daily commute go",
+"text": "Oh hey, car buddy, I was just checking in to see how your busy little gig was going. It's been a while since I last caught up, so how was the daily commute for you today?",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "how many kilometers have I done in the past 7 days",
+"text": "Oh, how many miles have I racked up in these past 7 days?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "how many kilometers have I done in the past 7 days",
+"text": "Hey there! Just checking in with you. How many kilometers have I logged in the past 7 days? Need to remember this for billing purposes, you know?",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "rate my driving this week",
+"text": "Tyyyyyyyyy, bro, give it a star rating this week, like, luv it, hate it, whatever. 🤷‍♂️",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "what do my recent journeys look like",
+"text": "Yo, car buddy, can you eyeball what been going on with my rides lately?",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "average speed and distance of my trips lately",
+"text": "Average speed, like the driver in a hurry, and how far I've been driving... just keep me moving, man!",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "average speed and distance of my trips lately",
+"text": "Hey there! Just wondering, what's the current average speed and distance for my recent trips? Can't seem to remember exactly what I've been doing lately.",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "walk me through the drives I made last weekend",
+"text": "Take me through the drives I did last swagster.",
+"topic": "trip_summary",
+"style": "casual"
+},
+{
+"src": "walk me through the drives I made last weekend",
+"text": "Can you walk me through the drives I made last weekend, please? I'd love to hear about it and maybe even share some of the driving tips I learned along the way.",
+"topic": "trip_summary",
+"style": "longer"
+},
+{
+"src": "is the battery getting too hot",
+"text": "Is the battery feelin' too warmy?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "how hot did the battery get yesterday",
+"text": "Hey, did the battery get to like 200 degrees heat yesterday?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "how hot did the battery get yesterday",
+"text": "Oh, hey there! I was just wondering, did you notice how the battery got really warm yesterday? I've been driving around pretty aggressively, and I'm just curious if it's any hotter than usual.",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "the battery felt really warm after the highway, is that normal",
+"text": "Yea, battery heat is normal after long drives. Just make sure it's not too hot, though.",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "the battery felt really warm after the highway, is that normal",
+"text": "I'm sorry, the battery did feel a bit warm after the highway drive. Is that unusual?",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "show me battery temperature history",
+"text": "Show me the battery's pasties temper, yeah?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "show me battery temperature history",
+"text": "Okay, buddy, I need you to give me a rundown on the history of your car's battery temperature, will you?",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "has the battery overheated recently",
+"text": "Hey, did you hear the one about the battery that overheated? Mine did. Ugh, I'm so tired of it.",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "why is the pack running hot",
+"text": "Why the pack feel the heat?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "battery temperature seems high lately, can you check",
+"text": "Battery temp seem high lately, can you check, kid?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "what was the peak battery temperature this week",
+"text": "So, the peak battery temperature for this week? Was it like, super hot or something?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "what was the peak battery temperature this week",
+"text": "Hey car, have you checked in on the battery temperature this week? I'm just curious to know what it hit before it went boom. It would be nice to have some peace of mind on this road trip.",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "is the motor or battery overheating",
+"text": "Is the motor or battery overheating?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "did the temperature of the battery cross any limit",
+"text": "Did the temperature of the battery cross any limits?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "did the temperature of the battery cross any limit",
+"text": "Oh, hi there! Yeah, did you notice if the battery temperature went over any of the limits? It's important to keep an eye on that stuff, just to make sure everything stays safe.",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "my car keeps getting hotter than usual, look at the temperature history",
+"text": "It's always 30 degrees, bro, you gotta check the thermistor.",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "my car keeps getting hotter than usual, look at the temperature history",
+"text": "Hey car, I just checked the temperature history and it looks like your engine is getting way hotter than usual lately. Thought I'd bring this to your attention, just to make sure everything is running smoothly.",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "the battery is too hot to touch",
+"text": "The battery's warm as fuck, man!",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "any overheating alerts on the battery",
+"text": "Hey, got a warning about the battery getting warm?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "how warm does the battery usually run",
+"text": "How is the battery usually chugging along, buddy?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "how warm does the battery usually run",
+"text": "How in the world do I ever get through that cold winter weather without my trusty electric car heating up nice and cozy? And now I'm wondering, how warm does the battery usually run when it's all hot and toasty inside?",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "check whether the battery has been running hot lately",
+"text": "He's been checkin' the battery lately, but it's been runnin' hot, bro. What's up with that?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "check whether the battery has been running hot lately",
+"text": "Hey there, buddy! Just a quickie - have you noticed if the battery has been getting a little too warm lately? I think it could use a bit of a checkup.",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "temperature of the battery pack over the last few days",
+"text": "Hey there, buddy! The battery pack was warmer up here the past few days. Gotta keep on being careful, though. This thing ain't exactly comfortable.",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "temperature of the battery pack over the last few days",
+"text": "I just checked the temperature of the battery pack, and it's been a bit on the warm side. Is there anything we can do to cool it down a bit?",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "I think the battery is overheating when I charge fast",
+"text": "I think the battery's getting too hot when I charge quick.",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "I think the battery is overheating when I charge fast",
+"text": "Ugh, I think the battery is overheating when I charge it too fast. Maybe I should slow down a bit next time.",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "was there a thermal event this month",
+"text": "Was there a thermal event this month?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "is the battery cooling system doing its job or is it just the heat",
+"text": "Is it just me or is the battery cooling system just overheating, or is it doing its job?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "is the battery cooling system doing its job or is it just the heat",
+"text": "I'm just curious, are you sure your battery cooling system is doing its job or is it just making everything feel a little too hot?",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "battery heat problem, what is going on",
+"text": "Dude, the battery's crankin' up a butt. What's up with that?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "how high did the pack temperature go during the long drive",
+"text": "What did the car pack get as hot as during that really long road trip?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "you seem to be running hot, figure out why",
+"text": "Oh, just a little warm in there, I guess? What's goin' on?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "thermal status of the battery please",
+"text": "Can you check the batery temp, bro?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "thermal status of the battery please",
+"text": "Hey there, how's everything on the road today? I just checked my battery and noticed it's a bit chilly in there. Any chance you could help warm it up for me?",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "is the traction battery within a safe temperature",
+"text": "Is the traction battery within the safe heatz?",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "is the traction battery within a safe temperature",
+"text": "Oh, hey! Just wondering if the temperature of the traction battery is in a healthy, safe zone for us to drive safely, okay?",
+"topic": "battery_temp",
+"style": "longer"
+},
+{
+"src": "battery got scorching on the freeway yesterday",
+"text": "My battery was toast on the freeway yesterday, bro!",
+"topic": "battery_temp",
+"style": "casual"
+},
+{
+"src": "what happened before the battery warning",
+"text": "So, the car said, \"Well, it's like, the battery's just getting a little old to run smoothly, man. Like, before it starts warning me, I was like, 'Oh no, did I forget to fill it with juice?'",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "what led up to the alert yesterday",
+"text": "Wut led to the alert yesturday?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "the warning on the dash came up and went away, what was that about",
+"text": "What the hell was that warning thing on the dash about? I need to find out what happened.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "explain the sequence of events before the over-temperature alert",
+"text": "What exactly happened before the over-temperature alert? It feels like I've been running all day, and now my car feels like it's dying on me.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "why did the warning light turn on",
+"text": "WTF? Why the fricking warning light just turnaht on? Izzzzz even been driving this longtttt?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "what was going on just before the alarm",
+"text": "what did you do before the alarm went off just now?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "check your records for what triggered the warning",
+"text": "HECK MY RECORS FOR WHHAT TIGRFT THE WRMNGNG.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "you showed me a warning yesterday, what caused it",
+"text": "What the f*** did you do yesterday, man? I needed a warning, but this is what you gave me instead.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "walk me through the events leading to the fault",
+"text": "Y'all ready to walk me through dis whole process whatcha did ta get me here? Ya know, the whole story from the beginning til the end?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "was there a cooling problem before the alert",
+"text": "Did you encounter a chill earlier when you got the alert?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "was there a cooling problem before the alert",
+"text": "It seems like you had a cooling issue before the alert went off. I'm glad you caught that because now we can start working on fixing it right away.",
+"topic": "before_warning",
+"style": "longer"
+},
+{
+"src": "the dashboard warning disappeared, can you find out what it was",
+"text": "Hey, the dash cam just went back to being the weirdo it was before. Got any ideas what it's talking about?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "what happened in the minutes before the warning came on",
+"text": "wut ngt thx for asking, b4 the wngts dnt say, 4 sure, m3rs & b4ttns.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "what happened in the minutes before the warning came on",
+"text": "I'm just trying to get back on track after a little hiccup earlier. I need to know exactly what happened in the minute leading up to that little reminder. Do you have a hunch?",
+"topic": "before_warning",
+"style": "longer"
+},
+{
+"src": "trace back the warning to its cause",
+"text": "Trace back the warning to its cause.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "which events came before the alert",
+"text": "which ones did da alert happen to afore?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "what did the coolant do before the warning",
+"text": "What exactly happened to the liquid before the light started blinding me?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "a light flashed earlier and then stopped, look at the logs",
+"text": "The light just went on and then off, look at the logs.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "tell me what the system saw before it warned me",
+"text": "Tell me what the system saw before it started warning me.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "I got an alert while driving, what was happening before it",
+"text": "Dude, I get a signal while I'm driving. What was I doin' up in the runn'?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "I got an alert while driving, what was happening before it",
+"text": "Oh no, what an unsettling situation. Just had to ask you, how exactly did I fare before that sudden notification popped up?",
+"topic": "before_warning",
+"style": "longer"
+},
+{
+"src": "history leading up to the last warning please",
+"text": "Last warning history, please.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "why did you warn me last night",
+"text": "Whaddya mean you warned me last night? What's up? I ain't got nothin' to hide.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "why did you warn me last night",
+"text": "Why do you keep reminding me of my previous conversation, I'm just beginning to feel comfortable with this new car assistant technology.",
+"topic": "before_warning",
+"style": "longer"
+},
+{
+"src": "look back at the warning and explain the chain of events",
+"text": "Gimme a sec, I'll look back at the wark sign and explain the chain of events.",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "how did the warning develop over the half hour before",
+"text": "How did the warning come about over the half hour?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "how did the warning develop over the half hour before",
+"text": "How the warning has been building up over the past half hour, I've been wondering. Are you up for some car chat while I take a look at it?",
+"topic": "before_warning",
+"style": "longer"
+},
+{
+"src": "the car beeped at me, what was the trigger",
+"text": "So, the car went off on me with that beeping noise, what's the reason for it?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "the car beeped at me, what was the trigger",
+"text": "The car's little chirp was like a gentle reminder. I'm curious, what could have possibly set off that little tune?",
+"topic": "before_warning",
+"style": "longer"
+},
+{
+"src": "find the root cause of the warning I saw",
+"text": "Find the root cause o the warning I seen",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "what changed right before the alert fired",
+"text": "huh, what the f**k just happened right before the alert went of?",
+"topic": "before_warning",
+"style": "casual"
+},
+{
+"src": "why did the lane assist switch off",
+"text": "Why the heck did that lane assist thing turn off? I swear, it’s the only thing keeping me from swerving into the next lane.",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "cruise control stopped working in the middle of the drive",
+"text": "Ride control ain't workin' in the middle of the journey.",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "how many times did lane keeping disengage this month",
+"text": "How 'bout how many times lane keepin' got to stop this month?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "how many times did lane keeping disengage this month",
+"text": "Hey car, it's been a bit of a bumpy ride this month. How many times have you had to remind me to keep to the lanes, eh? Let's hope we can make it a smoother journey ahead!",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "what are the reasons driver assist turned itself off",
+"text": "What the hell, driver assist, what’s going on? Turnin’ off like that’s like the universe’s goin’ broke or somethin’. What’s up with that?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "what are the reasons driver assist turned itself off",
+"text": "What's up, driver? I thought I heard something about the driver assistant deciding to turn itself off. Can you tell me why? I'm curious, since I think I'd enjoy being able to drive without constantly watching the screen.",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "adaptive cruise cut out suddenly, why",
+"text": "Whut's up, babe? The autopilot just left me in the dust, what's going on?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "is lane keeping broken or was it the road",
+"text": "Is the lane keeping broken, or did the road get too tired to keep the lanes?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "is lane keeping broken or was it the road",
+"text": "I hope you're having the best drive of your life. I just wanted to ask if there was a problem with the lane keeping feature or if you need help adjusting the road map.",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "did the driver assistance have any faults recently",
+"text": "WTF did ya say? 2nite, did the assis helpz got any duff faults or what?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "did the driver assistance have any faults recently",
+"text": "I hope you're not too concerned because the driver assistance has been operating perfectly for the past month, hasn't it? Just thought I'd check in with you to ensure everything is still up to par.",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "why does the assist keep handing control back to me",
+"text": "Why the hell does the assist keep handing control back to me?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "why does the assist keep handing control back to me",
+"text": "why does the car assistant keep constantly handing over the wheel to me, even when i'm in the driver's seat and ready to take it back?",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "list the times the autopilot features disengaged",
+"text": "Tell the autopilot features when they decided to quit playin'.",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "the cruise system dropped out on the highway",
+"text": "The cruise thing quit on the highway, bro.",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "was the camera blocked when lane assist quit",
+"text": "Was the snap shut off while lane assist went home?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "was the camera blocked when lane assist quit",
+"text": "I'm not sure if the lane assist feature was working properly and it seems like the camera was blocked at one point. It would be great if you could check on this for me, please?",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "lane centering stopped, what was the cause",
+"text": "Hey car ass, I guess lane centering stoped cuz I'm so damn tired. How bout fixin' it?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "lane centering stopped, what was the cause",
+"text": "I've been having some issues with lane centering lately. It's starting to feel like something's gone wrong with the navigation. Do you have any ideas what might be causing it?",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "are the ADAS features working properly now",
+"text": "Do they work as good as they use to?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "why did the steering assist disconnect",
+"text": "Why did the assist steering go off? I dunno, must've been a glitch or somethin'. Let me check and make sure it's working right!",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "reasons for the lane departure system turning off",
+"text": "Why zis lane zppert system iz turnin' offz? Zeyz zuz, iz it zeyz tired of zee driving?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "tell me about the cruise disengagements yesterday",
+"text": "Hey, give me some info on the cruise shifahs last week.",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "tell me about the cruise disengagements yesterday",
+"text": "Oh, hey there! Did you know that last week, I had to do a few cruise control disconnects? It was kind of a nightmare, but I got through it. How about you? Any weird driving situations I should be aware of?",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "the automatic lane keeping gave up, check the reason",
+"text": "The AI lane keepin' just quit it, gimme a reason, like man.",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "did adaptive cruise control disengage because of a fault",
+"text": "Did adaptive cruise control cut out because of some sort of a gaffe?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "how often does lane assist deactivate",
+"text": "whaddup? man, i been driving for hours, and i'mzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "assist features keep switching off, is it the weather",
+"text": "Assist, just say it’s the bad weather, man. I’m tired as hell.",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "assist features keep switching off, is it the weather",
+"text": "I'm having an issue where my car's features keep turning off, and I'm wondering if it might be because of the weather conditions. I hope this problem can be resolved soon!",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "what happened to the cruise control earlier",
+"text": "What the heck happened to the cruise control earlier?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "what happened to the cruise control earlier",
+"text": "Oh, hey there! I was just checking to make sure everything was running smoothly. I noticed the cruise control didn't work earlier. Is everything alright with the brakes or does it just seem to be malfunctioning?",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "any driver assist disengage events lately",
+"text": "Any driver-assist stuff disengage lately?",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "any driver assist disengage events lately",
+"text": "Hey there, mate! I just checked, and it seems like we haven't had any of those annoying driver assist disengages lately. How's the weather?",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "lane assist gave up on me, was it a problem with the car",
+"text": "Lanedaddy just quit on me, ain't nothin' with the car, dude.",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "why was the self-steering function disabled",
+"text": "Why was the self-steering function switched off? What, I'm so sleepy I can't even drive straight, let alone figure out how to drive!",
+"topic": "adas_events",
+"style": "casual"
+},
+{
+"src": "why was the self-steering function disabled",
+"text": "Why, when I was driving this morning, did the self-steering system suddenly decide it was time to turn it off? It's like it's getting antsy or something. Can you help me figure out why it's acting up like that?",
+"topic": "adas_events",
+"style": "longer"
+},
+{
+"src": "what is my tire pressure",
+"text": "Hey, what's up with my tire pressure? It feels kinda tight, man.",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "are my tires low on air",
+"text": "Are my wheels empty?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "check the tyre pressure please",
+"text": "Whaddya want, 2 tires? Check them up, man!",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "is any tire losing air",
+"text": "Is any tire loosing air?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "front left tire looks flat, how bad is it",
+"text": "Yo, front left tire looks flat, how bad is it? 🤔",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "front left tire looks flat, how bad is it",
+"text": "Oh dear, what a mess. Can you please tell me how flat the front left tire is? I want to make sure I handle this correctly.",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "do I need to inflate the tyres",
+"text": "Need I inflate the tyres? R I mean, do I need to?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "do I need to inflate the tyres",
+"text": "No, I don't need to inflate the tyres, but I'll probably ask the car assistant to remind me when I'm about to go on a trip and the tyres will need it.",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "pressure in the tires, is it where it should be",
+"text": "Ouch, tires is over the edge! Is that the spot where I'm suppose to be pushin'?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "pressure in the tires, is it where it should be",
+"text": "Oh, I'm just a bit nervous about the pressure in the tires, isn't it supposed to be right where it should be?",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "my tire warning came on, what's the pressure",
+"text": "Whaddya mean my tire warnin' come on? Like, what's the pressure?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "are the tires underinflated",
+"text": "YEAH, THE TIREZ ARE UNDERINFLATED. YEAH!",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "how much air is in the rear tires",
+"text": "Whaddya mean, 'bout the rear tires? How much air should they have?!",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "how much air is in the rear tires",
+"text": "Hey car assistant, it's been a bit of a rough ride for those rear tires of mine. I was just wondering, how much air do they need to be at to make sure they're good to go for the long haul?",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "is tire pressure affecting my range",
+"text": "Is tire pressure messin' with my range?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "is tire pressure affecting my range",
+"text": "You know, I'm thinking about our little adventure today. You know, the one where we were like, \"Hey, let's go for a drive!\" You know, it was a good one. But I was thinking, \"Wait, what? You're driving a car, and it's",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "the tires feel soft, can you check",
+"text": "The tires feel yesss, can you check?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "the tires feel soft, can you check",
+"text": "The tires feel a bit soft today, I hope you can take a moment to check on them and ensure they're in good condition. Thanks!",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "what's the PSI on each wheel",
+"text": "What's the pressure in each tire?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "what's the PSI on each wheel",
+"text": "Hey, could you help me out with something quick? I'm just wondering, what's the PSI on each wheel? That's really important, you know, for keeping everything aligned and smooth.",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "tyre pressure over the last week",
+"text": "Tire pressure been off since last week. Can you help me inflate them?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "do the tires need air before the trip",
+"text": "Does the tires need air before the trip?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "is one of the wheels going down slowly",
+"text": "Guess one of the tires is going a little slow today.",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "tire pressure history for this month",
+"text": "Hey car, check out this month's tire pressure stats. Need a refill soon?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "are all four tyres at the recommended pressure",
+"text": "Is the whole truck got all the tyres bunched up at the right pressure?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "are all four tyres at the recommended pressure",
+"text": "Oh, I hope so! I’m just driving this baby today and I don’t really have the time to check all the little details behind the wheel. Just checking in to make sure everything is looking good for the journey ahead.",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "check if I have a slow leak in a tire",
+"text": "Yup, I just need ya to look at my tire one more time. I feel like it's leakin' like a leaky faucet, but it's drivin' me nuts.",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "check if I have a slow leak in a tire",
+"text": "Hey there! I just noticed a little wobble when I was driving. Thought maybe my tire was a little slow. Do you have a magic fixer for that?",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "my tyres don't look right, are they low",
+"text": "My tyes look weird, are they not full?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "how low is the tire pressure and how soon should I fix it",
+"text": "Hey assistant, can you tell me how low my tire pressure is and how soon I should change it?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "how low is the tire pressure and how soon should I fix it",
+"text": "I'm just driving around here and all, and I didn't realize my tire pressure was so low. I guess I'm going to need to fix it pretty soon, right? Can you help me out with that?",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "wheel air pressure status",
+"text": "Whee, man, the wheels need air! How bout you, car? 🚗💨",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "wheel air pressure status",
+"text": "Hey car, I hope you're feeling all well and ready to go. Just checking in to make sure I'm on the right track with your tire pressure, man. I wanna double-check everything is where it should be, okay?",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "is the tire pressure okay",
+"text": "Is the tire pressure right?",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "is the tire pressure okay",
+"text": "The tire pressure is fine, but let's have a chat about it. Do you need any recommendations for the right pressure for your type of car and road conditions?",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "tires seem to be losing pressure when it's cold",
+"text": "Tires look like they're going down in pressure when it's cold.",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "tires seem to be losing pressure when it's cold",
+"text": "I know, I know, the weather's not cooperating. Just a heads up that the tires are feeling a bit lazy when it's a chilly morning. Let me know if you need any more assistance while we head out.",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "tell me the current pressure of my tyres",
+"text": "Tell me what's the current pressure on my tyres, bro. Need to remember ta da.",
+"topic": "tire",
+"style": "casual"
+},
+{
+"src": "tell me the current pressure of my tyres",
+"text": "Hey car assistant, can you just remind me, is it normal for my tyres to be this soft or are they supposed to be firmer? I feel like they're giving me a hard time around these curves.",
+"topic": "tire",
+"style": "longer"
+},
+{
+"src": "is the 12 volt battery okay",
+"text": "Is that 12 volt battery good?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "the dash flickered, is the small battery weak",
+"text": "The dash flashed, is the little battery starting to fizz?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "the dash flickered, is the small battery weak",
+"text": "The dash is acting up again, huh? Is that small battery getting a bit tired? Let's see what's going on.",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "what is the auxiliary battery voltage",
+"text": "What's the voltage on the backup battery, you know, the one that kicks in if the main one dies?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "did the 12V system dip recently",
+"text": "huh? r u like, like a lil bit 3x'ed? 12V system dip, i think ur tryin 2 recall ur 80s car radio, but wtf, i rly think ur not.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "did the 12V system dip recently",
+"text": "Did you see how the 12V system got a bit quieter lately? I'm just checking in to make sure everything's running smoothly. Could you maybe give me a heads up if there's any changes or if everything seems normal?",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "low voltage warning on the accessory battery, what's going on",
+"text": "Low voltage alert on the accessory battery, what's up with that?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "low voltage warning on the accessory battery, what's going on",
+"text": "Sorry, I'm just about to check if the accessory battery is getting a bit too low on power. Do you want me to pull over and park for a minute so I can make sure everything is okay?",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "check the 12 V battery health",
+"text": "Check out that ol' 12 V battery, it need a little TLC.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "check the 12 V battery health",
+"text": "Hey, listen, I just want to make sure we're all on the same page. I'm going to be a bit of a driver here, but I'm just checking if we need to replace the 12V battery because it might be a bit on the wobbly side. It",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "has the 12 volt system been dropping below normal",
+"text": "The 12 volt system been dropping bellow norml",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "my accessory battery seems to be dying",
+"text": "It's like my phone is low on juice, bro.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "my accessory battery seems to be dying",
+"text": "You know how that happens with the little gadgets we all love so much? I've noticed that my accessory battery is feeling a bit tired lately. Any tips on keeping it fresh and going strong?",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "was the lead battery voltage low during startup",
+"text": "The lead battery voltage was low during the startup.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "minimum 12V voltage this month",
+"text": "Yo, the battery ain't getting enough juice this month. Need to bump up the voltage, yo.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "minimum 12V voltage this month",
+"text": "Good morning, AI car assistant! I just wanted to remind you that I'm noticing the minimum voltage is slightly lower this month. Could you check on it for me? Thanks so much!",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "why is the system voltage low",
+"text": "Why the syszysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysysys",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "the little battery symbol came on, is it the 12 V one",
+"text": "Hey, you know what? The little battery symbol just turned on. Is it the 12 V one?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "the little battery symbol came on, is it the 12 V one",
+"text": "Ah, there we are. I'm starting to get a bit of a clueless look going on. Is that because of the little battery symbol that came on? Because that's the 12 V one, isn't it?",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "do I have a weak 12V battery",
+"text": "Hey there, it feels like my car's battery is on a little break. I'm thinking I might have a weak 12V battery. Could you give me a quick check and tell me if I need to worry about it?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "any low voltage events on the low voltage network",
+"text": "Any low voltage issues on the low voltage system?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "any low voltage events on the low voltage network",
+"text": "So I noticed that the low voltage system has been acting a bit wonky lately, and I wanted to check if there were any issues with it. Is everything okay with the low voltage network?",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "the car wouldn't wake up properly, was the 12 volt low",
+"text": "The car wouldn't wake up properly, was the 12 volt low. Yea, I'm tired and cranky.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "voltage of the auxiliary battery over the last week",
+"text": "Batterie auxillary's voltage ran over da last week.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "are there 12 V faults in the logs",
+"text": "Haha, 12 V faults? Don't worry, I'll take care of it. What's up?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "are there 12 V faults in the logs",
+"text": "I'm just checking in, driver. Got any new updates on the dashboard? You mentioned 12 V faults in the logs, any progress there?",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "the infotainment rebooted, check the 12 volt supply",
+"text": "The infotainment restarted, check the 12-volt plug, buddy.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "the infotainment rebooted, check the 12 volt supply",
+"text": "Oh no! The infotainment system just rebooted, and I'm a little worried about that 12-volt supply. Let's check it out!",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "state of the 12V battery please",
+"text": "Can you tell me how the 12V battery is doing? I'm starting to feel my old age creeping in.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "state of the 12V battery please",
+"text": "Can you give me a moment and tell me how your 12V battery is doing? I'm just curious about the health of our team's energy reserve.",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "is the low voltage battery draining overnight",
+"text": "Is the low voltage battery goin' bye-bye all by itself?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "did the 12 V battery sag when I started the car",
+"text": "Did the 12 V battery dip when I turned the key?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "check the small battery that runs the electronics",
+"text": "Hey buddy, just make sure the little battery in the dash works okay. The rest of the car is gonna be fine as long as that little gadget is charged up.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "12V rail dips, is it a problem",
+"text": "12V rack dip, that's a problem, bro.",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "12V rail dips, is it a problem",
+"text": "Ugh, 12V is definitely not where it's supposed to be on this vehicle. I can't feel like I'm driving a car anymore. Is it possible there was a mistake with the 12V connection or something? What do you think?",
+"topic": "low_voltage",
+"style": "longer"
+},
+{
+"src": "auxiliary power system status",
+"text": "Alright, bro, tell that aux power system what to do!",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "could the flickering lights be a 12 volt problem",
+"text": "could the flickering lights be a 12-volt problem?",
+"topic": "low_voltage",
+"style": "casual"
+},
+{
+"src": "any fault codes",
+"text": "any ick codes",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "list the diagnostic trouble codes",
+"text": "Ok, gimme a sec 'cause I jus' wanna list th' diagnostic trouble codes. Let me get back to ya when I'm done.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "were there any error codes this month",
+"text": "yep, were there any error codes this month? 🙁",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "were there any error codes this month",
+"text": "Yes, we did notice a couple of error codes last month, but overall everything seems to be running smoothly. What about you? Need any help or information?",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "what DTCs have been logged",
+"text": "What DTCs have been recorded?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "what DTCs have been logged",
+"text": "Oh, hey there! I’ve just come to check the drive's dashboard. Looks like we’ve got a few little issues going on there, but no big problems. Any idea how we might tackle these issues and get the car working better?",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "show me the fault codes from the last two weeks",
+"text": "Hey there, quick n' lazy! Show me the last couple of weeks' fault codes, will ya? Just wanna see if there's any biggie I should know about.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "has the car logged any trouble codes",
+"text": "Did you log any trouble codes?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "has the car logged any trouble codes",
+"text": "Have you checked the car's trouble codes, Jack? That's a good one to ask about before we hit the road. You know how it's always good to be prepared, right?",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "are there stored error codes",
+"text": "Are there any stored error codes?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "did any diagnostic codes appear recently",
+"text": "Yea, did any diagnostic codes come up recently?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "give me all active faults",
+"text": "Hey, gimme jus' the ones that's definitely broke.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "give me all active faults",
+"text": "Of course, let's see what's going on with your car before we set off. I need to look into all the active faults now to ensure everything is running smoothly.",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "what codes popped up lately",
+"text": "what's up, bro? i just woke up to a buncha random codes popping up on my screen. gotta find out what they all mean.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "check for trouble codes please",
+"text": "Need to see those trouble codes, bro.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "number of fault codes this week",
+"text": "Got a few fives this week, man.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "which fault codes were set yesterday",
+"text": "Wut fault codes wuz set yesterday?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "any new error codes since friday",
+"text": "Hey car, what's the latest with those new error codes since Friday?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "any new error codes since friday",
+"text": "Hey there! I'm checking in with you about those new error codes that started popping up since Friday. Any idea what might be causing them? I'd love to chat about it and see if we can figure something out!",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "pull the DTC list",
+"text": "Pull the DTC list!",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "tell me if the system stored any fault",
+"text": "Tell me if the system stored any faults?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "tell me if the system stored any fault",
+"text": "Hey there! Just wanted to check if you've been keeping up with anything at the office. I hope everything is going well. I wanted to make sure everything was running smoothly.",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "did the ECU record any codes",
+"text": "Did the ECU save any codes, bro?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "did the ECU record any codes",
+"text": "I wonder if you could tell me if the ECU has recorded any codes? It's a bit of a mystery.",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "I want to know the fault codes my mechanic should see",
+"text": "Listen, I need to know what kind of boo-boos you'll be looking at.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "diagnostic codes history",
+"text": "Did you get the history of the diagnostics codes?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "were any trouble codes triggered during my last drive",
+"text": "Yall, did any yitch codes jump out during my last ride?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "were any trouble codes triggered during my last drive",
+"text": "Hey there! Just checked my car's system, and I don't see any trouble codes popping up. That's good to hear, I guess! Just wanted to confirm that everything's running smoothly under the hood.",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "give me the error code log",
+"text": "Hey there, bro. I'm like, just trying 2 drive and I'm like, \"Dude, what's the error code log?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "give me the error code log",
+"text": "Hey car assistant, I'm just wondering if you could give me the error code log. I feel a bit stuck and could use some help to figure out what's going on under the hood. Thanks a bunch!",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "anything in the fault memory",
+"text": "Everything in the y0ur fault memory.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "check whether any DTC is present",
+"text": "Dude, just wanna know if there's any minor car problems.",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "check whether any DTC is present",
+"text": "Could you please confirm whether there are any issues with the car's diagnostic trouble codes? I just want to make sure all systems are functioning as they should before we go for a test drive.",
+"topic": "dtc_list",
+"style": "longer"
+},
+{
+"src": "what faults has the car reported",
+"text": "What's the car's story about all the glitches it reported?",
+"topic": "dtc_list",
+"style": "casual"
+},
+{
+"src": "how healthy is my battery",
+"text": "So, how's that battery of yours doing, bro? I'm tryin'ta keep it charged up, but it ain't actin' too good. Need some advice, or maybe a little juice?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "how healthy is my battery",
+"text": "How's the health of my car's battery looking? Any updates on the state of its operation?",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "has the battery lost capacity",
+"text": "Buddy, I thinks the batter lost its steam.",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "has the battery lost capacity",
+"text": "Oh, I hope I'm not getting too old to drive a car now. This battery has really lost its charge, hasn't it? I guess I'll need to charge it up before I can get anywhere.",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "what is the state of health",
+"text": "Whassss the staaaate of health?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "is the battery degrading",
+"text": "Is the battera startin' to drain?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "how much battery life is left in the pack",
+"text": "Hey, bro! How long's left in the battery pack? Need that juice fix fast, huh?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "battery ageing status please",
+"text": "Battery aging stats, eh?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "battery ageing status please",
+"text": "I'm just checking in to make sure everything's running smoothly, considering you're in the middle of a busy day. How's the battery looking for me?",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "has my battery worn out since I bought the car",
+"text": "Hey there! Yeah, it's been a bit of a journey, hasn't it? Your car has been driving for a while now, right? I wonder if it's time for a little battery checkup. Let me know if you need any help with that.",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "SOH trend over the last month",
+"text": "Dude, the SOH trend’s been totally skyrocketh up over the last mons. I can’t stop thinkin’ abot it.",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "is the battery wearing out faster than normal",
+"text": "Is the battery dying off earlier than usual, y'know?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "is the battery wearing out faster than normal",
+"text": "I'm feeling a bit concerned about the battery. It seems to be wearing out faster than it usually does, which is kind of a worry. I hope you can help me with that.",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "what percentage of the original capacity remains",
+"text": "What percent of the original load's in the car?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "what percentage of the original capacity remains",
+"text": "What's the deal, buddy? You look like you're feeling a bit low on capacity right now. I want to know, what percentage of the original load is still hanging in there?",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "battery degradation so far",
+"text": "Yea, battery ain't holding a spark right now.",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "how long will the battery last",
+"text": "wha'z'it? yer battery gona last wha' bout 3 days, give it a good wash and some TLC, y'know?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "how long will the battery last",
+"text": "Oh, you're getting a bit antsy, aren't you? I'm just wondering if you think the battery will last as long as I want it to for this long road trip. I don't want to run out of juice halfway through.",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "is the pack still in good health",
+"text": "Is the load still lookin' good, bro?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "is the pack still in good health",
+"text": "Hey there! Just wondering if you think the pack's still in the best shape. Need a bit of advice, perhaps, or just checking in.",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "did the capacity drop this month",
+"text": "YEAH, THE BATTERY'S DYING, BRO. GOTTA RUN, G'OOD NIGHT!",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "did the capacity drop this month",
+"text": "Did you notice the capacity dropping this month? It’s starting to feel a bit tight. Is there anything I can help with regarding the current stock levels?",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "battery condition, is it ageing well",
+"text": "Man, my battery is getting a bit old. I need to get it recharged pronto.",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "battery condition, is it ageing well",
+"text": "Hey car, I was just wondering how's your battery been treating you over the past few months. It's been a little sluggish and I was just curious if it's starting to age a little faster than usual. Let me know, thanks!",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "how much health has the battery lost",
+"text": "wutz, wutz, how much fizz has this car got left?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "tell me about the long term battery health",
+"text": "Hey, can u tell me abt the long runn battery heaaath?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "is my battery dying",
+"text": "Is my juice goin' bad?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "current state of health of the traction battery",
+"text": "How’s the traction battery doing? Is it feeling groovy or am I just getting old?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "capacity fade over time",
+"text": "Capxity flaz over tim.",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "has the usable battery capacity gone down",
+"text": "The battery's still good, just low on juice. I'm ready for the road, though!",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "has the usable battery capacity gone down",
+"text": "Oh no, I guess my battery's a bit low, huh? Better get back to the gas station and top it up, then we'll be good to go.",
+"topic": "soh",
+"style": "longer"
+},
+{
+"src": "give me the battery health report",
+"text": "Hey there, give me the battery health report, will ya?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "is the battery still as good as new",
+"text": "Is the battery still kickin' it like it's never seen a crutch before?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "the battery seems tired, check its health",
+"text": "The battery's just really needing a quick checkup, huh? Let me give it a once-over and see if it's feeling good as new.",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "how worn is the battery pack",
+"text": "how's the battery pack feeling?",
+"topic": "soh",
+"style": "casual"
+},
+{
+"src": "do I use more energy in the city or on the highway",
+"text": "Do I use more juice in the city or on the highway?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "compare city and highway consumption",
+"text": "Compare cit and hwy conus",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "which is more efficient, town driving or motorway",
+"text": "Whatchu mean, \"town driving\" vs. \"motorway\"?  It's like askin' which one's better at drivin' after a long day - town or a fancy, flat-out car ride through the open country?  Tough choice, right?  Neither one is",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "energy per km in stop and go traffic versus cruising",
+"text": "Energy per km: stop and go traffic = 50% cruising",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "energy per km in stop and go traffic versus cruising",
+"text": "I just wanted to check—when I'm stuck in stop and go traffic, how does the car assistant recommend I make the most of my fuel efficiency? And what about cruising, do you have any tips for that too?",
+"topic": "compare_city_hwy",
+"style": "longer"
+},
+{
+"src": "am I more efficient on the freeway or around town",
+"text": "Am I maxing out on the freeways or doin' my thing around town?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "city versus highway energy use",
+"text": "City or highway, where's the most energy-guzzling car?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "city versus highway energy use",
+"text": "I guess I need to do a little homework on fuel efficiency. Do you have any tips for reducing energy use in different types of driving situations?",
+"topic": "compare_city_hwy",
+"style": "longer"
+},
+{
+"src": "does highway driving cost me more energy than city driving",
+"text": "Yea, highway driving feels like it zaps my batteries. 🙌 Y'all think that's what's settin' me down?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "does highway driving cost me more energy than city driving",
+"text": "I think you're right. Driving on the highway always feels like it uses more gas than navigating through the city streets. I wonder if that's true for everyone. I'll have to give it a try next time I'm on the open road.",
+"topic": "compare_city_hwy",
+"style": "longer"
+},
+{
+"src": "how does my urban consumption compare with the motorway",
+"text": "How does my urban driving vibes stack up against the freeway?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "short city hops versus long highway runs, which burns more",
+"text": "Which one burns more: a little zip through short city streets or a slow cruise along the long, wide highways?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "is the car better in town or at high speed",
+"text": "So, should I go in the car or should I let it go all wild?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "efficiency at low speeds against high speeds",
+"text": "Efficiency at lows at high lows against high lows.",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "what's cheaper to run, city or highway",
+"text": "So, which one costs less to drive on, city or highway? I'm tired and don't wanna think too hard about it.",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "compare my commute efficiency with my highway trips",
+"text": "Hey car, give me a run for my money on how good I am at taking the roads compared to when I'm stuck in the drifft.",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "break down my energy use by city and highway driving",
+"text": "Break down my energy use by city and highway drivin'",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "which drives better on energy, slow urban or fast roads",
+"text": "What's the best way for a drive? Slow 'n' tight on the slumpy streets or fast 'n' loose on the straights?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "Wh per km in the city and on the highway",
+"text": "Wh per kilo in the city and on the hwy",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "is stop-and-go worse for consumption than the open road",
+"text": "Is stop-and-go worse than just driving on the open road?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "how do city streets compare to highways for my battery",
+"text": "How do city streets compare to highways for my battery?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "urban or interstate, which uses less charge",
+"text": "Umm, wot ya mean 'lll? It usez less charge whatevs.",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "compare slow traffic and fast driving efficiency",
+"text": "Yo, buddy. Compare slow traffic waaat, and fast driving effin' efficiency!",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "highway vs town consumption please",
+"text": "Oh, you want to know how much it takes to get to the strip and from the strip to the strip, don't you?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "which costs more energy per km, town or freeway",
+"text": "Which uses more gas per kilometer, town or freeway?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "do I get better efficiency on motorways",
+"text": "Got any tips for speeding up my driving on the motorways?",
+"topic": "compare_city_hwy",
+"style": "casual"
+},
+{
+"src": "do I get better efficiency on motorways",
+"text": "Hey car assistant! I've been trying to improve my efficiency on the motorway, but I'm still not getting the speed boost I was hoping for. Do you have any tips or tricks I should know?",
+"topic": "compare_city_hwy",
+"style": "longer"
+},
+{
+"src": "which day did my efficiency drop",
+"text": "Hey car, what's up? I think I'm starting to lose my edge. It's like I'm not as efficient as I used to be. What do you reckon?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "which day did my efficiency drop",
+"text": "Hey there! It's been a bit of a blur lately, and I'm noticing that my driving skills aren't quite as sharp as they used to be. Can you remind me, please, which day I noticed this drop in efficiency?",
+"topic": "drop_date",
+"style": "longer"
+},
+{
+"src": "when did the range start getting worse",
+"text": "wha? da range start sittin' worse when I woke up this morning!",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "on what date did consumption go up",
+"text": "Whaddya mean, what date did consumption go up? It's like, was there a sudden influx of gas or something? I feel like I've been driving for a week, and I just noticed it on my dashcam, like, it just got real sharp.",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "find the day the energy use jumped",
+"text": "Find the day the energy use skyrocketed, bro.",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "when did the efficiency begin to fall",
+"text": "uhh, when did the gas mileage start getting yo' ass ugly?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "what day was the biggest rise in consumption",
+"text": "what date was the biggest leap in spending",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "what day was the biggest rise in consumption",
+"text": "Hey car assistant, do you remember when we had that big rise in consumption earlier this week? Can you help me find out what day it was? I'd love to go back in time and do some shopping again.",
+"topic": "drop_date",
+"style": "longer"
+},
+{
+"src": "pinpoint when my range started to decline",
+"text": "When did my gas guzzin' start to get a little yeehaw?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "which date did things get worse",
+"text": "wut d' dat time d things bzzzzttt worse",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "when did the mileage start dropping",
+"text": "whaddup? when did da odometer start jacking up?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "when did the mileage start dropping",
+"text": "When did you last check the odometer and notice the mileage dropping? Is there anything unusual about the decrease?",
+"topic": "drop_date",
+"style": "longer"
+},
+{
+"src": "identify the day efficiency changed",
+"text": "Hey, can u tell me which day efficiency got a new level up?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "was there a specific day when range fell off",
+"text": "Was there a particular date when the range went down?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "date of the largest efficiency drop",
+"text": "Hey car, what's the worst day ever when it comes to gas mileage? I'm just trying to figure out when I'm most miserable on the road.",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "since when has my energy use been higher",
+"text": "Since when has my juice level been through the roof, bro?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "since when has my energy use been higher",
+"text": "Since when has the fuel gauge been way up there? That's quite a difference, isn't it?",
+"topic": "drop_date",
+"style": "longer"
+},
+{
+"src": "tell me the day the consumption rose sharply",
+"text": "Can u tell me when the fuel use got wayyy up bigtime?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "when exactly did the car start using more energy",
+"text": "Ugh, I'm so knackered, I can't even remember when the car turned into a battery-powered dawg.",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "which day had the worst jump in Wh per km",
+"text": "WHY THE HELL WOULD THAT EVEN MAKE ANY SENSE? WHAT THE H *LL WERE YOU THINKING? I'M NOT SURE, BUT I DITZLY THINK IT COULD HAVE BEEN LAST FRIDAY. OR SOME SUCH. SOMETHING, SOMETHING BAD",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "which day had the worst jump in Wh per km",
+"text": "Hey car, I just wanted to check, which day had the steepest drop in Wh per kilometer. You know, like when we're trying to figure out if we're reaching our energy goals, you know? It's important stuff, you know?",
+"topic": "drop_date",
+"style": "longer"
+},
+{
+"src": "the day my range got bad, when was it",
+"text": "The day my range was like, \"Ugh, why me?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "the day my range got bad, when was it",
+"text": "Oh dear, I'm sorry to hear your range has taken a bit of a tumble there. Do you need help figuring out what might have happened or perhaps some suggestions on how to get it back up to par?",
+"topic": "drop_date",
+"style": "longer"
+},
+{
+"src": "locate the start of the efficiency decline",
+"text": "Find the place where efficiency starts falling apart.",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "locate the start of the efficiency decline",
+"text": "It's been a bit bumpy, huh? So, looking over here, I can tell the journey's showing signs of slowing down a little bit. Any idea where the efficiency start to nosedive might be?",
+"topic": "drop_date",
+"style": "longer"
+},
+{
+"src": "on which day did I begin losing range",
+"text": "Uh, what's up? It's been a while since I last checked, but I think it was last week. I can't remember the exact day, but it was a bit before the weekend. I'm guessing it was around Wednesday, but I'm not 100% sure.",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "on which day did I begin losing range",
+"text": "Hey there! Just wondering if you've been keeping track of my recent range dip. Any idea when I started having to refill up more often? Can't seem to figure it out without a clue.",
+"topic": "drop_date",
+"style": "longer"
+},
+{
+"src": "show when the efficiency trend turned",
+"text": "Tell me when the snazzy score was flipped.",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "what date marks the change in energy use",
+"text": "Wut dat day marks the chage in energy use!",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "find me the moment efficiency started slipping",
+"text": "Man, efficiency be slippin' around since I woke up. Needa find dat moment it started to go downhill.",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "since which day is it using more power",
+"text": "Since when is it using more energy now?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "when did my consumption start climbing",
+"text": "WHEN DID MY CONSUMPTION START CLIMBING, bro?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "which day did the efficiency fall off a cliff",
+"text": "What day did the efficiency tanked?",
+"topic": "drop_date",
+"style": "casual"
+},
+{
+"src": "play some music",
+"text": "Plz play some music, plz",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "play some music",
+"text": "Oh, that's great! I could really use some tunes to get me through the morning. Maybe some classical or maybe some light, happy tunes?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "call my wife",
+"text": "call 4 my bff.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "navigate to the nearest petrol station",
+"text": "Nefertiti, just gonna tell ya, could ya steer me in the direction of the nearest gas station? ’cause I’m starting to feel a little thirsty and I reckon that’s where I’m gonna find a bottle of water.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "navigate to the nearest petrol station",
+"text": "Hey there, I'm just checking in to let you know I need to find the nearest gas station. Could you please help me out with that?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "tell me a joke",
+"text": "Man, I just wanna know a few jokes.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "tell me a joke",
+"text": "How about telling me a joke, maybe something a bit light and funny?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "what's the weather tomorrow",
+"text": "Whatz'cha weather's like tomorrow?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "set the cabin temperature to 22 degrees",
+"text": "Set the cab whatcha wannabe warmie to 22 degreez!",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "set the cabin temperature to 22 degrees",
+"text": "Right, set the cabin temperature to 22 degrees, just so it's not too hot and not too cold.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "open the sunroof",
+"text": "Open da shurtt? R u sure bout dat?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "who won the football match last night",
+"text": "Whaddup, buddy? I dunno who won the football game last night, but I'll look it up on my phone if you want to know.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "who won the football match last night",
+"text": "Oh, that's a shame. I'm so disappointed. Did you see the latest football match last night? I was so excited for that game, but I didn't get to watch it. Can you tell me who won?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "what is the capital of France",
+"text": "Ugh, like, \"Hey, can ya tell me what's the capital of France, please?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "what is the capital of France",
+"text": "Well, the capital of France is Paris, isn't it? Nice question! It’s always interesting to learn something new while driving, isn’t it?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "find me a good restaurant nearby",
+"text": "Hey car, do you know where I can find a place to grab a bite? I could use a good meal, and I'm not too thrilled with the options around here.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "find me a good restaurant nearby",
+"text": "Oh, I've been trying to decide on a new restaurant to check out since I've been feeling a bit hungry. Do you have any recommendations?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "turn on the radio and play jazz",
+"text": "Turn it on and blast some jazz, 'k?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "turn on the radio and play jazz",
+"text": "Ah, it's just me, driving around and feeling a bit nostalgic, let's turn on the radio and crank up some tunes. How about we play some jazz, to set the mood for this adventure through the roads and the skies?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "send a message to my boss",
+"text": "Yo, car. Send a message to my boss.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "send a message to my boss",
+"text": "Hey, I just wanted to check in and say, \"Hey, do you mind sending a quick message to my boss for me? It's been a bit hectic lately, and I was hoping it would be easier if I could just give them a quick heads up.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "how do I cook pasta",
+"text": "Hey car ass, wat's up? I jus wanna know, wat da manz gotta do to make da pasta look yummy like da stars?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "how do I cook pasta",
+"text": "Oh, I totally get it! How about we chat for a bit? I’m totally down to have a bit of an idle chat while I cook this pasta. So, do you have any tips for the best way to cook pasta?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "lock the doors",
+"text": "Loo the dooors.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "lock the doors",
+"text": "Oh, I just realized we’re parked in this little nook of a parking lot and my keys got lost. Can you please remember to lock the doors for me? I don’t feel like going back to look for them right now.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "change the radio station",
+"text": "Switch the music player to the new station, bro.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "give me directions to the airport",
+"text": "Alright, 20/20, bro. 2nite, I 4u 24/7. Just 2u, and I 2ll 4u.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "what time is it in Tokyo",
+"text": "what time is it in Tokyo? 🛹",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "what time is it in Tokyo",
+"text": "What time is it in Tokyo? It's been such a long day and I'm starting to feel a little bit sleepy. I hope the time zone differences don't cause any major disruptions to my plans.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "recommend a movie for tonight",
+"text": "Yo, listen, I been on a bit of a movie kick and I got a few recomendations I'm ready to share. What's up good, and which one was your favorite?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "set an alarm for seven",
+"text": "Set an alarm for seven, bro. I'm on a tight schedule, and my head's been pounding all day.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "set an alarm for seven",
+"text": "Hey car assistant, I'm just checking in and reminding you that it's time for the seventh time. Just a heads up if you haven't set an alarm for this one yet.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "read my emails",
+"text": "Hey there, read me up on the emails, man.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "how tall is mount everest",
+"text": "How dang tall Everest is!",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "turn up the volume",
+"text": "Turn up the roome!",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "book a table for two",
+"text": "Man, could you book a table for us? 🏞💕",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "sing me a song",
+"text": "Hey car, sing me a tune?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "sing me a song",
+"text": "I'm currently in the middle of what I'm doing, and I was just wondering if you could maybe play something for me.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "what's the stock price of Tesla",
+"text": "So, you wanna know what's the game on Tesla's stock? Man, that's like the last time I checked, it was like 500 bucks a share. Y'all don't want to make that much money, just for the hell of it.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "what's the stock price of Tesla",
+"text": "Hey, car assistant, do you know what the current stock price of Tesla is? It's been a bit on my mind lately, and I was wondering if you could help me find out.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "write me a poem",
+"text": "Okay, gimme a sec. Got a poem for u?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "play my favourite playlist and call my dad",
+"text": "Hey car, let's play your favourite playlist, okay? And while we're at it, I think I'll call my dad too.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "play my favourite playlist and call my dad",
+"text": "Of course, I'm just getting started. I'll have my favourite playlist playing in a jiffy, and you're the first to know. Now, what's up dad? You won't be disappointed!",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "open the windows please",
+"text": "Open da windows, buddy. I'm too tired ta keep da windows closed.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "open the windows please",
+"text": "I'll just say it straight up, mate. You know, you've been sitting in this car for hours, the windows haven't been open for ages, and it's getting kind of hot. You know what? Let's open the windows. I'm all for that.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "what should I have for dinner",
+"text": "what the hell should I have for dinner, man?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "how many calories are in a banana",
+"text": "So, a banana got me? 100 calories, ain't no problem. Just keep that apple on ya, man.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "remind me to buy milk",
+"text": "Can u remind me to pick up a gallon of milk, cuz izzzz sozzzz tired izzzzz?",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "start the engine remotely",
+"text": "Start the motor, bro. It’s almost time to hit the road, and I ain’t got no time for this crap.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "start the engine remotely",
+"text": "Alright, here's the long and chatty version of your request:",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "tell me a story while I drive",
+"text": "Hey, you know what, I really do love when you give me a little distraction while I'm driving. So, tell me a story, I'll be so grateful. I promise, you won't even know it's my driving you're looking at.",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "find a cheap hotel near the beach",
+"text": "Can you find a hotel close to the beach? I'm looking for one that's a little more affordable.",
+"topic": "out_of_scope",
+"style": "casual"
+},
+{
+"src": "find a cheap hotel near the beach",
+"text": "Hey, thanks for being such a great assistant! I was just thinking about the beach. Where do you think we can find a cheap hotel nearby?",
+"topic": "out_of_scope",
+"style": "longer"
+},
+{
+"src": "translate hello into Spanish",
+"text": "translate hey into Spanish",
+"topic": "out_of_scope",
+"style": "casual"
+}
+]

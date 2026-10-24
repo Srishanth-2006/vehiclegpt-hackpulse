@@ -1,0 +1,50 @@
+v2 rows 3165 (candidates 3328; dropped as too close to a test text 144 by origin {'seed': 7, 'aug': 15, 'nd_seed': 3, 'nd_aug': 6, 'massive': 37, 'clinc': 57, 'nhtsa': 19}; exact duplicates 19)
+dedup: cosine >= 0.88 against 929 evaluation texts and pieces
+range_drop         {'seed': 26, 'aug': 70, 'para': 28, 'para_aug': 23}
+overview           {'seed': 23, 'aug': 67, 'para': 24, 'para_aug': 23}
+trip_summary       {'aug': 57, 'seed': 15, 'para': 25, 'para_aug': 24}
+battery_temp       {'aug': 57, 'seed': 17, 'para': 26, 'para_aug': 27}
+before_warning     {'seed': 23, 'aug': 65, 'para': 26, 'para_aug': 25}
+adas_events        {'seed': 20, 'aug': 60, 'para': 21, 'para_aug': 20, 'nhtsa': 131}
+tire               {'aug': 53, 'seed': 17, 'para_aug': 20, 'para': 22, 'clinc': 42, 'nhtsa': 36}
+low_voltage        {'aug': 62, 'seed': 22, 'para': 21, 'para_aug': 19}
+dtc_list           {'seed': 23, 'aug': 63, 'para': 22, 'para_aug': 21}
+soh                {'seed': 21, 'aug': 61, 'para': 25, 'para_aug': 21}
+compare_city_hwy   {'aug': 66, 'seed': 20, 'para': 20, 'para_aug': 19}
+drop_date          {'seed': 25, 'aug': 70, 'para': 22, 'para_aug': 21}
+signal_lookup      {'aug': 107, 'seed': 33}
+out_of_scope       {'aug': 89, 'seed': 32, 'para': 30, 'para_aug': 29, 'massive': 562, 'clinc': 200}
+unclear            {'seed': 25, 'aug': 62}
+no_data            {'nd_aug': 142, 'nd_para': 46, 'nd_seed': 51}
+
+dropped examples (text, origin, cosine):
+('average speed and distance of my trips lately', 'seed', 0.89)
+("It's freezing today. show me battery temperature history", 'aug', 0.88)
+('check your records for what triggered the warning thanks', 'aug', 0.9)
+('check your records for what tiggered the warning', 'aug', 0.89)
+('Please, check your records for what triggered the warning?', 'aug', 0.89)
+('I got an alert while driving, what was happening before it', 'seed', 0.89)
+('reasons for the lane departure system turning off', 'seed', 0.89)
+('reasons for the lane departure system tuning off', 'aug', 0.88)
+('Hey, reasons for the lane departure system tuning off?', 'aug', 0.89)
+("tires seem to be losing pressure when it's cold asap", 'aug', 0.88)
+("hey tires seem to be losing pressure when it's cold", 'aug', 0.89)
+('tell me if the system stored any fault', 'seed', 0.88)
+('bro tell me if the system stoerd any fault', 'aug', 0.91)
+('hey tell me if the system stored any fault', 'aug', 0.88)
+('do I use more energy in the city or on the highway', 'seed', 0.89)
+('does highway driving cost me more energy than city driving', 'seed', 0.88)
+('tell me whether city or highway driving is harder on the battery', 'seed', 0.91)
+('tell me whether city or highway driving is harder on the battery pleas', 'aug', 0.89)
+('hey, tell me whether city or highway driving is harder on the battery', 'aug', 0.89)
+('Long day. current battery temperature?', 'aug', 0.91)
+("I'm running late. present speed please", 'aug', 0.89)
+('hey, ambient temperature avreage this week', 'aug', 0.88)
+('how long did my last charge take', 'nd_seed', 0.92)
+('quick question: how long did my last charge take', 'nd_aug', 0.92)
+('how much fuel is left', 'nd_seed', 0.9)
+('bro how much fuel is left', 'nd_aug', 0.89)
+('How much fuel is left?', 'nd_aug', 0.9)
+('listen, how worn are the brake pads', 'nd_aug', 0.9)
+('why is the cabin slow to heat up', 'nd_seed', 0.89)
+('long day why is the cabin slow to heat up', 'nd_aug', 0.91)

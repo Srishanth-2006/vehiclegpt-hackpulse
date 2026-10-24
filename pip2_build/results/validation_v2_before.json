@@ -1,0 +1,732 @@
+[
+  {
+    "cat": "range",
+    "q": "How come I can't drive as far on a full battery as I used to?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 183.71919996570796,
+    "tier": "medium"
+  },
+  {
+    "cat": "range",
+    "q": "My mileage per charge has gotten worse over the past couple of weeks, what's going on?",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +27% (153 -> 194 Wh/km) between the previous and current window ending 2026-10-12. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 251% (0.55 -> 1.92 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 69.21340001281351,
+    "tier": "hard"
+  },
+  {
+    "cat": "range",
+    "q": "Is the battery losing capacity or why is my range so short now?",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +27% (153 -> 194 Wh/km) between the previous and current window ending 2026-10-12. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 251% (0.55 -> 1.92 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 59.04379999265075,
+    "tier": "hard"
+  },
+  {
+    "cat": "range",
+    "q": "range dropped a lot lately, why",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +27% (153 -> 194 Wh/km) between the previous and current window ending 2026-10-12. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 251% (0.55 -> 1.92 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 78.57039989903569,
+    "tier": "hard"
+  },
+  {
+    "cat": "range",
+    "q": "What's eating my battery faster these days?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 63.51850007195026,
+    "tier": "medium"
+  },
+  {
+    "cat": "range",
+    "q": "Why do I get fewer kilometres per charge than last month?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 63.35060007404536,
+    "tier": "medium"
+  },
+  {
+    "cat": "range",
+    "q": "Has my efficiency gotten worse recently?",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +27% (153 -> 194 Wh/km) between the previous and current window ending 2026-10-12. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 251% (0.55 -> 1.92 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 54.24559989478439,
+    "tier": "hard"
+  },
+  {
+    "cat": "range",
+    "q": "Why am I using more energy per km than before?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 194.40869998652488,
+    "tier": "medium"
+  },
+  {
+    "cat": "compare",
+    "q": "Do I use more power in town or on the motorway?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 99.25079997628927,
+    "tier": "medium"
+  },
+  {
+    "cat": "compare",
+    "q": "Highway vs city consumption?",
+    "intent": "compare_city_hwy",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "City driving (<60 km/h): 209 Wh/km over 241 km, average HVAC 1.89 kW. Highway driving (>=70 km/h): 177 Wh/km over 300 km, average HVAC 1.99 kW.",
+    "ms": 53.36880008690059,
+    "tier": "hard"
+  },
+  {
+    "cat": "compare",
+    "q": "Which uses more energy, short trips in the city or long highway drives?",
+    "intent": "compare_city_hwy",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "City driving (<60 km/h): 209 Wh/km over 241 km, average HVAC 1.89 kW. Highway driving (>=70 km/h): 177 Wh/km over 300 km, average HVAC 1.99 kW.",
+    "ms": 78.02759995684028,
+    "tier": "hard"
+  },
+  {
+    "cat": "compare",
+    "q": "Is stop-and-go driving worse for efficiency than cruising at high speed?",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "wrong",
+    "answer": "Energy use per km changed +27% (153 -> 194 Wh/km) between the previous and current window ending 2026-10-12. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 251% (0.55 -> 1.92 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 56.646800017915666,
+    "tier": "hard"
+  },
+  {
+    "cat": "battery_temp",
+    "q": "Did my battery ever get too hot?",
+    "intent": "battery_temp",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).",
+    "ms": 68.96239996422082,
+    "tier": "medium"
+  },
+  {
+    "cat": "battery_temp",
+    "q": "What's the hottest the pack has been?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 178.27809997834265,
+    "tier": "medium"
+  },
+  {
+    "cat": "battery_temp",
+    "q": "Battery got really warm at some point, when was that?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 71.495599928312,
+    "tier": "medium"
+  },
+  {
+    "cat": "battery_temp",
+    "q": "How hot did the battery get during the highway trip?",
+    "intent": "battery_temp",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).",
+    "ms": 54.84650004655123,
+    "tier": "medium"
+  },
+  {
+    "cat": "battery_temp",
+    "q": "Is battery temperature normal right now?",
+    "intent": "battery_temp",
+    "path": "template",
+    "outcome": "wrong",
+    "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).",
+    "ms": 66.51310005690902,
+    "tier": "medium"
+  },
+  {
+    "cat": "battery_temp",
+    "q": "Why did the battery warning come on?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 55.20449997857213,
+    "tier": "medium"
+  },
+  {
+    "cat": "soh",
+    "q": "Is my battery getting old?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 54.20330003835261,
+    "tier": "medium"
+  },
+  {
+    "cat": "soh",
+    "q": "How healthy is the battery?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 48.88789996039122,
+    "tier": "medium"
+  },
+  {
+    "cat": "soh",
+    "q": "How much capacity has the battery lost?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 68.20770003832877,
+    "tier": "medium"
+  },
+  {
+    "cat": "soh",
+    "q": "battery SoH?",
+    "intent": "soh",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%.",
+    "ms": 53.44309995416552,
+    "tier": "medium"
+  },
+  {
+    "cat": "adas",
+    "q": "Did the lane assist switch itself off yesterday?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 58.677599998191,
+    "tier": "medium"
+  },
+  {
+    "cat": "adas",
+    "q": "Why does the cruise control keep cutting out?",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s).",
+    "ms": 54.83459995593876,
+    "tier": "medium"
+  },
+  {
+    "cat": "adas",
+    "q": "Any times the car's self steering gave up this week?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 53.06529998779297,
+    "tier": "medium"
+  },
+  {
+    "cat": "adas",
+    "q": "How many times did ADAS turn off in the last 7 days?",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "9 ADAS disengagement event(s) between 2026-10-05 to 2026-10-12. ADAS handed control back 5 time(s) after driver steering input. ADAS reported a system fault 1 time(s). ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault.",
+    "ms": 50.171200069598854,
+    "tier": "medium"
+  },
+  {
+    "cat": "adas",
+    "q": "Was the camera blocked yesterday?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 48.17739990539849,
+    "tier": "medium"
+  },
+  {
+    "cat": "adas",
+    "q": "Show me driver assistance problems from yesterday",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.",
+    "ms": 61.592900077812374,
+    "tier": "medium"
+  },
+  {
+    "cat": "adas",
+    "q": "What made lane keeping stop working yesterday?",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "4 ADAS disengagement event(s) between 2026-10-11 to 2026-10-12. ADAS disengaged 2 time(s) because the camera view was obscured. This is a protective behavior, not a fault. ADAS disengaged 1 time(s) because lane markings were unclear. ADAS handed control back 1 time(s) after driver steering input.",
+    "ms": 143.91819993034005,
+    "tier": "medium"
+  },
+  {
+    "cat": "adas",
+    "q": "ADAS events two days ago",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "2 ADAS disengagement event(s) between 2026-10-10 to 2026-10-11. ADAS reported a system fault 1 time(s). ADAS handed control back 1 time(s) after driver steering input.",
+    "ms": 55.47739996109158,
+    "tier": "medium"
+  },
+  {
+    "cat": "dtc",
+    "q": "Any fault codes stored?",
+    "intent": "dtc_list",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "2 diagnostic trouble code event(s) in 2026-09-14 to 2026-10-12. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s).",
+    "ms": 51.593400072306395,
+    "tier": "medium"
+  },
+  {
+    "cat": "dtc",
+    "q": "What does the P0AFA code mean?",
+    "intent": "dtc_meaning",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "P0AFA indicates low voltage in the 14 V power module / DC-DC system. The DC-DC converter that charges the 12 V battery is the most common cause, and it can lead to a dead 12 V battery.",
+    "ms": 42.2584000043571,
+    "tier": "easy"
+  },
+  {
+    "cat": "dtc",
+    "q": "What is P0A80 and should I be worried?",
+    "intent": "dtc_meaning",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "P0A80 means 'replace hybrid/EV battery pack'. It is usually set when the voltage difference between battery cells or modules exceeds the standard, often due to one weak module. A module-level diagnosis is recommended before replacing the whole pack.",
+    "ms": 64.37919999007136,
+    "tier": "easy"
+  },
+  {
+    "cat": "dtc",
+    "q": "When did the battery pack code appear?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 51.71570007223636,
+    "tier": "medium"
+  },
+  {
+    "cat": "dtc",
+    "q": "Is the battery imbalanced?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 53.52439999114722,
+    "tier": "medium"
+  },
+  {
+    "cat": "dtc",
+    "q": "plz explain the p0a80 thing",
+    "intent": "dtc_meaning",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "P0A80 means 'replace hybrid/EV battery pack'. It is usually set when the voltage difference between battery cells or modules exceeds the standard, often due to one weak module. A module-level diagnosis is recommended before replacing the whole pack.",
+    "ms": 50.64989998936653,
+    "tier": "easy"
+  },
+  {
+    "cat": "12v",
+    "q": "Why did my dashboard light up with random warnings two days ago?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 63.052999903447926,
+    "tier": "medium"
+  },
+  {
+    "cat": "12v",
+    "q": "Is there a problem with the 12V battery?",
+    "intent": "low_voltage",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.",
+    "ms": 60.50999998115003,
+    "tier": "medium"
+  },
+  {
+    "cat": "12v",
+    "q": "Low voltage trouble recently?",
+    "intent": "low_voltage",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Minimum 12 V system voltage in 2026-09-14 to 2026-10-12: 11.02 V at 2026-10-10 10:21:20. 12 V system voltage stayed below 12.0 V for 44 min (minimum 11.0 V). Below about 11.5 V other modules may log false faults.",
+    "ms": 55.995300062932074,
+    "tier": "medium"
+  },
+  {
+    "cat": "12v",
+    "q": "What caused the electrical issues on Saturday?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 60.57410000357777,
+    "tier": "medium"
+  },
+  {
+    "cat": "tire",
+    "q": "Are my tyres properly inflated?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 60.398299945518374,
+    "tier": "medium"
+  },
+  {
+    "cat": "tire",
+    "q": "What's my tire pressure?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 45.41750007774681,
+    "tier": "medium"
+  },
+  {
+    "cat": "tire",
+    "q": "Do I have a slow puncture?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 55.42520002927631,
+    "tier": "medium"
+  },
+  {
+    "cat": "tire",
+    "q": "Why is tire pressure dropping?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 58.58259997330606,
+    "tier": "medium"
+  },
+  {
+    "cat": "tire",
+    "q": "tire presure low?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 58.6111000739038,
+    "tier": "medium"
+  },
+  {
+    "cat": "tire",
+    "q": "How worn are my tires?",
+    "intent": "tire",
+    "path": "template",
+    "outcome": "false_answer",
+    "answer": "Average tire pressure in 2026-10-09 to 2026-10-12: 29.5 PSI (recommended about 36 PSI). Tire pressure averaged 29.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 50.66179996356368,
+    "tier": "medium"
+  },
+  {
+    "cat": "date",
+    "q": "What happened on 26 September?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 56.32139998488128,
+    "tier": "medium"
+  },
+  {
+    "cat": "date",
+    "q": "Anything unusual last Saturday?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 68.2461999822408,
+    "tier": "medium"
+  },
+  {
+    "cat": "date",
+    "q": "Summarise the past 24 hours.",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 59.46400004904717,
+    "tier": "medium"
+  },
+  {
+    "cat": "faq",
+    "q": "What's regen braking?",
+    "intent": "unknown",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "Regenerative braking recovers part of the vehicle's kinetic energy as electricity while slowing down. It is most effective above about 30 km/h and is limited when the battery is cold.",
+    "ms": 42.32760006561875,
+    "tier": "easy"
+  },
+  {
+    "cat": "faq",
+    "q": "Define regenerative braking",
+    "intent": "unknown",
+    "path": "faq",
+    "outcome": "correct",
+    "answer": "Regenerative braking recovers part of the vehicle's kinetic energy as electricity while slowing down. It is most effective above about 30 km/h and is limited when the battery is cold.",
+    "ms": 57.78579995967448,
+    "tier": "easy"
+  },
+  {
+    "cat": "faq",
+    "q": "What temperature should my battery be at?",
+    "intent": "battery_temp",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).",
+    "ms": 63.11590003315359,
+    "tier": "medium"
+  },
+  {
+    "cat": "faq",
+    "q": "What is a DTC?",
+    "intent": "dtc_list",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "2 diagnostic trouble code event(s) in 2026-09-14 to 2026-10-12. DTC P0A80 was logged 1 time(s). DTC P0AFA was logged 1 time(s).",
+    "ms": 53.60340001061559,
+    "tier": "medium"
+  },
+  {
+    "cat": "faq",
+    "q": "What does ADAS stand for?",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s).",
+    "ms": 54.613700020127,
+    "tier": "medium"
+  },
+  {
+    "cat": "faq",
+    "q": "What is state of health?",
+    "intent": "soh",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Battery state of health in 2026-09-14 to 2026-10-12: from 96.0% to 95.7%. State of health moved from 96.0% to 95.7%.",
+    "ms": 61.400100006721914,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "How's the weather going to be tomorrow?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 55.06740009877831,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "Call my wife",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 52.57519998122007,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "Navigate to the nearest charging station",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 66.16849999409169,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "What's the best EV on the market?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 55.64319994300604,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "Turn up the AC",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 60.178699903190136,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "Open the trunk",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 54.37460006214678,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "How many people live in Chennai?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 57.51610000152141,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "How long did my last charge take?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 55.190299986861646,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "What's my charging speed?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 63.66679992061108,
+    "tier": "medium"
+  },
+  {
+    "cat": "abstain",
+    "q": "Who is the president?",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 58.09469998348504,
+    "tier": "medium"
+  },
+  {
+    "cat": "messy",
+    "q": "battery??",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 52.16740001924336,
+    "tier": "medium"
+  },
+  {
+    "cat": "messy",
+    "q": "range",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 51.18519999086857,
+    "tier": "medium"
+  },
+  {
+    "cat": "messy",
+    "q": "adas",
+    "intent": "adas_events",
+    "path": "template",
+    "outcome": "wrong",
+    "answer": "23 ADAS disengagement event(s) between 2026-09-14 to 2026-10-12. ADAS handed control back 17 time(s) after driver steering input. ADAS disengaged 3 time(s) because lane markings were unclear. ADAS reported a system fault 1 time(s).",
+    "ms": 50.237699993886054,
+    "tier": "medium"
+  },
+  {
+    "cat": "messy",
+    "q": "wats wrong with my car",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 74.87560005392879,
+    "tier": "medium"
+  },
+  {
+    "cat": "messy",
+    "q": "why car slow",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "correct",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 55.65460002981126,
+    "tier": "medium"
+  },
+  {
+    "cat": "messy",
+    "q": "WHY IS MY RANGE SO BAD",
+    "intent": "range_drop",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Energy use per km changed +27% (153 -> 194 Wh/km) between the previous and current window ending 2026-10-12. Average ambient temperature fell by 7.4 C (15.5 -> 8.0 C). Cold weather typically costs roughly 10-30% of range. Average HVAC power rose 251% (0.55 -> 1.92 kW). Tire pressure averaged 32.5 PSI (was 36.0 PSI). Low pressure increases energy use.",
+    "ms": 54.62499998975545,
+    "tier": "hard"
+  },
+  {
+    "cat": "messy",
+    "q": "is everything ok with the car??",
+    "intent": "unknown",
+    "path": "abstain",
+    "outcome": "abstained",
+    "answer": "I don't have enough data to answer that.",
+    "ms": 56.36620009317994,
+    "tier": "medium"
+  },
+  {
+    "cat": "messy",
+    "q": "tell me about the battery overheating thing",
+    "intent": "battery_temp",
+    "path": "template",
+    "outcome": "correct",
+    "answer": "Maximum battery temperature in 2026-09-14 to 2026-10-12: 47.5 C at 2026-09-26 15:28:30. Battery temperature stayed above 45 C for 17 min (peak 47.5 C).",
+    "ms": 61.69660005252808,
+    "tier": "medium"
+  }
+]

@@ -1,0 +1,26 @@
+# Curated static-knowledge answers (instant path). Anything data-dependent goes through the live pipeline.
+faq:
+  - q: "What does P0A80 mean?"
+    codes: [P0A80]
+    a: "P0A80 means 'replace hybrid/EV battery pack'. It is usually set when the voltage difference between battery cells or modules exceeds the standard, often due to one weak module. A module-level diagnosis is recommended before replacing the whole pack."
+  - q: "What does P0AFA mean?"
+    codes: [P0AFA]
+    a: "P0AFA indicates low voltage in the 14 V power module / DC-DC system. The DC-DC converter that charges the 12 V battery is the most common cause, and it can lead to a dead 12 V battery."
+  - q: "What is an ADAS disengagement?"
+    a: "An ADAS disengagement is when a driver-assist feature such as lane keeping or adaptive cruise control switches off and hands control back to the driver. Common reasons are an obscured camera, unclear lane markings, or driver steering input."
+  - q: "What is regenerative braking?"
+    a: "Regenerative braking recovers part of the vehicle's kinetic energy as electricity while slowing down. It is most effective above about 30 km/h and is limited when the battery is cold."
+  - q: "What is battery state of health?"
+    a: "State of health (SoH) is the battery's remaining capacity compared with when it was new. It declines slowly with age and charge cycles."
+  - q: "What is a safe battery temperature range?"
+    a: "Most EV packs perform and age best at roughly 15 to 35 C. Staying below about 45 C is commonly advised to limit stress and risk. The exact limits are set by the manufacturer's battery management system."
+  - q: "What does SoH mean?"
+    a: "State of health (SoH) is the battery's remaining capacity compared with when it was new. It declines slowly with age and charge cycles."
+  - q: "What does SoC mean?"
+    a: "State of charge (SoC) is how full the battery is right now, as a percentage."
+  - q: "What is state of charge?"
+    a: "State of charge (SoC) is how full the battery is right now, as a percentage."
+  - q: "What does regen mean?"
+    a: "Regen is regenerative braking: the motor recovers part of the car's kinetic energy as electricity while slowing down."
+  - q: "What does DTC stand for?"
+    a: "DTC means diagnostic trouble code: a standard code the car stores when a system reports a fault."

@@ -1,0 +1,454 @@
+{
+ "qwen2.5:0.5b": {
+  "accuracy": 0.25,
+  "n": 36,
+  "ms_p50": 2260.187100037001,
+  "ms_p95": 2381.167700048536,
+  "misses": [
+   [
+    "anything odd with the car this week",
+    "overview",
+    "out_of_scope"
+   ],
+   [
+    "a light flashed on the dash earlier what was that",
+    "overview",
+    null
+   ],
+   [
+    "give me a quick health check",
+    "overview",
+    "range_drop"
+   ],
+   [
+    "how did my commute go this week",
+    "trip_summary",
+    "overview"
+   ],
+   [
+    "how many miles did i do last week",
+    "trip_summary",
+    "overview"
+   ],
+   [
+    "sum up my drives for me",
+    "trip_summary",
+    "overview"
+   ],
+   [
+    "is the battery running hot",
+    "battery_temp",
+    "range_drop"
+   ],
+   [
+    "you feel like you are cooking inside",
+    "battery_temp",
+    "range_drop"
+   ],
+   [
+    "how warm did the pack get yesterday",
+    "battery_temp",
+    null
+   ],
+   [
+    "why did the warning come on at the highway",
+    "before_warning",
+    "out_of_scope"
+   ],
+   [
+    "what led to the overheating alert",
+    "before_warning",
+    "out_of_scope"
+   ],
+   [
+    "did cruise assist quit on me",
+    "adas_events",
+    "out_of_scope"
+   ],
+   [
+    "lane keeping keeps switching off whats up",
+    "adas_events",
+    "out_of_scope"
+   ],
+   [
+    "are my tyres okay",
+    "tire",
+    "low_voltage"
+   ],
+   [
+    "one of the wheels looks soft",
+    "tire",
+    "range_drop"
+   ],
+   [
+    "any error codes stored",
+    "dtc_list",
+    "out_of_scope"
+   ],
+   [
+    "what codes has it thrown",
+    "dtc_list",
+    null
+   ],
+   [
+    "is the little battery fine",
+    "low_voltage",
+    "range_drop"
+   ],
+   [
+    "how worn out is the main battery",
+    "soh",
+    "range_drop"
+   ],
+   [
+    "has the battery lost capacity",
+    "soh",
+    "range_drop"
+   ],
+   [
+    "is it worse in town or on the motorway",
+    "compare_city_hwy",
+    "drop_date"
+   ],
+   [
+    "which day did the efficiency fall off",
+    "drop_date",
+    "out_of_scope"
+   ],
+   [
+    "what is the top speed i reached",
+    "signal_lookup",
+    "range_drop"
+   ],
+   [
+    "what's the odometer say",
+    "signal_lookup",
+    "range_drop"
+   ],
+   [
+    "play something upbeat",
+    "out_of_scope",
+    null
+   ],
+   [
+    "who won the game last night",
+    "out_of_scope",
+    "range_drop"
+   ],
+   [
+    "the thing with the stuff",
+    "vague",
+    "range_drop"
+   ]
+  ]
+ },
+ "qwen2.5:1.5b": {
+  "accuracy": 0.5277777777777778,
+  "n": 36,
+  "ms_p50": 2414.3148500006646,
+  "ms_p95": 2456.3480999786407,
+  "misses": [
+   [
+    "a light flashed on the dash earlier what was that",
+    "overview",
+    "before_warning"
+   ],
+   [
+    "is the battery running hot",
+    "battery_temp",
+    "before_warning"
+   ],
+   [
+    "you feel like you are cooking inside",
+    "battery_temp",
+    "range_drop"
+   ],
+   [
+    "how warm did the pack get yesterday",
+    "battery_temp",
+    "before_warning"
+   ],
+   [
+    "did cruise assist quit on me",
+    "adas_events",
+    "before_warning"
+   ],
+   [
+    "are my tyres okay",
+    "tire",
+    "overview"
+   ],
+   [
+    "is the little battery fine",
+    "low_voltage",
+    "overview"
+   ],
+   [
+    "how worn out is the main battery",
+    "soh",
+    "range_drop"
+   ],
+   [
+    "has the battery lost capacity",
+    "soh",
+    "range_drop"
+   ],
+   [
+    "is it worse in town or on the motorway",
+    "compare_city_hwy",
+    "trip_summary"
+   ],
+   [
+    "what is the top speed i reached",
+    "signal_lookup",
+    "trip_summary"
+   ],
+   [
+    "what's the odometer say",
+    "signal_lookup",
+    "overview"
+   ],
+   [
+    "play something upbeat",
+    "out_of_scope",
+    "overview"
+   ],
+   [
+    "find me a pizza place nearby",
+    "out_of_scope",
+    "overview"
+   ],
+   [
+    "whats the weather going to be like",
+    "out_of_scope",
+    "overview"
+   ],
+   [
+    "who won the game last night",
+    "out_of_scope",
+    "overview"
+   ],
+   [
+    "the thing with the stuff",
+    "vague",
+    "range_drop"
+   ]
+  ]
+ },
+ "llama3.2:1b": {
+  "accuracy": 0.16666666666666666,
+  "n": 36,
+  "ms_p50": 2466.5484000579454,
+  "ms_p95": 2715.9415999194607,
+  "misses": [
+   [
+    "my range is way lower than it used to be",
+    "range_drop",
+    "low_voltage"
+   ],
+   [
+    "how come i dont get as many miles per charge anymore",
+    "range_drop",
+    "battery_temp"
+   ],
+   [
+    "is the winter making my car worse",
+    "range_drop",
+    "battery_temp"
+   ],
+   [
+    "why's it guzzling so much juice lately",
+    "range_drop",
+    "low_voltage"
+   ],
+   [
+    "the heater is killing my distance isnt it",
+    "range_drop",
+    "low_voltage"
+   ],
+   [
+    "anything odd with the car this week",
+    "overview",
+    "low_voltage"
+   ],
+   [
+    "is the car good to go for a road trip",
+    "overview",
+    "battery_temp"
+   ],
+   [
+    "a light flashed on the dash earlier what was that",
+    "overview",
+    "signal_lookup"
+   ],
+   [
+    "give me a quick health check",
+    "overview",
+    "battery_temp"
+   ],
+   [
+    "sum up my drives for me",
+    "trip_summary",
+    "range_drop"
+   ],
+   [
+    "you feel like you are cooking inside",
+    "battery_temp",
+    "low_voltage"
+   ],
+   [
+    "why did the warning come on at the highway",
+    "before_warning",
+    "range_drop"
+   ],
+   [
+    "what led to the overheating alert",
+    "before_warning",
+    "battery_temp"
+   ],
+   [
+    "did cruise assist quit on me",
+    "adas_events",
+    "low_voltage"
+   ],
+   [
+    "lane keeping keeps switching off whats up",
+    "adas_events",
+    "low_voltage"
+   ],
+   [
+    "are my tyres okay",
+    "tire",
+    "low_voltage"
+   ],
+   [
+    "one of the wheels looks soft",
+    "tire",
+    "low_voltage"
+   ],
+   [
+    "any error codes stored",
+    "dtc_list",
+    "battery_temp"
+   ],
+   [
+    "what codes has it thrown",
+    "dtc_list",
+    "range_drop"
+   ],
+   [
+    "how worn out is the main battery",
+    "soh",
+    "battery_temp"
+   ],
+   [
+    "has the battery lost capacity",
+    "soh",
+    "battery_temp"
+   ],
+   [
+    "is it worse in town or on the motorway",
+    "compare_city_hwy",
+    "low_voltage"
+   ],
+   [
+    "which day did the efficiency fall off",
+    "drop_date",
+    "trip_summary"
+   ],
+   [
+    "what is the top speed i reached",
+    "signal_lookup",
+    "trip_summary"
+   ],
+   [
+    "what's the odometer say",
+    "signal_lookup",
+    "range_drop"
+   ],
+   [
+    "play something upbeat",
+    "out_of_scope",
+    null
+   ],
+   [
+    "find me a pizza place nearby",
+    "out_of_scope",
+    null
+   ],
+   [
+    "whats the weather going to be like",
+    "out_of_scope",
+    null
+   ],
+   [
+    "who won the game last night",
+    "out_of_scope",
+    "trip_summary"
+   ],
+   [
+    "the thing with the stuff",
+    "vague",
+    "low_voltage"
+   ]
+  ]
+ },
+ "qwen3:1.7b": {
+  "accuracy": 0.7222222222222222,
+  "n": 36,
+  "ms_p50": 2578.2591999159195,
+  "ms_p95": 2882.815200020559,
+  "misses": [
+   [
+    "is the winter making my car worse",
+    "range_drop",
+    "vague"
+   ],
+   [
+    "why's it guzzling so much juice lately",
+    "range_drop",
+    "vague"
+   ],
+   [
+    "anything odd with the car this week",
+    "overview",
+    "vague"
+   ],
+   [
+    "a light flashed on the dash earlier what was that",
+    "overview",
+    "vague"
+   ],
+   [
+    "you feel like you are cooking inside",
+    "battery_temp",
+    "vague"
+   ],
+   [
+    "how warm did the pack get yesterday",
+    "battery_temp",
+    "vague"
+   ],
+   [
+    "is the little battery fine",
+    "low_voltage",
+    "vague"
+   ],
+   [
+    "is it worse in town or on the motorway",
+    "compare_city_hwy",
+    "vague"
+   ],
+   [
+    "what is the top speed i reached",
+    "signal_lookup",
+    "vague"
+   ],
+   [
+    "what's the odometer say",
+    "signal_lookup",
+    "vague"
+   ]
+  ]
+ }
+}

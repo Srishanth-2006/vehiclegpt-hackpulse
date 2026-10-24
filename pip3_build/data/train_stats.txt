@@ -1,0 +1,59 @@
+training rows 1977 (before dedup 2291, dropped as too close to an evaluation question 185, exact duplicates 129)
+dedup threshold cosine >= 0.88 against 371 evaluation texts/pieces
+range_drop         {'seed': 26, 'aug': 70, 'para': 28, 'para_aug': 23}
+overview           {'seed': 23, 'aug': 67, 'para': 24, 'para_aug': 23}
+trip_summary       {'aug': 57, 'seed': 16, 'para': 25, 'para_aug': 24}
+battery_temp       {'aug': 58, 'seed': 17, 'para': 26, 'para_aug': 27}
+before_warning     {'seed': 24, 'aug': 68, 'para': 26, 'para_aug': 25}
+adas_events        {'seed': 21, 'aug': 62, 'para': 21, 'para_aug': 20}
+tire               {'aug': 55, 'seed': 17, 'para_aug': 20, 'para': 22}
+low_voltage        {'aug': 62, 'seed': 22, 'para': 21, 'para_aug': 19}
+dtc_list           {'seed': 24, 'aug': 65, 'para': 22, 'para_aug': 21}
+soh                {'seed': 21, 'aug': 61, 'para': 25, 'para_aug': 21}
+compare_city_hwy   {'seed': 23, 'aug': 68, 'para': 20, 'para_aug': 19}
+drop_date          {'seed': 25, 'aug': 70, 'para': 22, 'para_aug': 21}
+signal_lookup      {'aug': 110, 'seed': 33}
+out_of_scope       {'aug': 89, 'seed': 32, 'para': 30, 'para_aug': 29}
+unclear            {'seed': 25, 'aug': 62}
+
+dropped examples (text, max cosine):
+('anything wrong I should know about', 0.96)
+('hey, anything wrong I shold know about', 0.9)
+('did anything unusual happen recently', 0.88)
+('how did my driving go this week', 0.97)
+('um how did my driving go this week', 0.97)
+('how far did I drive last week', 0.91)
+('how far did i drive last week', 0.91)
+('how efficient was my driving over the past seven days', 0.9)
+('quick question: how efficient was my driving over the past seven days if you can', 0.9)
+('was I easy on the energy this week', 0.9)
+('Was I easy on the energy this week?', 0.9)
+('how was my driving style lately', 0.9)
+('bro how was my driving style lately', 0.9)
+('hi there how was my driving style lately', 0.89)
+('Listen, how was my driving style lately?', 0.89)
+('review my driving for the last two weeks', 0.91)
+('um review my driving for the last two weeks', 0.9)
+('review my driving for the last two weeks asap', 0.9)
+('quick question: review my driving for the last two weeks', 0.91)
+('can you tell me how my week of driving looked', 0.94)
+('bro can you tell me how my week of driving looked please', 0.94)
+('quick question: can you tell me how my week of driving looked', 0.94)
+('give feedback on how I drove recently', 0.88)
+('quick question: how did the daily commute go', 0.88)
+('rate my driving this week', 0.92)
+("It's freezing today. rate my driving this week", 0.89)
+('rate my driving this week asap', 0.91)
+('is the battery getting too hot', 0.9)
+('um is the battery getting too hot please', 0.91)
+('is the battery getting too hot please', 0.91)
+('how hot did the battery get yesterday', 0.92)
+('how hot did the battery get yesterday asap', 0.92)
+('listen, how hot did the battery get yesterday', 0.91)
+('the battery felt really warm after the highway, is that normal', 0.91)
+('um, the battery felt really warm after the highway, is that normal', 0.91)
+('ok so show me battery temperature histroy', 0.88)
+('battery temperature seems high lately can you check asap', 0.88)
+('what was the peak battery temperature this week', 0.91)
+('please, what was the peak battery temperature this week', 0.92)
+("I'm running late. what was the peak battery temperature this week thanks?", 0.89)

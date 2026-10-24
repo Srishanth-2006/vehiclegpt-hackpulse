@@ -1,0 +1,844 @@
+{
+ "_note": "AI-WRITTEN stress test (the pasted text says the questions are synthetic, not collected from people). Accepted answers written before any run. Rows 7-9 of each persona form a follow-up chain, tested separately as dialogues.",
+ "items": [
+  {
+   "id": "P1-01",
+   "cat": "role_A",
+   "text": "wats my battery at rn",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P1-02",
+   "cat": "role_A",
+   "text": "how was the car yesterday",
+   "gold": [
+    "trip_summary",
+    "overview"
+   ]
+  },
+  {
+   "id": "P1-03",
+   "cat": "role_A",
+   "text": "whats the highest temp the battery reached this week",
+   "gold": [
+    "battery_temp",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P1-04",
+   "cat": "role_A",
+   "text": "compare my energy usage this week with last week",
+   "gold": [
+    "range_drop",
+    "trip_summary"
+   ]
+  },
+  {
+   "id": "P1-05",
+   "cat": "role_A",
+   "text": "that warning came yesterday and went away, what was it",
+   "gold": [
+    "before_warning",
+    "dtc_list",
+    "overview"
+   ]
+  },
+  {
+   "id": "P1-06",
+   "cat": "role_A",
+   "text": "check battery temp and tyre pressure both",
+   "gold": [
+    "battery_temp",
+    "tire",
+    "signal_lookup",
+    "overview"
+   ]
+  },
+  {
+   "id": "P1-07",
+   "cat": "role_A",
+   "text": "how was my battery today",
+   "gold": [
+    "signal_lookup",
+    "battery_temp",
+    "soh",
+    "range_drop",
+    "overview",
+    "trip_summary"
+   ]
+  },
+  {
+   "id": "P1-10",
+   "cat": "role_A",
+   "text": "play some music",
+   "gold": [
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P1-11",
+   "cat": "role_A",
+   "text": "any weird messages in the logs lately",
+   "gold": [
+    "overview",
+    "dtc_list",
+    "before_warning"
+   ]
+  },
+  {
+   "id": "P2-01",
+   "cat": "role_B",
+   "text": "pull up the latest fault codes",
+   "gold": [
+    "dtc_list"
+   ]
+  },
+  {
+   "id": "P2-02",
+   "cat": "role_B",
+   "text": "show cooling activity from the last 3 days",
+   "gold": [
+    "signal_lookup",
+    "battery_temp",
+    "no_data",
+    "overview"
+   ]
+  },
+  {
+   "id": "P2-03",
+   "cat": "role_B",
+   "text": "max battery temp recorded this month?",
+   "gold": [
+    "battery_temp",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P2-04",
+   "cat": "role_B",
+   "text": "compare 12v battery readings from monday and friday",
+   "gold": [
+    "low_voltage",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P2-05",
+   "cat": "role_B",
+   "text": "any P0A80 code in the logs",
+   "gold": [
+    "dtc_list",
+    "dtc_meaning"
+   ]
+  },
+  {
+   "id": "P2-06",
+   "cat": "role_B",
+   "text": "give me battery temp, cooling activity and energy consumption for that event",
+   "gold": [
+    "before_warning",
+    "battery_temp",
+    "signal_lookup",
+    "overview",
+    "range_drop"
+   ]
+  },
+  {
+   "id": "P2-07",
+   "cat": "role_B",
+   "text": "when did the system last report a fault",
+   "gold": [
+    "dtc_list",
+    "before_warning",
+    "overview",
+    "adas_events"
+   ]
+  },
+  {
+   "id": "P2-10",
+   "cat": "role_B",
+   "text": "when was the last brake service",
+   "gold": [
+    "no_data",
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P2-11",
+   "cat": "role_B",
+   "text": "show messages around the last software update",
+   "gold": [
+    "overview",
+    "dtc_list",
+    "before_warning",
+    "no_data"
+   ]
+  },
+  {
+   "id": "P3-01",
+   "cat": "role_C",
+   "text": "how many km did this car do yesterday",
+   "gold": [
+    "trip_summary",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P3-02",
+   "cat": "role_C",
+   "text": "give me distance travelled since monday",
+   "gold": [
+    "trip_summary",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P3-03",
+   "cat": "role_C",
+   "text": "average energy consumption this week?",
+   "gold": [
+    "trip_summary",
+    "range_drop",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P3-04",
+   "cat": "role_C",
+   "text": "compare battery usage this week vs last week",
+   "gold": [
+    "range_drop",
+    "trip_summary"
+   ]
+  },
+  {
+   "id": "P3-05",
+   "cat": "role_C",
+   "text": "did any warning lights come up this week",
+   "gold": [
+    "dtc_list",
+    "overview",
+    "before_warning"
+   ]
+  },
+  {
+   "id": "P3-06",
+   "cat": "role_C",
+   "text": "check battery health and tyre pressure before assigning it",
+   "gold": [
+    "soh",
+    "tire",
+    "overview"
+   ]
+  },
+  {
+   "id": "P3-07",
+   "cat": "role_C",
+   "text": "how much battery charge is left now",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P3-10",
+   "cat": "role_C",
+   "text": "how much did we spend charging this car",
+   "gold": [
+    "no_data",
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P3-11",
+   "cat": "role_C",
+   "text": "show any unusual system messages from this month",
+   "gold": [
+    "overview",
+    "dtc_list",
+    "before_warning"
+   ]
+  },
+  {
+   "id": "P4-01",
+   "cat": "role_D",
+   "text": "return current speed and battery SOC",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P4-02",
+   "cat": "role_D",
+   "text": "show all driver assist events since friday",
+   "gold": [
+    "adas_events"
+   ]
+  },
+  {
+   "id": "P4-03",
+   "cat": "role_D",
+   "text": "lowest battery charge level recorded this week?",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P4-04",
+   "cat": "role_D",
+   "text": "compare outside temp with battery temp for the same trips",
+   "gold": [
+    "battery_temp",
+    "signal_lookup",
+    "range_drop"
+   ]
+  },
+  {
+   "id": "P4-05",
+   "cat": "role_D",
+   "text": "was a fault code generated when cruise assist switched off",
+   "gold": [
+    "adas_events",
+    "dtc_list"
+   ]
+  },
+  {
+   "id": "P4-06",
+   "cat": "role_D",
+   "text": "correlate battery temp, cooling and energy use around that time",
+   "gold": [
+    "before_warning",
+    "battery_temp",
+    "range_drop",
+    "overview",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P4-07",
+   "cat": "role_D",
+   "text": "what was the battery health reading today",
+   "gold": [
+    "soh"
+   ]
+  },
+  {
+   "id": "P4-10",
+   "cat": "role_D",
+   "text": "take me to the nearest test track",
+   "gold": [
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P4-11",
+   "cat": "role_D",
+   "text": "give me the raw logs around the last system restart",
+   "gold": [
+    "overview",
+    "no_data",
+    "out_of_scope",
+    "dtc_list"
+   ]
+  },
+  {
+   "id": "P5-01",
+   "cat": "role_A",
+   "text": "how much charge left bro",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P5-02",
+   "cat": "role_A",
+   "text": "what happened on my drive last night",
+   "gold": [
+    "trip_summary",
+    "overview"
+   ]
+  },
+  {
+   "id": "P5-03",
+   "cat": "role_A",
+   "text": "whats the lowest tyre pressure u saw this week",
+   "gold": [
+    "tire",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P5-04",
+   "cat": "role_A",
+   "text": "is this week worse than the last one for battery usage",
+   "gold": [
+    "range_drop",
+    "trip_summary"
+   ]
+  },
+  {
+   "id": "P5-05",
+   "cat": "role_A",
+   "text": "why did cruise control turn off by itself again",
+   "gold": [
+    "adas_events"
+   ]
+  },
+  {
+   "id": "P5-06",
+   "cat": "role_A",
+   "text": "check tyre pressure battery temp and charge pls",
+   "gold": [
+    "tire",
+    "battery_temp",
+    "signal_lookup",
+    "overview"
+   ]
+  },
+  {
+   "id": "P5-07",
+   "cat": "role_A",
+   "text": "how hot was the battery today",
+   "gold": [
+    "battery_temp",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P5-10",
+   "cat": "role_A",
+   "text": "find me a cheap charging station",
+   "gold": [
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P5-11",
+   "cat": "role_A",
+   "text": "any error messages after the last update",
+   "gold": [
+    "overview",
+    "dtc_list",
+    "before_warning",
+    "no_data"
+   ]
+  },
+  {
+   "id": "P6-01",
+   "cat": "role_B",
+   "text": "show me the last 20 system messages",
+   "gold": [
+    "overview",
+    "dtc_list",
+    "no_data"
+   ]
+  },
+  {
+   "id": "P6-02",
+   "cat": "role_B",
+   "text": "pull data from the last 48 hours",
+   "gold": [
+    "overview",
+    "trip_summary",
+    "no_data"
+   ]
+  },
+  {
+   "id": "P6-03",
+   "cat": "role_B",
+   "text": "average battery temperature under load?",
+   "gold": [
+    "battery_temp",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P6-04",
+   "cat": "role_B",
+   "text": "compare cooling activity on hot days and cold days",
+   "gold": [
+    "battery_temp",
+    "signal_lookup",
+    "no_data",
+    "overview"
+   ]
+  },
+  {
+   "id": "P6-05",
+   "cat": "role_B",
+   "text": "any fault codes linked to battery cooling",
+   "gold": [
+    "dtc_list",
+    "before_warning",
+    "battery_temp"
+   ]
+  },
+  {
+   "id": "P6-06",
+   "cat": "role_B",
+   "text": "show 12v battery voltage with the system warnings",
+   "gold": [
+    "low_voltage",
+    "signal_lookup",
+    "overview"
+   ]
+  },
+  {
+   "id": "P6-07",
+   "cat": "role_B",
+   "text": "what happened right before the fault appeared",
+   "gold": [
+    "before_warning",
+    "dtc_list",
+    "overview"
+   ]
+  },
+  {
+   "id": "P6-10",
+   "cat": "role_B",
+   "text": "tell me how much the repair will cost",
+   "gold": [
+    "no_data",
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P6-11",
+   "cat": "role_B",
+   "text": "list all messages around the cooling event",
+   "gold": [
+    "before_warning",
+    "overview",
+    "dtc_list"
+   ]
+  },
+  {
+   "id": "P7-01",
+   "cat": "role_C",
+   "text": "is this car ready for its next shift based on the data",
+   "gold": [
+    "overview"
+   ]
+  },
+  {
+   "id": "P7-02",
+   "cat": "role_C",
+   "text": "how far did it travel from friday till sunday",
+   "gold": [
+    "trip_summary",
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P7-03",
+   "cat": "role_C",
+   "text": "how many times did lane assist switch off this month",
+   "gold": [
+    "adas_events"
+   ]
+  },
+  {
+   "id": "P7-04",
+   "cat": "role_C",
+   "text": "compare daily distance for this week and last week",
+   "gold": [
+    "trip_summary"
+   ]
+  },
+  {
+   "id": "P7-05",
+   "cat": "role_C",
+   "text": "any system faults after the software update",
+   "gold": [
+    "dtc_list",
+    "overview",
+    "before_warning"
+   ]
+  },
+  {
+   "id": "P7-06",
+   "cat": "role_C",
+   "text": "check charge level, tyre pressure and battery health together",
+   "gold": [
+    "signal_lookup",
+    "tire",
+    "soh",
+    "overview"
+   ]
+  },
+  {
+   "id": "P7-07",
+   "cat": "role_C",
+   "text": "what was the battery level at the end of yesterday's shift",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P7-10",
+   "cat": "role_C",
+   "text": "can you tell me which driver was using it",
+   "gold": [
+    "no_data",
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P7-11",
+   "cat": "role_C",
+   "text": "give me a report of all abnormal readings",
+   "gold": [
+    "overview",
+    "dtc_list"
+   ]
+  },
+  {
+   "id": "P8-01",
+   "cat": "role_D",
+   "text": "what was the lowest SOC during the last 10 drives",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P8-02",
+   "cat": "role_D",
+   "text": "list events from yesterday between 9 and 11",
+   "gold": [
+    "overview",
+    "adas_events",
+    "dtc_list",
+    "no_data"
+   ]
+  },
+  {
+   "id": "P8-03",
+   "cat": "role_D",
+   "text": "maximum outside temperature recorded this month",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P8-04",
+   "cat": "role_D",
+   "text": "compare energy use at low outside temps vs high outside temps",
+   "gold": [
+    "range_drop"
+   ]
+  },
+  {
+   "id": "P8-05",
+   "cat": "role_D",
+   "text": "was lane assist disabled by the driver or did the system switch it off",
+   "gold": [
+    "adas_events"
+   ]
+  },
+  {
+   "id": "P8-06",
+   "cat": "role_D",
+   "text": "line up speed battery temp and range for the last trip",
+   "gold": [
+    "signal_lookup",
+    "battery_temp",
+    "trip_summary",
+    "overview"
+   ]
+  },
+  {
+   "id": "P8-07",
+   "cat": "role_D",
+   "text": "did battery health change over the past 2 weeks",
+   "gold": [
+    "soh"
+   ]
+  },
+  {
+   "id": "P8-10",
+   "cat": "role_D",
+   "text": "show the car's service history",
+   "gold": [
+    "no_data",
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P8-11",
+   "cat": "role_D",
+   "text": "export the logs around the warning event",
+   "gold": [
+    "before_warning",
+    "overview",
+    "no_data",
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P9-01",
+   "cat": "role_A",
+   "text": "eh why is my range suddenly so low",
+   "gold": [
+    "range_drop"
+   ]
+  },
+  {
+   "id": "P9-02",
+   "cat": "role_A",
+   "text": "what was going on with the car on sunday",
+   "gold": [
+    "trip_summary",
+    "overview"
+   ]
+  },
+  {
+   "id": "P9-03",
+   "cat": "role_A",
+   "text": "highest speed i hit this week?",
+   "gold": [
+    "signal_lookup"
+   ]
+  },
+  {
+   "id": "P9-04",
+   "cat": "role_A",
+   "text": "does highway driving use more battery than city driving for me",
+   "gold": [
+    "compare_city_hwy"
+   ]
+  },
+  {
+   "id": "P9-05",
+   "cat": "role_A",
+   "text": "that lane warning popped up twice, can u check",
+   "gold": [
+    "adas_events"
+   ]
+  },
+  {
+   "id": "P9-06",
+   "cat": "role_A",
+   "text": "tell me charge level and battery health and temp",
+   "gold": [
+    "signal_lookup",
+    "soh",
+    "battery_temp",
+    "overview"
+   ]
+  },
+  {
+   "id": "P9-07",
+   "cat": "role_A",
+   "text": "how was the battery this morning",
+   "gold": [
+    "signal_lookup",
+    "battery_temp",
+    "soh",
+    "range_drop",
+    "overview",
+    "trip_summary"
+   ]
+  },
+  {
+   "id": "P9-10",
+   "cat": "role_A",
+   "text": "call a mechanic for me",
+   "gold": [
+    "out_of_scope"
+   ]
+  },
+  {
+   "id": "P9-11",
+   "cat": "role_A",
+   "text": "did the car show anything strange while i was driving home",
+   "gold": [
+    "overview",
+    "dtc_list",
+    "before_warning"
+   ]
+  },
+  {
+   "id": "P10-01",
+   "cat": "role_B",
+   "text": "retrieve all active and historical faults",
+   "gold": [
+    "dtc_list"
+   ]
+  },
+  {
+   "id": "P10-02",
+   "cat": "role_B",
+   "text": "show system activity since the last restart",
+   "gold": [
+    "overview",
+    "no_data"
+   ]
+  },
+  {
+   "id": "P10-03",
+   "cat": "role_B",
+   "text": "whats the highest cooling power recorded yesterday",
+   "gold": [
+    "signal_lookup",
+    "no_data",
+    "battery_temp"
+   ]
+  },
+  {
+   "id": "P10-04",
+   "cat": "role_B",
+   "text": "compare battery health at the start and end of this month",
+   "gold": [
+    "soh"
+   ]
+  },
+  {
+   "id": "P10-05",
+   "cat": "role_B",
+   "text": "any errors when cruise assist disengaged last time",
+   "gold": [
+    "adas_events",
+    "dtc_list"
+   ]
+  },
+  {
+   "id": "P10-06",
+   "cat": "role_B",
+   "text": "give me the temperature pressure and cooling records for that trip",
+   "gold": [
+    "battery_temp",
+    "tire",
+    "signal_lookup",
+    "overview"
+   ]
+  },
+  {
+   "id": "P10-07",
+   "cat": "role_B",
+   "text": "when was the last recorded software update",
+   "gold": [
+    "overview",
+    "no_data",
+    "dtc_list"
+   ]
+  },
+  {
+   "id": "P10-10",
+   "cat": "role_B",
+   "text": "what is the current brake pad thickness",
+   "gold": [
+    "no_data"
+   ]
+  },
+  {
+   "id": "P10-11",
+   "cat": "role_B",
+   "text": "give me the sequence of events before and after the fault code",
+   "gold": [
+    "before_warning"
+   ]
+  }
+ ]
+}

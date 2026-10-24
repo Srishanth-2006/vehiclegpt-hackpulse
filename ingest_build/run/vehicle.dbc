@@ -1,0 +1,74 @@
+VERSION ""
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: 
+
+
+BO_ 256 DriveState: 8 VCU
+ SG_ TripId : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Odometer : 16|32@1+ (0.01,0) [0.0|42949672.95] "km" Vector__XXX
+ SG_ Speed : 0|16@1+ (0.01,0) [0.0|655.35] "km/h" Vector__XXX
+
+BO_ 512 BmsState: 8 VCU
+ SG_ SoH : 48|16@1+ (0.01,0) [0.0|655.35] "%" Vector__XXX
+ SG_ PackCurrent : 32|16@1- (0.1,0) [-3276.8|3276.7000000000003] "A" Vector__XXX
+ SG_ PackTemp : 16|16@1- (0.01,0) [-327.68|327.67] "degC" Vector__XXX
+ SG_ SoC : 0|16@1+ (0.01,0) [0.0|655.35] "%" Vector__XXX
+
+BO_ 513 BmsHealth: 6 VCU
+ SG_ RegenPower : 32|16@1+ (0.1,0) [0.0|6553.5] "kW" Vector__XXX
+ SG_ CoolantFlow : 16|16@1+ (0.1,0) [0.0|6553.5] "L/min" Vector__XXX
+ SG_ CellDelta : 0|16@1+ (0.1,0) [0.0|6553.5] "mV" Vector__XXX
+
+BO_ 768 AuxPower: 4 VCU
+ SG_ Volt12 : 16|16@1+ (0.01,0) [0.0|655.35] "V" Vector__XXX
+ SG_ HvacPower : 0|16@1+ (0.01,0) [0.0|655.35] "kW" Vector__XXX
+
+BO_ 1280 Energy: 6 VCU
+ SG_ EstRange : 32|16@1+ (0.1,0) [0.0|6553.5] "km" Vector__XXX
+ SG_ DistStep : 16|16@1+ (0.0001,0) [0.0|6.5535000000000005] "km" Vector__XXX
+ SG_ EnergyStep : 0|16@1- (0.01,0) [-327.68|327.67] "Wh" Vector__XXX
+
+
+
+
+
+
+
+
+
+
+
+

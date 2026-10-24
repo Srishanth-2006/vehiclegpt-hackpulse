@@ -1,0 +1,10 @@
+DBC written: 5 messages, 15 signals -> vehicle.dbc
+traffic generated: CAN frames 45300, VHAL values 45300, SOME/IP notifications 30, UDS responses 2, log lines 49
+live CAN (virtual bus): 200/200 frames decoded to the original values
+live SOME/IP (UDP loopback): 30/30 notifications received and decoded identically, rejected 0
+telemetry: original 9060 rows, ingested 9060 rows, timestamps matched 9060
+telemetry max abs difference per column: all columns identical to 1e-6
+events: 32/32 identical (ingested has 32 rows)
+logs: 49/49 identical (ingested has 49 rows)
+findings (rule engine on the ingested telemetry): 39/39 identical (ingested has 39)
+assistant answers: 144/144 questions give exactly the same answer on the ingested database

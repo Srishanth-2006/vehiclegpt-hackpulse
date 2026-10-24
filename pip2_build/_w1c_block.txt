@@ -1,0 +1,257 @@
+    def _turn(self, sess, text, model, num_thread):
+        ql = normalize_q(text)
+        if sess.pending:
+            ov = self._resolve_reply(sess, ql, text)
+            if ov is not None:
+                pend, sess.pending = sess.pending, None
+                if ov == "menu":
+                    sess.clarifications = 0
+                    return self._menu_turn()
+                r = self.answer(pend["question"], model=model, num_thread=num_thread, override=ov, use_cache=False)
+                sess.clarifications = 0
+                self._remember(sess, r, pend["question"])
+                return self._wrap(r)
+            sess.pending = None  # not a reply: handle as a fresh question
+        fu = self._followup(sess, ql, text)
+        if fu is not None:
+            if fu.get("explain"):
+                return fu["explain"]
+            r = self.answer(fu["question"], model=model, num_thread=num_thread, override=fu["override"], use_cache=False)
+            self._remember(sess, r, fu["question"])
+            return self._wrap(r)
+        seg = self._segments(text)
+        if len(seg["asks"]) >= 2 or (seg["asks"] and seg["oos"]):
+            return self._multi(sess, text, seg["asks"], bool(seg["oos"]), model, num_thread)
+        return self._single(sess, text, model, num_thread)
+
+    def _single(self, sess, text, model, num_thread):
+        r = self.answer(text, model=model, num_thread=num_thread, use_cache=False)
+        if r.get("path") == "clarify":
+            sess.clarifications += 1
+            if sess.clarifications > MAX_REASKS:
+                sess.clarifications, sess.pending = 0, None
+                return self._menu_turn()
+            sess.pending = {"question": text, "clarify": r["clarify"], "frame": r.get("frame")}
+            return self._wrap(r)
+        sess.clarifications = 0
+        self._remember(sess, r, text)
+        out = self._wrap(r)
+        if r.get("path") in ("template", "slm", "cache"):
+            extra = [msg for rx, msg in ASK_NOTES if rx.search(text)]
+            if extra:
+                out["answer"] = out["answer"].rstrip() + " " + " ".join(extra)
+        return out
+
+    # ------------------------------------------------ one message that holds one or several asks
+    ANSWERED = ("template", "slm", "cache", "faq")
+    CLAUSE_SPLIT = re.compile(
+        r",\s*(?:and\s+|or\s+)?(?=(?:what|how|when|why|which|who|is|are|was|were|do|does|did|can|could|will|would|should|has|have|had)\b)"
+        r"|\s+and\s+(?=(?:what|how|when|why|which|who|is|are|was|were|do|does|did|can|could|will|would|should|has|have|had|any|tell|show|list|check)\b)",
+        re.I)
+    GENERIC_ASK = re.compile(
+        r"^(?:hey,?\s+|so,?\s+|ok(?:ay)?,?\s+|also,?\s+)?(?:what(?:'s| is| was| were| are)? (?:going on|up|wrong|the matter|happening|the problem|up with that)|"
+        r"what happened|what can i do|what should i do|what do i do|is there anything (?:i|we) can do|anything (?:i|we) should do|"
+        r"what were you trying to tell me|should i be worried|is it normal|is everything (?:ok|okay|fine|alright)|"
+        r"can you (?:check|figure|help|look|find out)|tell me what we should do|how come|be honest)", re.I)
+    PRONOUN = re.compile(r"(?<!\w)(it|that|this|them|they|those|these|their|its)(?!\w)", re.I)
+    MEANING = re.compile(r"(?<!\w)what (?:does|do|did) (?:it|that|they|those|this|these) mean", re.I)
+    ASK_START = re.compile(r"^(?:(?:hey|please|so|and|also|then|ok|okay)\s+)*(?:can you |could you |would you |do you )?"
+                           r"(what|why|how|when|where|which|who|is|are|was|were|do|does|did|can|could|will|would|should|has|have|had|"
+                           r"check|tell|show|list|give|find|look|explain|let me know|any)\b", re.I)
+
+    def _is_ask(self, seg):
+        """A question, an instruction to check/tell, or a sentence with its own vehicle topic. A bare statement
+        ('It is cold this morning', 'I did not say it to switch off') is context and is not answered on its own."""
+        sg = seg.strip()
+        return (sg.endswith("?") or bool(self.ASK_START.match(sg)) or "tell me" in sg.lower()
+                or parse_query(normalize_q(sg.strip(" ?.!")))["intent"] != "unknown")
+
+    def _kind(self, text):
+        """How the current rules read a piece of a message: known topic, out of scope, no data, or unknown."""
+        p = self.refine(parse_query(text), text, nlu=False)
+        if p.get("refuse"):
+            return "oos"
+        if p.get("status") == "clarify_aggregate" or (p["intent"] != "unknown" and p.get("status", "ok") == "ok"):
+            return "known"
+        if p.get("status") == "no_data":
+            return "nodata"
+        return "unknown"
+
+    def _has_concept(self, text):
+        if self.lexicon is None:
+            return False
+        return any(m["kind"] == "signal" and m["score"] >= SIGNAL_MIN
+                   for m in self.lexicon.match(normalize_q(text), use_embeddings=False))
+
+    def _own_topic(self, text):
+        return parse_query(normalize_q(text.strip(" ?.!")))["intent"] != "unknown" or self._has_concept(text)
+
+    def _clauses(self, sentence):
+        """Split one sentence into its separate questions ('how is X, and was Y?'), only when the pieces are real clauses and
+        at least one of them is a topic we know (or clearly out of scope)."""
+        parts = [p.strip(" ?.!,") for p in self.CLAUSE_SPLIT.split(sentence.strip()) if p and p.strip(" ?.!,")]
+        if len(parts) < 2 or any(len(p.split()) < 3 for p in parts):
+            return [sentence.strip()]
+        if not any(self._kind(p) in ("known", "oos") for p in parts):
+            return [sentence.strip()]
+        return parts
+
+    def _whole_window(self, text):
+        """The one explicit period of at least a day that the whole message names, if any."""
+        ql = normalize_q(text)
+        w = explicit_window(ql)
+        p0 = parse_query(ql)
+        if w is None and p0.get("window_explicit"):
+            w = p0["window"]
+        return w if w and (w[1] - w[0]) >= timedelta(days=1) else None
+
+    def _segments(self, text):
+        """Cut a message into the asks to answer, the requests we cannot do, and the statements that are only context.
+        A statement is put in front of the next ask when that ask has no topic of its own ('It is cold. Will that hurt?')."""
+        t = text.strip()
+        sents = [x.strip() for x in re.split(r"(?<=[.!?])\s+|\s*;\s*|\s+and also\s+|\s+as well as\s+", t) if x and x.strip()]
+        sents = [x for x in sents if len(x.split()) >= 2]
+        asks, oos, ctx = [], [], []
+        for s in sents:
+            for c in self._clauses(s):
+                bare = c.strip(" ?.!")
+                if self._kind(c) == "oos":
+                    oos.append(bare)
+                    ctx = []
+                elif not self._is_ask(c):
+                    ctx = (ctx + [bare])[-2:]
+                else:
+                    own = self._own_topic(c)
+                    if asks and len(bare.split()) <= 4 and not own:
+                        asks[-1] += " " + bare                       # "check the issue": belongs to the ask before it
+                    elif ctx and not own:
+                        asks.append(" ".join(x + "." for x in ctx) + " " + bare)
+                    else:
+                        asks.append(bare)
+                    ctx = []
+        return {"asks": asks[:5], "oos": oos, "window": self._whole_window(t)}
+
+    def _split_parts(self, text):     # kept for older callers and tests: the asks of a message
+        a = self._segments(text)["asks"]
+        return a if len(a) > 1 else [text.strip()]
+
+    def _known(self, text):
+        p = self.refine(parse_query(text), text, nlu=False)
+        return p["intent"] != "unknown" and p.get("status", "ok") == "ok" and not p.get("refuse")
+
+    def _latest_of(self, part, r):
+        """A signal asked without a statistic inside a longer message: answer with the latest reading instead of asking."""
+        c = r.get("clarify") or {}
+        if c.get("kind") != "aggregate" or "last" not in c.get("options", []):
+            return r
+        meta = self.lexicon.signals[c["signal"]]
+        ov = {"intent": "signal_lookup", "aggregate": "last",
+              "signal": {"concept": c["signal"], "column": meta["column"], "unit": meta["unit"], "label": meta["label"]}}
+        return self.answer(part, model=None, use_cache=False, ai=False, override=ov)
+
+    def _with_window(self, part, r, win):
+        """The message names one period ('this month') and this ask has none: use that period for it too."""
+        fr = r.get("frame") or {}
+        ov = {"intent": r.get("intent"), "window": win}
+        if fr.get("signal"):
+            ov["signal"], ov["aggregate"] = fr["signal"], fr.get("aggregate")
+        try:
+            r2 = self.answer(part, model=None, use_cache=False, ai=False, override=ov)
+        except Exception:  # noqa: BLE001
+            return r
+        return r2 if r2.get("path") in ("template", "slm", "cache") else r
+
+    def _worth_flagging(self, frag):
+        """An unplaced piece is mentioned only if it is a real question we could not place and no note already covers it."""
+        if self.GENERIC_ASK.search(frag.strip()) or any(rx.search(frag) for rx, _ in ASK_NOTES):
+            return False
+        return len(frag.split()) >= 4 and bool(self.ASK_START.match(frag.strip()))
+
+    def _multi(self, sess, text, asks, has_oos, model, num_thread):
+        """One answer for a message that asks several things: the answered parts are merged into a single text (duplicates
+        removed); parts that cannot be answered are summarised in closing sentences; if no part can be placed, the whole
+        message is read once as one question before anything is asked."""
+        sents, seen, notes, unplaced, clar = [], set(), [], [], []
+        causes, first_ms, oos, prev = [], 0.0, bool(has_oos), False
+        wwin = self._whole_window(text)
+
+        def add(sentence_text):
+            for sen in re.split(r"(?<=[.!?])\s+", sentence_text):
+                key = re.sub(r"\W+", " ", sen.lower()).strip()
+                if key and key not in seen:
+                    seen.add(key)
+                    sents.append(sen)
+
+        for part in asks:
+            own = self._own_topic(part)
+            if prev and not own and (WHYLIKE.search(part) or self.MEANING.search(part)) and causes and not self._known(part):
+                sen = "Likely causes: " + "; ".join(causes[:3]) + "."
+                if sen.lower() not in seen:
+                    seen.add(sen.lower())
+                    sents.append(sen)
+                continue
+            if prev and not own and self.PRONOUN.search(part):
+                continue                      # "is it safe to use again?": about the answer just given; a note covers what we cannot say
+            r = self.answer(part, model=None, use_cache=False, ai=False)
+            r = self._latest_of(part, r) if r.get("path") == "clarify" else r
+            first_ms += r.get("verified_ms") or r.get("total_ms") or 0.0
+            path = r.get("path")
+            if path in self.ANSWERED and wwin and r.get("intent") not in (None, "unknown", "faq") and path != "faq":
+                pw = explicit_window(normalize_q(part)) or (parse_query(normalize_q(part)).get("window_explicit") and True)
+                if not pw:
+                    r = self._with_window(part, r, wwin)
+                    path = r.get("path")
+            if path in self.ANSWERED:
+                self._remember(sess, r, part)
+                prev = True
+                causes = r.get("causes") or causes
+                add(r["answer"])
+            elif path == "refuse":
+                oos = True
+            elif path == "no_data":
+                if r["answer"] not in notes:
+                    notes.append(r["answer"])
+            elif path == "clarify":
+                clar.append((part, r))
+            else:
+                unplaced.append(part)
+
+        if not sents:
+            if oos:
+                return {"answer": OUT_OF_SCOPE, "status": "refuse", "needs_reply": False, "options": [], "intent": "unknown",
+                        "path": "refuse", "frame": None, "result": {"parts": asks}, "first_answer_ms": first_ms}
+            if notes:
+                return {"answer": notes[0], "status": "abstain", "needs_reply": False, "options": [], "intent": "unknown",
+                        "path": "abstain", "frame": None, "result": {"parts": asks}, "first_answer_ms": first_ms}
+            rw = self.answer(text, model=model, num_thread=num_thread, use_cache=False)
+            if rw.get("path") in self.ANSWERED:
+                self._remember(sess, rw, text)
+                out = self._wrap(rw)
+                extra = [msg for rx, msg in ASK_NOTES if rx.search(text)]
+                if extra:
+                    out["answer"] = out["answer"].rstrip() + " " + " ".join(extra)
+                return out
+            if rw.get("path") == "clarify":
+                sess.clarifications += 1
+                sess.pending = {"question": text, "clarify": rw["clarify"], "frame": rw.get("frame")}
+                return self._wrap(rw)
+            if clar:
+                part, r = clar[0]
+                sess.clarifications += 1
+                sess.pending = {"question": part, "clarify": r["clarify"], "frame": r.get("frame")}
+                return self._wrap(r)
+            return {"answer": ABSTAIN, "status": "abstain", "needs_reply": False, "options": [], "intent": "unknown",
+                    "path": "abstain", "frame": None, "result": {"parts": asks}, "first_answer_ms": first_ms}
+        if oos:
+            notes.append("I can't control the car, play music, make calls or navigate; I can only report on this vehicle's data.")
+        notes += [msg for rx, msg in ASK_NOTES if rx.search(text) and msg not in notes]
+        flagged = [u for u in unplaced if self._worth_flagging(u)]
+        if flagged:
+            notes.append("I couldn't answer: " + "; ".join(f"“{u.strip(' ?.!')[:70]}”" for u in flagged) + ".")
+        for ql_, r_ in clar:
+            if self._worth_flagging(ql_):
+                notes.append(f"I wasn't sure what you meant by “{ql_.strip(' ?.!')[:60]}”.")
+        text_out = " ".join(sents + notes)
+        return {"answer": text_out, "status": "ok", "needs_reply": False, "options": [], "intent": "multi",
+                "path": "multi", "frame": None, "result": {"parts": asks}, "first_answer_ms": first_ms}
+

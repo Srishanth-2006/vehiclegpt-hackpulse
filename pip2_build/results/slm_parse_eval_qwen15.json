@@ -1,0 +1,195 @@
+{
+ "qwen2.5:1.5b|off|DEV36": {
+  "correct": 30,
+  "unclear": 3,
+  "wrong": 3,
+  "n": 36,
+  "ms_p50": 69,
+  "ms_p95": 287,
+  "miss": [
+   [
+    "why's it guzzling so much juice lately",
+    [
+     "range_drop"
+    ],
+    "battery_temp"
+   ],
+   [
+    "a light flashed on the dash earlier what was that",
+    [
+     "overview"
+    ],
+    "unclear"
+   ],
+   [
+    "you feel like you are cooking inside",
+    [
+     "battery_temp"
+    ],
+    "unclear"
+   ],
+   [
+    "is the little battery fine",
+    [
+     "low_voltage"
+    ],
+    "soh"
+   ],
+   [
+    "how worn out is the main battery",
+    [
+     "soh"
+    ],
+    "out_of_scope"
+   ],
+   [
+    "whats the weather going to be like",
+    [
+     "out_of_scope"
+    ],
+    "unclear"
+   ]
+  ]
+ },
+ "qwen2.5:1.5b|off|IND20": {
+  "correct": 18,
+  "unclear": 1,
+  "wrong": 1,
+  "n": 20,
+  "ms_p50": 61,
+  "ms_p95": 212,
+  "miss": [
+   [
+    "It's so cold right now this morning. Do you feel the cold ? ",
+    [
+     "range_drop"
+    ],
+    "unclear"
+   ],
+   [
+    "How much is the temperature today in this area ? How many li",
+    [
+     "signal_lookup"
+    ],
+    "battery_temp"
+   ]
+  ]
+ },
+ "qwen2.5:1.5b|fallback|DEV36": {
+  "correct": 32,
+  "unclear": 0,
+  "wrong": 4,
+  "n": 36,
+  "ms_p50": 50,
+  "ms_p95": 4100,
+  "miss": [
+   [
+    "why's it guzzling so much juice lately",
+    [
+     "range_drop"
+    ],
+    "battery_temp"
+   ],
+   [
+    "a light flashed on the dash earlier what was that",
+    [
+     "overview"
+    ],
+    "before_warning"
+   ],
+   [
+    "is the little battery fine",
+    [
+     "low_voltage"
+    ],
+    "soh"
+   ],
+   [
+    "how worn out is the main battery",
+    [
+     "soh"
+    ],
+    "out_of_scope"
+   ]
+  ]
+ },
+ "qwen2.5:1.5b|fallback|IND20": {
+  "correct": 18,
+  "unclear": 0,
+  "wrong": 2,
+  "n": 20,
+  "ms_p50": 63,
+  "ms_p95": 180,
+  "miss": [
+   [
+    "It's so cold right now this morning. Do you feel the cold ? ",
+    [
+     "range_drop"
+    ],
+    "overview"
+   ],
+   [
+    "How much is the temperature today in this area ? How many li",
+    [
+     "signal_lookup"
+    ],
+    "battery_temp"
+   ]
+  ]
+ },
+ "qwen2.5:1.5b|first|DEV36": {
+  "correct": 33,
+  "unclear": 0,
+  "wrong": 3,
+  "n": 36,
+  "ms_p50": 3891,
+  "ms_p95": 4441,
+  "miss": [
+   [
+    "a light flashed on the dash earlier what was that",
+    [
+     "overview"
+    ],
+    "before_warning"
+   ],
+   [
+    "what led to the overheating alert",
+    [
+     "before_warning"
+    ],
+    "battery_temp"
+   ],
+   [
+    "how worn out is the main battery",
+    [
+     "soh"
+    ],
+    "out_of_scope"
+   ]
+  ]
+ },
+ "qwen2.5:1.5b|first|IND20": {
+  "correct": 18,
+  "unclear": 0,
+  "wrong": 2,
+  "n": 20,
+  "ms_p50": 4469,
+  "ms_p95": 5086,
+  "miss": [
+   [
+    "It's so cold right now this morning. Do you feel the cold ? ",
+    [
+     "range_drop"
+    ],
+    "overview"
+   ],
+   [
+    "How much is the temperature today in this area ? How many li",
+    [
+     "signal_lookup"
+    ],
+    "battery_temp"
+   ]
+  ]
+ }
+}

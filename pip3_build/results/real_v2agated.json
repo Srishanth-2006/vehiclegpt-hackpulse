@@ -1,0 +1,4636 @@
+[
+ {
+  "id": "M-001",
+  "cat": "massive_not_car",
+  "text": "is there a connecting train from london to paris and what time",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 392.16070000838954
+ },
+ {
+  "id": "M-002",
+  "cat": "massive_not_car",
+  "text": "my choice to play an audio from first",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-003",
+  "cat": "massive_not_car",
+  "text": "remind me to start getting ready by five p. m. please",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ],
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [
+   "battery_temp",
+   "dtc_list"
+  ],
+  "slm_ms": 3709.6184999973048,
+  "ms": 3910.337099994649
+ },
+ {
+  "id": "M-004",
+  "cat": "massive_not_car",
+  "text": "where is the kiss concert",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 196.39549999556039
+ },
+ {
+  "id": "M-005",
+  "cat": "massive_not_car",
+  "text": "cancel next meeting",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-006",
+  "cat": "massive_not_car",
+  "text": "hey olly chance the current light settings",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "low_voltage",
+   "adas_events",
+   "overview"
+  ],
+  "slm_ms": 3463.9793999958783,
+  "ms": 3773.5401000099955
+ },
+ {
+  "id": "M-007",
+  "cat": "massive_not_car",
+  "text": "find naty from my contacts and send her an email",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 5696.786000000429,
+  "ms": 6162.180899991654
+ },
+ {
+  "id": "M-008",
+  "cat": "massive_not_car",
+  "text": "can you send the email to the new email id",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-009",
+  "cat": "massive_not_car",
+  "text": "please reserve the next taxi a nine am",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-010",
+  "cat": "massive_not_car",
+  "text": "please check my mails",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4531.963699992048,
+  "ms": 4882.849900008296
+ },
+ {
+  "id": "M-011",
+  "cat": "massive_not_car",
+  "text": "i was chased by a dog",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4296.845200005919,
+  "ms": 4693.903600011254
+ },
+ {
+  "id": "M-012",
+  "cat": "massive_not_car",
+  "text": "is the last order is ready",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3655.427099991357,
+  "ms": 3854.2921999905957
+ },
+ {
+  "id": "M-013",
+  "cat": "massive_not_car",
+  "text": "play mf doom anything",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-014",
+  "cat": "massive_not_car",
+  "text": "any breaking news from the huffington post",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 276.9778000074439
+ },
+ {
+  "id": "M-015",
+  "cat": "massive_not_car",
+  "text": "what days do i have booked",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 266.8399000103818
+ },
+ {
+  "id": "M-016",
+  "cat": "massive_not_car",
+  "text": "show me a video on cooking fried chicken",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 259.6705000032671
+ },
+ {
+  "id": "M-017",
+  "cat": "massive_not_car",
+  "text": "what artist is this",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3769.475399996736,
+  "ms": 4007.0822999987286
+ },
+ {
+  "id": "M-018",
+  "cat": "massive_not_car",
+  "text": "are there any good pizza places around here",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 284.1080000071088
+ },
+ {
+  "id": "M-019",
+  "cat": "massive_not_car",
+  "text": "make new schedule for tomorrow meeting",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 73.20959999924526
+ },
+ {
+  "id": "M-020",
+  "cat": "massive_not_car",
+  "text": "tweet my current location",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "no_data",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "no_data",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 73.73699999880046
+ },
+ {
+  "id": "M-021",
+  "cat": "massive_not_car",
+  "text": "have i gotten any new email",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 5296.686200003023,
+  "ms": 5550.894100000733
+ },
+ {
+  "id": "M-022",
+  "cat": "massive_not_car",
+  "text": "play station gx in the radio",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-023",
+  "cat": "massive_not_car",
+  "text": "report weather for thirty three thousand seven hundred and seventy four",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4790.391699993052,
+  "ms": 5544.9605000030715
+ },
+ {
+  "id": "M-024",
+  "cat": "massive_not_car",
+  "text": "what is the root of six hundred and twenty five",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3383.688300003996,
+  "ms": 3828.177000003052
+ },
+ {
+  "id": "M-025",
+  "cat": "massive_not_car",
+  "text": "order a pizza with sausage from domino's",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-026",
+  "cat": "massive_not_car",
+  "text": "play the most popular elton john song",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-027",
+  "cat": "massive_not_car",
+  "text": "the news from c. b. s. alexa",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 238.64060000050813
+ },
+ {
+  "id": "M-028",
+  "cat": "massive_not_car",
+  "text": "it is a sunny day today right",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3269.7230000048876,
+  "ms": 3519.1744999901857
+ },
+ {
+  "id": "M-029",
+  "cat": "massive_not_car",
+  "text": "how many phone numbers do i have for brenden",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 331.66729999356903
+ },
+ {
+  "id": "M-030",
+  "cat": "massive_not_car",
+  "text": "call taxi",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-031",
+  "cat": "massive_not_car",
+  "text": "send a funny message to all of my friends",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-032",
+  "cat": "massive_not_car",
+  "text": "please send an email to uncle john with the following yes i can make it",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-033",
+  "cat": "massive_not_car",
+  "text": "yes i like to save opinion on song playing and which player support that song",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-034",
+  "cat": "massive_not_car",
+  "text": "what reminders did i set",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3591.3994000002276,
+  "ms": 3785.483600004227
+ },
+ {
+  "id": "M-035",
+  "cat": "massive_not_car",
+  "text": "book a train ticket weekend of the twenty sixth phoenix to los angeles",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-036",
+  "cat": "massive_not_car",
+  "text": "does louie's do take out",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 355.9630000090692
+ },
+ {
+  "id": "M-037",
+  "cat": "massive_not_car",
+  "text": "create an email for my company worker with my recently saved documents",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3742.45589999191,
+  "ms": 4157.63469999365
+ },
+ {
+  "id": "M-038",
+  "cat": "massive_not_car",
+  "text": "post this video to facebook",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 294.7806000011042
+ },
+ {
+  "id": "M-039",
+  "cat": "massive_not_car",
+  "text": "play only all music released between the year one thousand nine hundred and ninety and two thousand",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-040",
+  "cat": "massive_not_car",
+  "text": "remind me the meeting with allen on fifteenth march",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-041",
+  "cat": "massive_not_car",
+  "text": "could you please play the classical music for me",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-042",
+  "cat": "massive_not_car",
+  "text": "please play thirteen",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-043",
+  "cat": "massive_not_car",
+  "text": "please look up local restaurants that are open now",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-044",
+  "cat": "massive_not_car",
+  "text": "give me all available lists",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 4236.488800001098,
+  "ms": 4525.344399997266
+ },
+ {
+  "id": "M-045",
+  "cat": "massive_not_car",
+  "text": "can you contact samsung and say my washer is on fire",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4341.010300006019,
+  "ms": 4868.837800007896
+ },
+ {
+  "id": "M-046",
+  "cat": "massive_not_car",
+  "text": "how much will be the world population after twenty years",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 85.01219999743626
+ },
+ {
+  "id": "M-047",
+  "cat": "massive_not_car",
+  "text": "best rap music",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-048",
+  "cat": "massive_not_car",
+  "text": "do i have any new emails in the last hour",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 437.357200004044
+ },
+ {
+  "id": "M-049",
+  "cat": "massive_not_car",
+  "text": "open media play jingle bells",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-050",
+  "cat": "massive_not_car",
+  "text": "anything good happening this weekend in the area",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 426.14830000093207
+ },
+ {
+  "id": "M-051",
+  "cat": "massive_not_car",
+  "text": "remove my appointment with my doctor on saturday please",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-052",
+  "cat": "massive_not_car",
+  "text": "i want the music to be saved can you do it for me",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-053",
+  "cat": "massive_not_car",
+  "text": "find the recipe for sambar in cookingforu application",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 68.57740000123158
+ },
+ {
+  "id": "M-054",
+  "cat": "massive_not_car",
+  "text": "remind upcoming meeting with eminem",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-055",
+  "cat": "massive_not_car",
+  "text": "biography of person",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 11377.8389999934,
+  "ms": 11744.140499999048
+ },
+ {
+  "id": "M-056",
+  "cat": "massive_not_car",
+  "text": "pandora",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4895.011400003568,
+  "ms": 5053.046299988637
+ },
+ {
+  "id": "M-057",
+  "cat": "massive_not_car",
+  "text": "i want to know more about this event",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3905.3771999897435,
+  "ms": 4252.240999994683
+ },
+ {
+  "id": "M-058",
+  "cat": "massive_not_car",
+  "text": "find today's wapo articles about trump",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "signal_lookup",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 391.15189999574795
+ },
+ {
+  "id": "M-059",
+  "cat": "massive_not_car",
+  "text": "play the next one",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-060",
+  "cat": "massive_not_car",
+  "text": "what time is my appointment on april fourth",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 81.33950000046752
+ },
+ {
+  "id": "M-061",
+  "cat": "massive_not_car",
+  "text": "what is the temperature in indianapolis indiana",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "battery_temp",
+   "range_drop",
+   "compare_city_hwy"
+  ],
+  "slm_ms": 3244.5734000066295,
+  "ms": 3471.1631999962265
+ },
+ {
+  "id": "M-062",
+  "cat": "massive_not_car",
+  "text": "tell me the weather this week",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3255.5692000023555,
+  "ms": 3475.166199990781
+ },
+ {
+  "id": "M-063",
+  "cat": "massive_not_car",
+  "text": "open spotify and open workout",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-064",
+  "cat": "massive_not_car",
+  "text": "what's on the radio right now",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 50.25999998906627
+ },
+ {
+  "id": "M-065",
+  "cat": "massive_not_car",
+  "text": "olly what time is it in this city",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 63.34120000246912
+ },
+ {
+  "id": "M-066",
+  "cat": "massive_not_car",
+  "text": "just idle chit chat",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 161.7234000004828
+ },
+ {
+  "id": "M-067",
+  "cat": "massive_not_car",
+  "text": "what's the weather now",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 36.254200007533655
+ },
+ {
+  "id": "M-068",
+  "cat": "massive_not_car",
+  "text": "what is the latest update on the new york bridge proposal",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 309.50279999524355
+ },
+ {
+  "id": "M-069",
+  "cat": "massive_not_car",
+  "text": "travel book a train ticket",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 201.27859999774955
+ },
+ {
+  "id": "M-070",
+  "cat": "massive_not_car",
+  "text": "delete calendar item",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-071",
+  "cat": "massive_not_car",
+  "text": "let me know when you hear about france",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4272.538399993209,
+  "ms": 4542.13260000688
+ },
+ {
+  "id": "M-072",
+  "cat": "massive_not_car",
+  "text": "i hate how long the traffic jams get",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "trip_summary",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3887.3612000024877,
+  "ms": 4088.891199993668
+ },
+ {
+  "id": "M-073",
+  "cat": "massive_not_car",
+  "text": "turn off the lamps",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-074",
+  "cat": "massive_not_car",
+  "text": "is there a groomer in town for cats only",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 311.72079998941626
+ },
+ {
+  "id": "M-075",
+  "cat": "massive_not_car",
+  "text": "hey olly i like music by sigur ros",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-076",
+  "cat": "massive_not_car",
+  "text": "does pink have a new baby",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 302.1691999892937
+ },
+ {
+  "id": "M-077",
+  "cat": "massive_not_car",
+  "text": "i want to know what supermarket near me has the best price on gluten free bread",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 66.59339999896474
+ },
+ {
+  "id": "M-078",
+  "cat": "massive_not_car",
+  "text": "call an uberpool to get me at long island bar",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-079",
+  "cat": "massive_not_car",
+  "text": "please give me information about john abraham lincon",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4270.87519998895,
+  "ms": 4598.398800007999
+ },
+ {
+  "id": "M-080",
+  "cat": "massive_not_car",
+  "text": "make me a cup of coffee with salted carmel flavored cream",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 414.8482000018703
+ },
+ {
+  "id": "M-081",
+  "cat": "massive_not_car",
+  "text": "can you please stop speaking",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 307.9666999983601
+ },
+ {
+  "id": "M-082",
+  "cat": "massive_not_car",
+  "text": "has robert emails me yet",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4909.553700010292,
+  "ms": 5306.1129999987315
+ },
+ {
+  "id": "M-083",
+  "cat": "massive_not_car",
+  "text": "remind this event in future",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-084",
+  "cat": "massive_not_car",
+  "text": "i would need to be notified of church services on sundays at eleven am",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4900.966600005631,
+  "ms": 5397.840799996629
+ },
+ {
+  "id": "M-085",
+  "cat": "massive_not_car",
+  "text": "thirteenth june is a day of election result please set it",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 426.08130000007804
+ },
+ {
+  "id": "M-086",
+  "cat": "massive_not_car",
+  "text": "play my shuffled playlist please",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-087",
+  "cat": "massive_not_car",
+  "text": "what's been happening for the last two months",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 407.1112999954494
+ },
+ {
+  "id": "M-088",
+  "cat": "massive_not_car",
+  "text": "put the lights off now",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-089",
+  "cat": "massive_not_car",
+  "text": "what's a parsec",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3758.856000000378,
+  "ms": 4016.00070000859
+ },
+ {
+  "id": "M-090",
+  "cat": "massive_not_car",
+  "text": "what are lady gagas most popular songs",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-091",
+  "cat": "massive_not_car",
+  "text": "what sound does a dog make",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 261.29280000168364
+ },
+ {
+  "id": "M-092",
+  "cat": "massive_not_car",
+  "text": "calendar event send invite bill malinda",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 266.610300008324
+ },
+ {
+  "id": "M-093",
+  "cat": "massive_not_car",
+  "text": "what time is it",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 35.78920000290964
+ },
+ {
+  "id": "M-094",
+  "cat": "massive_not_car",
+  "text": "if it's sunrise in stockholm what time is it in okinawa",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 48.36829999112524
+ },
+ {
+  "id": "M-095",
+  "cat": "massive_not_car",
+  "text": "add tomorrows dinner date to the calendar",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 366.2611000036122
+ },
+ {
+  "id": "M-096",
+  "cat": "massive_not_car",
+  "text": "play any song by joe prsaise",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-097",
+  "cat": "massive_not_car",
+  "text": "put hamburger on my grocery list",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-098",
+  "cat": "massive_not_car",
+  "text": "trash my list",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3874.8301999876276,
+  "ms": 4138.026400003582
+ },
+ {
+  "id": "M-099",
+  "cat": "massive_not_car",
+  "text": "post hey everyone on facebook",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 248.3957999938866
+ },
+ {
+  "id": "M-100",
+  "cat": "massive_not_car",
+  "text": "tell me about the new foreign policy of trump",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 242.26819998875726
+ },
+ {
+  "id": "M-101",
+  "cat": "massive_not_car",
+  "text": "play me a song by van halen",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-102",
+  "cat": "massive_not_car",
+  "text": "can you remind me to take the garbage out on tuesday",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-103",
+  "cat": "massive_not_car",
+  "text": "hey what will the weather be like to today in los angeles california",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 148.5679000033997
+ },
+ {
+  "id": "M-104",
+  "cat": "massive_not_car",
+  "text": "date today",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "signal_lookup",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 224.98759999871254
+ },
+ {
+  "id": "M-105",
+  "cat": "massive_not_car",
+  "text": "are there any new emails in outlook",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 325.0281999935396
+ },
+ {
+  "id": "M-106",
+  "cat": "massive_not_car",
+  "text": "start playing my most recent podcast",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-107",
+  "cat": "massive_not_car",
+  "text": "what are the breaking news",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 254.01469999633264
+ },
+ {
+  "id": "M-108",
+  "cat": "massive_not_car",
+  "text": "meaning of",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 208.3077000133926
+ },
+ {
+  "id": "M-109",
+  "cat": "massive_not_car",
+  "text": "i would like it to help analyze ideas",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 5354.391399989254,
+  "ms": 5736.707700008992
+ },
+ {
+  "id": "M-110",
+  "cat": "massive_not_car",
+  "text": "what is the traffic situation at the bazaar highway",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4597.891700002947,
+  "ms": 4882.477100007236
+ },
+ {
+  "id": "M-111",
+  "cat": "massive_not_car",
+  "text": "knock knock",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 334.7871000005398
+ },
+ {
+  "id": "M-112",
+  "cat": "massive_not_car",
+  "text": "play bhuli bisri yaadien program on ninety one point three f. m.",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ],
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [
+   "trip_summary",
+   "battery_temp"
+  ],
+  "slm_ms": 3698.6598999937996,
+  "ms": 3937.4000999960117
+ },
+ {
+  "id": "M-113",
+  "cat": "massive_not_car",
+  "text": "please tell me what is the definition of cylinder",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3943.3622999931686,
+  "ms": 4299.444400006905
+ },
+ {
+  "id": "M-114",
+  "cat": "massive_not_car",
+  "text": "put on",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-115",
+  "cat": "massive_not_car",
+  "text": "will the weather be less than ten degree in paris",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4049.0698000066914,
+  "ms": 4363.446200004546
+ },
+ {
+  "id": "M-116",
+  "cat": "massive_not_car",
+  "text": "change volume settings in the negative alexa",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-117",
+  "cat": "massive_not_car",
+  "text": "adjust the lights to a lower setting please",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-118",
+  "cat": "massive_not_car",
+  "text": "what is the time in beijing",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 205.71799999743234
+ },
+ {
+  "id": "M-119",
+  "cat": "massive_not_car",
+  "text": "pull up kate's email and write that i will let her know",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 5190.665200003423,
+  "ms": 5639.048299999558
+ },
+ {
+  "id": "M-120",
+  "cat": "massive_not_car",
+  "text": "turn off the socket",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-121",
+  "cat": "massive_not_car",
+  "text": "tell me the news about share market ups and downs",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 423.8469999982044
+ },
+ {
+  "id": "M-122",
+  "cat": "massive_not_car",
+  "text": "who sings the song about a long black train",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-123",
+  "cat": "massive_not_car",
+  "text": "list all train times to ny",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4646.099200006574,
+  "ms": 4928.701199998613
+ },
+ {
+  "id": "M-124",
+  "cat": "massive_not_car",
+  "text": "cancel the tomorrow's meeting from my calendar",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-125",
+  "cat": "massive_not_car",
+  "text": "please schedule a meeting with this person",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-126",
+  "cat": "massive_not_car",
+  "text": "remind me about the party tomorrow",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-127",
+  "cat": "massive_not_car",
+  "text": "latest new on international women's day",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 358.631900002365
+ },
+ {
+  "id": "M-128",
+  "cat": "massive_not_car",
+  "text": "please put on my favorite rap music playlist",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-129",
+  "cat": "massive_not_car",
+  "text": "how long does it take to make vegetable lasagna",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-130",
+  "cat": "massive_not_car",
+  "text": "tell me what the weather is doing in grand rapids mi right now",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "signal_lookup",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 430.7584000052884
+ },
+ {
+  "id": "M-131",
+  "cat": "massive_not_car",
+  "text": "respond to my bosses email with the word that i will be in at four in the evening",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 428.35699999704957
+ },
+ {
+  "id": "M-132",
+  "cat": "massive_not_car",
+  "text": "remind me of rita's birthday twenty four hours in advance",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-133",
+  "cat": "massive_not_car",
+  "text": "i want you to play bohemian raphsody for me",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-134",
+  "cat": "massive_not_car",
+  "text": "olly do i have any new emails",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 359.19610000564717
+ },
+ {
+  "id": "M-135",
+  "cat": "massive_not_car",
+  "text": "play country radio",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-136",
+  "cat": "massive_not_car",
+  "text": "what are todays top podcasts",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "overview",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 221.7769999988377
+ },
+ {
+  "id": "M-137",
+  "cat": "massive_not_car",
+  "text": "which is the highest peak in the world",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4187.86619999446,
+  "ms": 4456.4443999988725
+ },
+ {
+  "id": "M-138",
+  "cat": "massive_not_car",
+  "text": "what's going on in the world these days",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 393.25570000801235
+ },
+ {
+  "id": "M-139",
+  "cat": "massive_not_car",
+  "text": "how old is mariah carey",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 5130.570499997702,
+  "ms": 5491.603099988424
+ },
+ {
+  "id": "M-140",
+  "cat": "massive_not_car",
+  "text": "read me new post on my feed",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4464.0244000038365,
+  "ms": 4925.970600001165
+ },
+ {
+  "id": "M-141",
+  "cat": "massive_not_car",
+  "text": "august fifteenth is what day of the week",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4444.621999995434,
+  "ms": 4872.642200003611
+ },
+ {
+  "id": "M-142",
+  "cat": "massive_not_car",
+  "text": "get me the popular news from b. b. c.",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 251.36969999584835
+ },
+ {
+  "id": "M-143",
+  "cat": "massive_not_car",
+  "text": "what does the traffic look like on my usual route to work",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 189.36150000081398
+ },
+ {
+  "id": "M-144",
+  "cat": "massive_not_car",
+  "text": "how old are you",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 241.62800000340212
+ },
+ {
+  "id": "M-145",
+  "cat": "massive_not_car",
+  "text": "is steph curry married",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "gate"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 190.43380000221077
+ },
+ {
+  "id": "M-146",
+  "cat": "massive_not_car",
+  "text": "i want to hear any songs that got grammys this year",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-147",
+  "cat": "massive_not_car",
+  "text": "schedule a meeting with the accounting department on two thirty p. m. on friday",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ],
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3939.5404000097187,
+  "ms": 4201.747600003728
+ },
+ {
+  "id": "M-148",
+  "cat": "massive_not_car",
+  "text": "start vacuum cleaner",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-149",
+  "cat": "massive_not_car",
+  "text": "please play the latest bill simmons podcast",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "out_of_scope",
+    "unsupported"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 0.0
+ },
+ {
+  "id": "M-150",
+  "cat": "massive_not_car",
+  "text": "how tall is hulk hogan",
+  "gold": [
+   "out_of_scope"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "out_of_scope",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4087.0869000063976,
+  "ms": 4286.276500002714
+ },
+ {
+  "id": "N-tire-01",
+  "cat": "nhtsa_tire",
+  "text": "while driving approximately 65 MPH the rear passenger side tire suddenly experienced a blowout. Upon inspection the tires sidewall had separated from the tire. Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 222.7227999974275
+ },
+ {
+  "id": "N-tire-02",
+  "cat": "nhtsa_tire",
+  "text": "I have purchased a set of Bridgestone Alenza AS Ultra (P 235 / 55 R 19 105 W XL front, P 255 / 50 R 19 107 W XL back) in August 2022 for my 2021 Volkswagen ID.4 Pro S RWD EV. After only 12,000 miles, tire dry rot started showing u Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 397.08430001337547
+ },
+ {
+  "id": "N-tire-03",
+  "cat": "nhtsa_tire",
+  "text": "295 / 30ZR 21 - My tire failed well before the tread life expired. You can see in the attached images that the tire failed at the meeting point between the tread and the sidewall. Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 242.54790000850335
+ },
+ {
+  "id": "N-tire-04",
+  "cat": "nhtsa_tire",
+  "text": "I was driving my Kia EV6 2023 on I-110 in California when the driver rear tire suffered an instantaneous deflation. I was driving at or slightly below the 65mph speed limit, there was traffic in front and to the rear of me, the ro Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "tire",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 5093.405299994629,
+  "ms": 5266.478200006532
+ },
+ {
+  "id": "N-tire-05",
+  "cat": "nhtsa_tire",
+  "text": "15,000 miles and 22/32 (70%) tire tread evenly worn available. The tire tread completely separated from the sidewall of the tire. Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 180.2423000044655
+ },
+ {
+  "id": "N-tire-06",
+  "cat": "nhtsa_tire",
+  "text": "235/50/20 104T MFD: 0223 & 5022 (both on the front) Driven less than 15,000 miles so far. Started having this issue around 10k miles. Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 537.4243999976898
+ },
+ {
+  "id": "N-tire-07",
+  "cat": "nhtsa_tire",
+  "text": "Pirelli PZero 235/35/R20 tires on the entire car, was driving when front left tire blew out after 4500 miles, had the car towed back to Tesla dealer and tire replaced. Now after 2 months, rear left tire has bubble on the sidewall Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 714.386799998465
+ },
+ {
+  "id": "N-tire-08",
+  "cat": "nhtsa_tire",
+  "text": "The tire is a Pirelli Scorpion Zero All Season and the size is: 255/45 R20. While driving on the freeway, I heard weird sound and the tire blowout suddenly causing dangerous movement of the car to the right and left and the car sp Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "tire",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 487.06549999769777
+ },
+ {
+  "id": "N-tire-09",
+  "cat": "nhtsa_tire",
+  "text": "Tire tread delaminated from the body of the tire, leading to loss of pressure and dangerous loss of vehicle control. Both rear tires had the same issue. Can you check what's going on?",
+  "gold": [
+   "tire"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "tire",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 188.22830000135582
+ },
+ {
+  "id": "N-adas-01",
+  "cat": "nhtsa_adas_events",
+  "text": "First time interstate with new vehicle. Within first 100 miles of using cruise control at 80 MPH vehicle would suddenly phantom brake. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 334.29300000716466
+ },
+ {
+  "id": "N-adas-02",
+  "cat": "nhtsa_adas_events",
+  "text": "For approximately the past month, the steering-wheel controls for my car’s Adaptive Cruise Control (ACC) have intermittently become completely unresponsive while driving. When my car is first started, the buttons work normally and Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 3097.393699994427
+ },
+ {
+  "id": "N-adas-03",
+  "cat": "nhtsa_adas_events",
+  "text": "I enabled the tesla adapter cruise control during my trip in interstate 15. All of sudden, the car stopped to a slow speed for no reason. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 357.7971999911824
+ },
+ {
+  "id": "N-adas-04",
+  "cat": "nhtsa_adas_events",
+  "text": "Tesla summons was used to summons the car. Vehicle drove forward as directed and failed to clear car on left when pulling out of the parking space to go left. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "range_drop",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 371.6121000034036
+ },
+ {
+  "id": "N-adas-05",
+  "cat": "nhtsa_adas_events",
+  "text": "The car keeps phantom braking at highway speeds when there are changes in the color of the road surface or sometimes when overtaking a slower car or truck in the right lane. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "range_drop"
+  ],
+  "slm_ms": 13051.97909999697,
+  "ms": 13458.230499993078
+ },
+ {
+  "id": "N-adas-06",
+  "cat": "nhtsa_adas_events",
+  "text": "While in Tesla’s auto pilot mode, my car breaks for no particular reason. This is particularly very dangerous while going 70 mph and someone is following in close proximity. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "range_drop"
+  ],
+  "slm_ms": 4468.140599987237,
+  "ms": 5068.842000007862
+ },
+ {
+  "id": "N-adas-07",
+  "cat": "nhtsa_adas_events",
+  "text": "I was halfway into a parking stall. There was a cement sign post at the end of the stall and a truck facing me opposite. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "no_data",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 3947.6754999923287,
+  "ms": 4455.373400007375
+ },
+ {
+  "id": "N-adas-08",
+  "cat": "nhtsa_adas_events",
+  "text": "Check electric charge error displayed, alarm sounding, loss of power to my car while driving (limp mode). Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "battery_temp",
+   "range_drop"
+  ],
+  "slm_ms": 4064.334399998188,
+  "ms": 4455.675899997004
+ },
+ {
+  "id": "N-adas-09",
+  "cat": "nhtsa_adas_events",
+  "text": "During a month-long road trip in the US, I experienced frequent \"phantom braking\" incidents while using adaptive cruise control. In some cases, Autosteer was also active. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 317.2223000001395
+ },
+ {
+  "id": "N-adas-10",
+  "cat": "nhtsa_adas_events",
+  "text": "When adaptive cruise control is engaged, my car harshly brakes. This occurs very randomly and is abrupt. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 157.8910999960499
+ },
+ {
+  "id": "N-adas-11",
+  "cat": "nhtsa_adas_events",
+  "text": "Phantom breaking has occurred regularly with this vehicle when using adaptive cruise control on two-lane roads. Oncoming traffic in the opposite lane will cause my car to suddenly decelerate, which has led to moments where my car Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 230.08959999424405
+ },
+ {
+  "id": "N-adas-12",
+  "cat": "nhtsa_adas_events",
+  "text": "Driving on a 2 lane highway on July 15, 2022, using Cruise Control. A tractor trailer was approaching me. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3836.5718999993987,
+  "ms": 3962.4652000056813
+ },
+ {
+  "id": "N-adas-13",
+  "cat": "nhtsa_adas_events",
+  "text": "While driving late at night at highway speeds (interstate Hwy), the car applied the brakes suddenly and without cause, with no cars in the proximity of my vehicle. The car was set in cruise control mode (adaptive.)  It appeared th Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 347.2602999972878
+ },
+ {
+  "id": "N-adas-14",
+  "cat": "nhtsa_adas_events",
+  "text": "Blind spot camera is unusable at night due to bleed through of light from turn signal. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4405.651499997475,
+  "ms": 4601.1298000084935
+ },
+ {
+  "id": "N-adas-15",
+  "cat": "nhtsa_adas_events",
+  "text": "while driving 65 MPH with the cruise control activated, my car decelerated, and the brakes activated erroneously. The accelerator pedal was depressed, and my car returned to normal driving operation. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 287.6195999997435
+ },
+ {
+  "id": "N-adas-16",
+  "cat": "nhtsa_adas_events",
+  "text": "The \"traffic aware\" cruise control automatically slows the car when entering a portion of highway with a  reduced speed limit. Sounds good in theory and Tesla says this is intentional and cannot be modified in settings. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "out_of_scope",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 205.4070000012871
+ },
+ {
+  "id": "N-adas-17",
+  "cat": "nhtsa_adas_events",
+  "text": "I decided to take my first road trip in the new Telsa Model 3. The trip was from Seattle to Portland down [XXX] which is a pretty straight and easy road. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4531.9411999953445,
+  "ms": 4952.6339000003645
+ },
+ {
+  "id": "N-adas-18",
+  "cat": "nhtsa_adas_events",
+  "text": "When using cruise control the Driver Warning Alert sends visible and audible alerts (Keep your eyes on the road) even when I'm looking straight ahead, not wearing glasses, and not blocking the camera. I have tried multiple steerin Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 391.96360000642017
+ },
+ {
+  "id": "N-adas-19",
+  "cat": "nhtsa_adas_events",
+  "text": "Phantom Braking in Autopilot: Coming back from Mammoth Ca  in November 2022 on highway 395 and 14 we experienced sudden braking in cruiscontrol/autopilot  numerous times with no cars in front of us while driving. One time there wa Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 5962.764799987781,
+  "ms": 6401.707099998021
+ },
+ {
+  "id": "N-adas-20",
+  "cat": "nhtsa_adas_events",
+  "text": "Vehicle: 2021 Ford Mustang Mach-E VIN: [XXX] Mileage: 56,005  I am filing this complaint to bring to NHTSA's attention a safety concern regarding Ford Motor Company's decision to make the Blue Cruise driver-assistance system avail Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 1074.5546000107424
+ },
+ {
+  "id": "N-adas-21",
+  "cat": "nhtsa_adas_events",
+  "text": "while driving approximately 35 MPH, my car experienced phantom braking, causing I to lose control of my car. I was driving in a rainstorm during the failure and stated that my car had not hydroplaned nor had the accelerator pedal Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 10039.155699996627,
+  "ms": 11790.275000006659
+ },
+ {
+  "id": "N-adas-22",
+  "cat": "nhtsa_adas_events",
+  "text": "Multiple phantom breaking events while driving at highway speed. Luckily there were no cars behind us, otherwise there could have been a collision. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4081.521200001589,
+  "ms": 4477.598099998431
+ },
+ {
+  "id": "N-adas-23",
+  "cat": "nhtsa_adas_events",
+  "text": "* After parking on a hill (with the car facing uphill) and putting the car in Park, as my wife was gathering her things to exit the car, the car suddenly released from Park and lurched backward, rolling into the parked car behind Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4589.743100004853,
+  "ms": 5152.512400003616
+ },
+ {
+  "id": "N-adas-24",
+  "cat": "nhtsa_adas_events",
+  "text": "Vehicle came to abrupt stop so hard the seatbelt locked and my head hit the seat rest once fully stopped in highway traffic. I was traveling in the middle lane of a 3 lane highway at night, with clear skies, and dry road. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 433.6496000032639
+ },
+ {
+  "id": "N-adas-25",
+  "cat": "nhtsa_adas_events",
+  "text": "My Tesla sets off false front collision warnings multiple times a month, resulting in distraction, but more importantly, it increases my auto insurance rate through Tesla Insurance. I am not sure if Tesla is working on this \"bug\" Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "adas_events",
+   "overview",
+   "range_drop"
+  ],
+  "slm_ms": 4005.353999993531,
+  "ms": 4606.008799994015
+ },
+ {
+  "id": "N-adas-26",
+  "cat": "nhtsa_adas_events",
+  "text": "My car randomly gave me alerts that my steering alignment fault then came the following two days later  Automatic Emergency Braking is unavailable Feature may be restored on next drive 20:55 | DI_a246 Automatic vehicle hold disabl Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 318.5055999929318
+ },
+ {
+  "id": "N-adas-27",
+  "cat": "nhtsa_adas_events",
+  "text": "The car would intermittently give an error saying pre-collision assist not available and now this error is permanent. There is a technical service bulletin for it 23-2155  Lots of people have been complaining about this in the mac Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 393.31769999989774
+ },
+ {
+  "id": "N-adas-28",
+  "cat": "nhtsa_adas_events",
+  "text": "I have been having Ford try to resolve the safety systems from failing while driving for over 2 years. In October 2023 I took a settlement (hush money) for my time and effort, thinking that the safety systems were fixed. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "dtc_list"
+  ],
+  "slm_ms": 4378.165100002661,
+  "ms": 4911.396600000444
+ },
+ {
+  "id": "N-adas-29",
+  "cat": "nhtsa_adas_events",
+  "text": "I got into my car in a hurry i put my car in drive as i was closing my driver's door and took off and because the door wasn't fully closed the parking brake engaged itself but the power over comes the parking brake, when i let off Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "adas_events",
+   "range_drop",
+   "overview"
+  ],
+  "slm_ms": 5937.197099992773,
+  "ms": 6853.839299990796
+ },
+ {
+  "id": "N-adas-30",
+  "cat": "nhtsa_adas_events",
+  "text": "UNKNOWN -- I was turning 90 deg from the street into my 30' driveway, going very slow as usual with foot on brake pedal to slow further before entering the garage (the door had just finished lifting). But as I was straightening th Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 369.3790999968769
+ },
+ {
+  "id": "N-adas-31",
+  "cat": "nhtsa_adas_events",
+  "text": "while driving at various speeds with the cruise control activated, my car would independently slow down without warning as vehicles on the opposite side of traffic would pass by his vehicle. The dealer nor the manufacturer had yet Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 408.76799999387003
+ },
+ {
+  "id": "N-adas-32",
+  "cat": "nhtsa_adas_events",
+  "text": "I repeatedly get two error messages, front camera fault and pre collision assist unavailable. It happened randomly until it finally went out completely. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 322.9764999996405
+ },
+ {
+  "id": "N-adas-33",
+  "cat": "nhtsa_adas_events",
+  "text": "Ever since we bought the car in mid-2023, we have been getting \"Front camera fault\" and \"Pre-Collision Assist not available\" error messages, at first intermittent and now constant. The errors pop up every time we turn on the car, Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 5627.679400000488,
+  "ms": 6161.502100003418
+ },
+ {
+  "id": "N-adas-34",
+  "cat": "nhtsa_adas_events",
+  "text": "while his partner was driving at approximately 60 MPH in inclement weather, the lane departure feature malfunctioned, causing my car to hydroplane and crash into the median. No air bags were deployed. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 281.0077000031015
+ },
+ {
+  "id": "N-adas-35",
+  "cat": "nhtsa_adas_events",
+  "text": "Since I purchased my car in July 2023, I’ve had multiple false forward collision warning resulting in my insurance premium increasing by sizeable amounts and has caused me undue stress. I’ve reported this problem to Tesla but to n Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "range_drop"
+  ],
+  "slm_ms": 4658.286599995336,
+  "ms": 5187.57110000297
+ },
+ {
+  "id": "N-adas-36",
+  "cat": "nhtsa_adas_events",
+  "text": "Phantom braking occurs when 'autopilot - cruise control' is engaged, while traveling at highway speeds. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 181.15119999856688
+ },
+ {
+  "id": "N-adas-37",
+  "cat": "nhtsa_adas_events",
+  "text": "Two false collision warnings were triggered when in fact, there was nothing to collide with. This caused the car to brake extremely forcefully nearly causing another can to rear end me in midday traffic. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 4352.2969000041485,
+  "ms": 4634.730399993714
+ },
+ {
+  "id": "N-adas-38",
+  "cat": "nhtsa_adas_events",
+  "text": "while driving at various speeds with the Autonomous Self Driving or Adaptive Cruise Control feature activated, my car experienced phantom braking, causing my car to abruptly stop in the middle of the roadway. the failure had occur Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 266.6269000037573
+ },
+ {
+  "id": "N-adas-39",
+  "cat": "nhtsa_adas_events",
+  "text": "while the wife was driving my car and approaching oncoming traffic my car was stopped. Immediately after stopping the pre-collision warning activated and my car suddenly experienced unintended acceleration crashing into the rear o Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "adas_events",
+   "overview",
+   "before_warning"
+  ],
+  "slm_ms": 4245.8443000068655,
+  "ms": 4987.529100006213
+ },
+ {
+  "id": "N-adas-40",
+  "cat": "nhtsa_adas_events",
+  "text": "Incident Description (in my own words):  This incident occurred in the parking lot of the [XXX] in Bretton Woods, New Hampshire. It was evening after sunset. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "overview",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 7925.643900001887,
+  "ms": 8361.329099992872
+ },
+ {
+  "id": "N-adas-41",
+  "cat": "nhtsa_adas_events",
+  "text": "At 11:47 AM Pacific time on December 23, 2023 my Tesla model three auto pilot system failed after a recent update mandated by the NHTSA. Ever since the update, my car, cruise control and auto pilot systems no longer function prope Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 298.93150000134483
+ },
+ {
+  "id": "N-adas-42",
+  "cat": "nhtsa_adas_events",
+  "text": "while driving approximately 60-70 MPH, my car independently stopped without warning. Also, while driving approximately 80 MPH, my car decelerated independently to 20 MPH abruptly. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 215.57660000689793
+ },
+ {
+  "id": "N-adas-43",
+  "cat": "nhtsa_adas_events",
+  "text": "Complete computer failure leaving cars safety systems not working. Had to pay 3000$ for a new computer for a new car. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "dtc_list"
+  ],
+  "slm_ms": 3832.357100007357,
+  "ms": 4054.013999993913
+ },
+ {
+  "id": "N-adas-44",
+  "cat": "nhtsa_adas_events",
+  "text": "I was easing slowly into a parking space, with plenty of room on both sides (no cars); there was a shopping cart at the front of the spot to my left. I was probably straightening the steering wheel back to the center. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3938.075800004299,
+  "ms": 4276.932099994156
+ },
+ {
+  "id": "N-adas-45",
+  "cat": "nhtsa_adas_events",
+  "text": "while driving at 60 MPH, my car experienced phantom braking while there was no other vehicles or objects around. There was no warning light illuminated. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "dtc_list"
+  ],
+  "slm_ms": 3567.236700007925,
+  "ms": 3801.0473999893293
+ },
+ {
+  "id": "N-adas-46",
+  "cat": "nhtsa_adas_events",
+  "text": "I was driving on Tesla “autopilot” and instead of noticing the exit from freeway , the car thought it was still on freeway as it had to take the next exit, it just on full speed went into the exit, it did not break or slow down an Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "range_drop",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 201.39559998642653
+ },
+ {
+  "id": "N-adas-47",
+  "cat": "nhtsa_adas_events",
+  "text": "while driving at various speeds, my car experienced phantom braking. the adaptive cruise control was activated during the failure. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 130.3016000019852
+ },
+ {
+  "id": "N-adas-48",
+  "cat": "nhtsa_adas_events",
+  "text": "While driving and hitting a bump I will get a message in the driver's display stating Forward collision assist unavailable. This causes almost all of the ADAS features to stop working including cruise control and blue cruise. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 144.96109999890905
+ },
+ {
+  "id": "N-adas-49",
+  "cat": "nhtsa_adas_events",
+  "text": "Back in February my Tesla Model 3 started acting up Emergency Brake was disabled, automatic vehicle hold was disabled, and traction control was disabled all issues I reported to the company app with photo. This problem stated when Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3242.7341000002343,
+  "ms": 3419.817600006354
+ },
+ {
+  "id": "N-adas-50",
+  "cat": "nhtsa_adas_events",
+  "text": "As I was driving the car today, I had a car ahead of me at a full stop, so in order to slow down the car I lifted my foot off the acceleration pedal. However, instead of slowing down it sped up. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "overview",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "overview",
+   "adas_events",
+   "range_drop"
+  ],
+  "slm_ms": 3388.176599997678,
+  "ms": 3640.645300009055
+ },
+ {
+  "id": "N-adas-51",
+  "cat": "nhtsa_adas_events",
+  "text": "I leased a Tesla Model 3 on [XXX] in Tampa, Florida  On [XXX] the car went into Sudden Unintended Acceleration as I was coming out of a \"Hold\" at a Yield sign where I was at a complete stop waiting for traffic to fully clear for a Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3395.09309999994,
+  "ms": 3638.1958999991184
+ },
+ {
+  "id": "N-adas-52",
+  "cat": "nhtsa_adas_events",
+  "text": "My friend was driving my car (a 2019 Tesla Model 3) while it was engaged in Full Self-Driving Beta 10.12.2 mode. Travelling on a narrow and winding road the driver had set the max speed to 20 mph. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "signal_lookup",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3276.3578000012785,
+  "ms": 3477.140100003453
+ },
+ {
+  "id": "N-adas-53",
+  "cat": "nhtsa_adas_events",
+  "text": "It accelerated unexpectedly with no input while decelerating in one pedal drive mode. Cruise control was not in use at all during the drive. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 184.31349999445956
+ },
+ {
+  "id": "N-adas-54",
+  "cat": "nhtsa_adas_events",
+  "text": "Multiple instances of rapid deceleration, i.e.; braking or regenerative slowing while at cruise speeds on my latest cross country trip. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 100.32140000839718
+ },
+ {
+  "id": "N-adas-55",
+  "cat": "nhtsa_adas_events",
+  "text": "This is a sudden unintended acceleration accident. I was driving into a hotel parking lot. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3092.345600001863,
+  "ms": 3349.063900008332
+ },
+ {
+  "id": "N-adas-56",
+  "cat": "nhtsa_adas_events",
+  "text": "while driving approximately 45 MPH, the accelerator pedal became stuck causing the speed to increase to approximately 65 mph. my car would not slow down while depressing the brake pedal. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3232.548800006043,
+  "ms": 3484.247200001846
+ },
+ {
+  "id": "N-adas-57",
+  "cat": "nhtsa_adas_events",
+  "text": "While driving at 70 mph with adaptive cruise control engaged I experienced several instances of \"phantom braking.\" The car braked hard all by itself with no driver input. This happened several times on June 2, 2022 and again on Ju Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "adas_events",
+  "pip2_verdict": "correct",
+  "pip3": [
+   [
+    "adas_events",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 129.62330000300426
+ },
+ {
+  "id": "N-adas-58",
+  "cat": "nhtsa_adas_events",
+  "text": "When driving my new Hyundai ionic 5, the dashboard display is set up such that when I am in my preferred seating position, and my hands at 10 and 2 on the steering wheel, I cannot see the spedometer reading. I basically don't know Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "unclear",
+    "ask"
+   ]
+  ],
+  "pip3_verdict": "asked",
+  "options": [
+   "range_drop",
+   "adas_events",
+   "overview"
+  ],
+  "slm_ms": 3285.561600001529,
+  "ms": 3541.4523999934318
+ },
+ {
+  "id": "N-adas-59",
+  "cat": "nhtsa_adas_events",
+  "text": "Emergency braking is activated on highway when no obstacle is visible on clear sunny days. This has occurred over the last year but has become more frequent over time. Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "unclear",
+  "pip2_verdict": "asked",
+  "pip3": [
+   [
+    "adas_events",
+    "mentor"
+   ]
+  ],
+  "pip3_verdict": "correct",
+  "options": [],
+  "slm_ms": 3231.828599993605,
+  "ms": 3364.408800000092
+ },
+ {
+  "id": "N-adas-60",
+  "cat": "nhtsa_adas_events",
+  "text": "This is the first and only time this has occurred as of today, 1/1/23. Around 11:45am EST, I was driving down a side street with no traffic coming towards me, behind me, or in front of me (and with no objects in the road). Can you check what's going on?",
+  "gold": [
+   "adas_events",
+   "overview",
+   "dtc_list",
+   "before_warning"
+  ],
+  "pip2": "trip_summary",
+  "pip2_verdict": "WRONG",
+  "pip3": [
+   [
+    "trip_summary",
+    "views"
+   ]
+  ],
+  "pip3_verdict": "WRONG",
+  "options": [],
+  "slm_ms": 0.0,
+  "ms": 203.3930000034161
+ }
+]

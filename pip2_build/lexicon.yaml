@@ -1,0 +1,139 @@
+# Concept lexicon: everyday phrases -> concepts.
+# Phrases are short (2-5 words) because single words embed poorly. Matching: exact -> fuzzy (typos) -> embedding.
+# Signals point at a whitelisted telemetry column; the SQL layer refuses any column not on its own allow-list.
+
+aggregates:
+  avg:   ["average", "mean", "on average", "typical", "typically", "avg"]
+  max:   ["maximum", "max", "highest", "peak", "hottest", "biggest", "top speed", "fastest"]
+  min:   ["minimum", "min", "lowest", "coldest", "smallest", "slowest"]
+  last:  ["latest", "most recent", "last reading", "right now", "at the moment"]
+  first: ["first reading", "earliest", "initial", "at the start"]
+
+signals:
+  speed:
+    column: speed_kmh
+    unit: "km/h"
+    label: "vehicle speed"
+    aggregates: [avg, max, min, last]
+    phrases: ["vehicle speed", "driving speed", "how fast", "speed", "how fast was i going", "how fast did i go", "top speed"]
+  state_of_charge:
+    column: soc_pct
+    unit: "%"
+    label: "battery charge level"
+    aggregates: [avg, max, min, first, last]
+    phrases: ["state of charge", "soc", "battery level", "battery percentage", "charge level", "how much charge", "battery charge"]
+  battery_temperature:
+    column: batt_temp_c
+    unit: "C"
+    label: "battery temperature"
+    aggregates: [avg, max, min, first, last]
+    phrases: ["battery temperature", "battery temp", "pack temperature", "pack temp", "battery heat",
+              "how hot is the battery", "how warm is the battery", "cell temperature", "battery warmth"]
+  battery_current:
+    column: batt_current_a
+    unit: "A"
+    label: "battery current"
+    aggregates: [avg, max, min, last]
+    phrases: ["battery current", "current draw", "discharge current", "amps", "power draw"]
+  hvac_power:
+    column: hvac_kw
+    unit: "kW"
+    label: "climate-control power"
+    aggregates: [avg, max, min, last]
+    phrases: ["hvac power", "heater power", "climate power", "air conditioning power", "ac power", "heater usage",
+              "aircon usage", "cabin heating power", "climate control power", "heater consumption",
+              "cabin heater", "cabin heating", "heater run", "cabin heater run"]
+  ambient_temperature:
+    column: ambient_c
+    unit: "C"
+    label: "outside temperature"
+    aggregates: [avg, max, min, last]
+    phrases: ["ambient temperature", "outside temperature", "outdoor temperature", "external temperature",
+              "how cold was it outside", "how hot was it outside", "how cold it got outside",
+              "how hot it got outside", "temperature outside", "outside air temperature", "coldest outside",
+              "temperature today", "temperature here", "temperature in this area", "temperature around here",
+              "how warm is it", "how cold is it", "temperature right now"]
+  tire_pressure:
+    column: tire_psi
+    unit: "PSI"
+    label: "tire pressure"
+    aggregates: [avg, max, min, last]
+    phrases: ["tire pressure", "air pressure in the tires", "psi", "tire air pressure"]
+  system_voltage_12v:
+    column: v12
+    unit: "V"
+    label: "12 V system voltage"
+    aggregates: [avg, max, min, last]
+    phrases: ["12v voltage", "12v battery", "12v system", "auxiliary battery", "aux battery", "low voltage battery",
+              "system voltage", "12v battery voltage"]
+  cell_imbalance:
+    column: cell_delta_mv
+    unit: "mV"
+    label: "cell voltage spread"
+    aggregates: [avg, max, min, last]
+    phrases: ["cell imbalance", "cell voltage difference", "cell delta", "cell spread", "module imbalance",
+              "cell voltage spread"]
+  coolant_flow:
+    column: coolant_flow_lpm
+    unit: "L/min"
+    label: "coolant flow"
+    aggregates: [avg, max, min, last]
+    phrases: ["coolant flow", "coolant pump flow", "cooling flow", "coolant circulation", "coolant flow rate"]
+  regen_power:
+    column: regen_kw
+    unit: "kW"
+    label: "regenerative braking power"
+    aggregates: [avg, max, last]
+    phrases: ["regenerative braking power", "regenerative power", "energy recovered", "recuperation power",
+              "regenerative braking"]
+  battery_health:
+    column: soh_pct
+    unit: "%"
+    label: "battery state of health"
+    aggregates: [avg, min, max, first, last]
+    phrases: ["state of health", "battery health", "soh", "battery degradation", "battery capacity"]
+  odometer:
+    column: odometer_km
+    unit: "km"
+    label: "odometer reading"
+    aggregates: [first, last]
+    phrases: ["odometer", "total distance", "distance travelled", "distance driven", "how far have i driven"]
+  estimated_range:
+    column: est_range_km
+    unit: "km"
+    label: "estimated remaining range"
+    aggregates: [avg, max, min, first, last]
+    phrases: ["remaining range", "range left", "estimated range", "how much range", "distance remaining",
+              "km remaining", "kilometres remaining", "range remaining"]
+
+# Topics are used for domain detection and for wording clarification options (intent names match the pipeline).
+topics:
+  range_drop:        {label: "range and energy use",            phrases: ["driving range", "energy use", "efficiency", "consumption", "km per charge"]}
+  adas_events:       {label: "driver-assist (ADAS) events",     phrases: ["adas", "driver assist", "lane keeping", "cruise control", "disengagement"]}
+  battery_temp:      {label: "battery temperature",             phrases: ["battery temperature", "overheating", "battery hot"]}
+  soh:               {label: "battery health",                  phrases: ["battery health", "state of health", "battery ageing"]}
+  dtc_list:          {label: "fault codes",                     phrases: ["fault codes", "diagnostic codes", "trouble codes", "dtc"]}
+  low_voltage:       {label: "the 12 V system",                 phrases: ["12v battery", "low voltage", "electrical problem"]}
+  tire:              {label: "tire pressure",                   phrases: ["tire pressure", "slow puncture", "tires"]}
+  overview:          {label: "an overall vehicle check",        phrases: ["vehicle check", "anything wrong", "health check"]}
+  compare_city_hwy:  {label: "city vs highway energy use",      phrases: ["city versus highway", "city and highway"]}
+  before_warning:    {label: "what led up to a warning",        phrases: ["before the warning", "what caused the warning"]}
+  drop_date:         {label: "when efficiency dropped",         phrases: ["when did efficiency drop"]}
+
+domain_words: [car, vehicle, battery, dash, dashboard, tire, tyre, range, drive, driving, driven, brake, warning,
+               charge, hvac, heater, cruise, lane, adas, coolant, voltage, fault, code, codes, trip, odometer, regen,
+               efficiency, consumption, alert]
+
+# Things a user may ask about that the vehicle logs do not contain. Answered with a specific "I don't have X data".
+no_data:
+  charging:        {label: "charging", phrases: ["charging time", "charging speed", "charging power", "charge rate", "how long to charge",
+                    "charging session", "how long did my last charge take", "charge take", "charging cost", "spend on charging",
+                    "spent on charging", "kwh added", "charger", "how fast does my car charge", "how fast does it charge",
+                    "how quickly does it charge", "charge speed", "fast charging", "how long does it take to charge",
+                    "time to charge"]}
+  location:        {label: "location or route", phrases: ["gps", "location", "where am i", "my route", "trip route", "where did i drive",
+                    "route i took", "the route"]}
+  fuel:            {label: "fuel", phrases: ["fuel level", "fuel tank", "fuel economy", "petrol", "diesel", "how much fuel", "fuel left"]}
+  tire_wear:       {label: "tire wear", phrases: ["tread depth", "tire wear", "worn tires", "how worn are my tires", "tire tread"]}
+  brakes:          {label: "brake wear", phrases: ["brake pad", "brake wear", "brake fluid", "brake pads"]}
+  cabin_temp:      {label: "cabin temperature", phrases: ["cabin temperature", "inside temperature", "temperature inside the car"]}

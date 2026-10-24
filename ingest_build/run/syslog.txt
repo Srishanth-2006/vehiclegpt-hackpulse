@@ -1,0 +1,49 @@
+[INFO] 2026-09-14 07:30:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-09-15 07:40:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-15 18:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-09-16 18:12:48 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-17 07:30:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-09-18 07:40:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-18 18:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-09-19 10:01:00 ota_agent: OTA_PROGRESS INFOTAINMENT_UPDATE - infotainment OS update 25%
+[INFO] 2026-09-19 10:04:00 ota_agent: OTA_PROGRESS INFOTAINMENT_UPDATE - infotainment OS update 60%
+[INFO] 2026-09-19 10:08:00 ota_agent: OTA_PROGRESS INFOTAINMENT_UPDATE - infotainment OS update 100%
+[INFO] 2026-09-20 11:08:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-21 07:30:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-09-22 07:40:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-22 18:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[WARN] 2026-09-23 07:47:30 adas_svc: ADAS_DISENGAGE LANE_MARKINGS_UNCLEAR - LKA disengaged: lane markings unclear
+[INFO] 2026-09-23 18:12:48 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-24 07:30:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-09-25 07:40:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-25 18:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[WARN] 2026-09-26 15:12:30 bms_svc: COOLANT_FLOW_LOW PUMP_FLOW_BELOW_LIMIT - coolant flow below 6 L/min
+[INFO] 2026-09-26 15:20:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[ERROR] 2026-09-26 15:27:10 bms_svc: BMS_THERMAL_WARNING PACK_OVER_TEMPERATURE - pack temp 46.2 C
+[INFO] 2026-09-27 11:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[ERROR] 2026-09-27 11:08:00 diag_svc: P0A80 CELL_IMBALANCE - cell voltage delta 128 mV
+[INFO] 2026-09-28 18:12:48 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-29 07:30:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-09-30 07:40:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-09-30 18:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-10-01 18:12:48 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-10-02 07:30:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[WARN] 2026-10-02 07:47:30 adas_svc: ADAS_DISENGAGE LANE_MARKINGS_UNCLEAR - LKA disengaged: lane markings unclear
+[INFO] 2026-10-03 10:24:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-10-04 11:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-10-05 18:12:48 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-10-06 07:30:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-10-07 07:40:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-10-07 18:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[INFO] 2026-10-08 18:12:48 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-10-09 07:30:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[ERROR] 2026-10-10 10:15:00 diag_svc: P0AFA LOW_14V_SYSTEM_VOLTAGE - 12 V system voltage 11.6 V
+[WARN] 2026-10-10 10:15:20 sys_mgr: COMM_LOSS_ECU LOW_VOLTAGE - intermittent ECU communication loss
+[WARN] 2026-10-10 10:16:00 adas_svc: ADAS_DISENGAGE SYSTEM_FAULT - LKA disengaged: supply voltage low
+[WARN] 2026-10-10 10:17:00 sys_mgr: WARNING_LAMP LOW_VOLTAGE - 12 V warning lamp on
+[INFO] 2026-10-10 10:24:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
+[INFO] 2026-10-11 11:00:00 vhal: VEHICLE_IGNITION_STATE ON, properties subscribed
+[WARN] 2026-10-11 11:03:00 adas_svc: ADAS_DISENGAGE CAMERA_OBSCURED - LKA disengaged: windshield frost
+[WARN] 2026-10-11 11:07:00 adas_svc: ADAS_DISENGAGE CAMERA_OBSCURED - ACC unavailable: camera view blocked
+[WARN] 2026-10-11 11:14:00 adas_svc: ADAS_DISENGAGE LANE_MARKINGS_UNCLEAR - LKA disengaged: lane markings unclear
+[INFO] 2026-10-11 11:17:00 adas_svc: ADAS_DISENGAGE DRIVER_STEERING_OVERRIDE - LKA disengaged: driver steering input
